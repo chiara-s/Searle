@@ -30,11 +30,15 @@
     el.setup = $('setup'); el.runner = $('runner'); el.summary = $('summary');
     $('res-title').textContent = bank.title;
 
+    var wantPart = T.param('part', null);
+    if (wantPart && !bank.parts.some(function (p) { return p.id === wantPart; })) wantPart = null;
+
     var partBox = $('part-choices');
     bank.parts.forEach(function (p) {
       var id = 'part-' + p.id;
+      var on = !wantPart || p.id === wantPart;
       var lab = document.createElement('label');
-      lab.innerHTML = '<input type="checkbox" checked value="' + p.id + '" id="' + id + '">' +
+      lab.innerHTML = '<input type="checkbox"' + (on ? ' checked' : '') + ' value="' + p.id + '" id="' + id + '">' +
                       '<span>' + T.escapeHtml(p.title) + '</span>';
       partBox.appendChild(lab);
     });

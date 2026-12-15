@@ -71,7 +71,12 @@
 (function () {
   var RESOURCES = [
     { slug: 'fractions', title: 'Fractions', ready: true,
-      blurb: 'Simplify before you calculate, spot reciprocals, and keep a ratio looking like a ratio.' },
+      blurb: 'Simplify before you calculate, spot reciprocals, and keep a ratio looking like a ratio.',
+      parts: [
+        { id: 'simplifying', title: 'Simplifying' },
+        { id: 'multiplying-and-dividing', title: 'Multiplying and dividing' },
+        { id: 'fractions-in-algebra', title: 'Fractions in algebra' }
+      ] },
     { slug: 'opportunity-cost', title: 'Opportunity cost', ready: false,
       blurb: 'Working out what is actually given up when you make a choice.' },
     { slug: 'ppf', title: 'Production possibility frontiers', ready: false,
@@ -87,15 +92,20 @@
   RESOURCES.forEach(function (r) {
     var c = document.createElement('div');
     c.className = 'card';
+    var parts = (r.ready && r.parts)
+      ? '<ol class="part-list">' + r.parts.map(function (p) {
+          return '<li><a href="guide.html?r=' + r.slug + '&part=' + p.id + '">' + p.title + '</a></li>';
+        }).join('') + '</ol>'
+      : '';
     var links = r.ready
-      ? '<a href="guide.html?r=' + r.slug + '">Guide</a>' +
+      ? '<a href="guide.html?r=' + r.slug + '">Whole guide</a>' +
         '<a href="exercises.html?r=' + r.slug + '">Exercises</a>' +
         '<a href="solutions.html?r=' + r.slug + '">Solutions</a>' +
         '<a href="quiz.html?r=' + r.slug + '">Quiz</a>'
       : '';
     c.innerHTML =
       '<span class="pill ' + (r.ready ? 'pill-ready">Ready' : 'pill-soon">In preparation') + '</span>' +
-      '<h3>' + r.title + '</h3><p>' + r.blurb + '</p>' +
+      '<h3>' + r.title + '</h3><p>' + r.blurb + '</p>' + parts +
       '<div class="card-links">' + links + '</div>';
     box.appendChild(c);
   });

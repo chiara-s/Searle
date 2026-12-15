@@ -27,21 +27,36 @@ which gives a course-shaped route into a skill-shaped library.
 
 **Decided.** December 2026.
 
-The guide is one document with three independently-linkable parts (`#simplifying`,
-`#multiplying-and-dividing`, `#fractions-in-algebra`), each with its own worked examples,
-common mistakes and anchor. It ends with five practice questions and revealable solutions.
-The full set of twelve, and the separate worked-solutions sheet, live on their own pages.
+**One source file, three student-facing documents.** `guide.md` is written and maintained as a
+single document. It carries invisible markers — `<!--part:simplifying-->` and so on, ending at
+`<!--parts-end-->` — and the page can render either the whole thing or exactly one part:
+
+```
+guide.html?r=fractions                      the whole guide
+guide.html?r=fractions&part=simplifying     just that part
+```
+
+A student following a link to one part gets a short document with that part's worked examples,
+its common mistakes, its own practice questions, and a link on to the next part. They do not
+get a long page scrolled to a position, which is what an anchor would have given them. The
+`part` parameter carries through to the exercises, the solutions and the quiz, so "practise
+this bit" narrows everything consistently.
+
+We edit one file; students meet three short ones. The full set of twelve questions and the
+separate worked-solutions sheet live on their own pages as before.
 
 So a student meets the material as a sequence of small documents: *read a part → try a few →
 go and get more practice if you want it*. Nobody is handed twelve questions and a wall of
 theory at once.
 
-*Why not three separate guide files:* the argument for splitting was findability, and anchors
-deliver that without writing the setup three times. The argument against was that the parts
-genuinely build on one another. Anchors satisfy both.
+*Why not three separate guide files:* the argument for splitting was findability for students.
+The argument against was maintenance — three files containing related material drift, and the
+parts genuinely build on one another. Splitting at render time gives the student benefit
+without the maintenance cost, which is the same principle as ADR-004 applied to prose instead
+of questions.
 
-*Revisit if:* the single page gets long enough that a student landing on an anchor still feels
-lost. Splitting later is cheap, because every item is already tagged with its part.
+*Revisit if:* a part grows big enough to want splitting again. That is cheap: add another
+marker. Nothing about the current arrangement has to be undone.
 
 ---
 

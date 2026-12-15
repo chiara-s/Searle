@@ -38,6 +38,7 @@ The three parts build on each other, but each one stands alone. Go straight to t
 
 ---
 
+<!--part:simplifying-->
 <a id="simplifying"></a>
 
 ## 1. Simplifying
@@ -128,6 +129,7 @@ in fractions as long as you can, and convert at the very end if the question ask
 
 ---
 
+<!--part:multiplying-and-dividing-->
 <a id="multiplying-and-dividing"></a>
 
 ## 2. Multiplying and Dividing
@@ -211,6 +213,7 @@ ask how many quarters fit into a half — two. Dividing by a number below 1 alwa
 
 ---
 
+<!--part:fractions-in-algebra-->
 <a id="fractions-in-algebra"></a>
 
 ## 3. Fractions in Algebra
@@ -298,6 +301,8 @@ a reason — they mean a trade-off — so a lost sign usually produces an answer
 economically impossible, which is a useful thing to check for.
 
 ---
+
+<!--parts-end-->
 
 ## Useful Rules
 

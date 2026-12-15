@@ -203,3 +203,15 @@ footer.site a { color: var(--ink-soft); }
 .katex-display { overflow-x: auto; overflow-y: hidden; padding: .2rem 0; }
 .skip { position: absolute; left: -9999px; }
 .skip:focus { left: 1rem; top: .5rem; position: fixed; background: var(--bg); padding: .5rem .8rem; z-index: 99; border-radius: 6px; }
+
+/* Part list inside a resource card: each part is its own short document. */
+.part-list {
+  list-style: none; counter-reset: part; padding: 0;
+  margin: 0 0 1rem; font: 400 .88rem/1.5 system-ui, -apple-system, sans-serif;
+}
+.part-list li { counter-increment: part; margin: 0 0 .3rem; display: flex; gap: .5rem; }
+.part-list li::before {
+  content: counter(part); flex: 0 0 1.25rem; height: 1.25rem; border-radius: 50%;
+  background: var(--purple-wash); color: var(--purple);
+  font: 650 .7rem/1.25rem system-ui, sans-serif; text-align: center;
+}

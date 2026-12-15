@@ -4,6 +4,8 @@
   'use strict';
   var T = window.Toolkit;
   var slug = T.param('r', 'fractions');
+  var wantPart = T.param('part', null);
+  var q = '';
   var withSolutions = !!window.SHOW_SOLUTIONS;
   var body = document.getElementById('list');
 
@@ -15,15 +17,26 @@
 
   T.loadJSON('content/' + slug + '/items.json').then(function (bank) {
     var what = withSolutions ? 'Worked solutions' : 'Practice exercises';
+    var meta = wantPart ? (bank.parts || []).filter(function (x) { return x.id === wantPart; })[0] : null;
+    if (wantPart && !meta) wantPart = null;
+    q = wantPart ? '&part=' + wantPart : '';
+
     document.title = bank.title + ' — ' + what;
-    document.getElementById('res-title').textContent = bank.title;
-    document.getElementById('res-what').textContent = what;
+    document.getElementById('res-title').textContent = meta ? meta.title : bank.title;
+    document.getElementById('res-what').textContent = meta ? bank.title + ' · ' + what : what;
     document.getElementById('res-links').innerHTML =
-      '<a class="btn btn-ghost" href="guide.html?r=' + slug + '">Back to the guide</a>' +
+      '<a class="btn btn-ghost" href="guide.html?r=' + slug + q + '">Back to the guide</a>' +
       (withSolutions
-        ? '<a class="btn btn-quiet" href="exercises.html?r=' + slug + '">Questions only</a>'
-        : '<a class="btn btn-quiet" href="solutions.html?r=' + slug + '">Worked solutions</a>') +
-      '<a class="btn" href="quiz.html?r=' + slug + '">Socratic quiz</a>';
+        ? '<a class="btn btn-quiet" href="exercises.html?r=' + slug + q + '">Questions only</a>'
+        : '<a class="btn btn-quiet" href="solutions.html?r=' + slug + q + '">Worked solutions</a>') +
+      '<a class="btn" href="quiz.html?r=' + slug + q + '">Socratic quiz</a>' +
+      (wantPart ? '<a class="btn btn-quiet" href="' + (withSolutions ? 'solutions' : 'exercises') +
+                  '.html?r=' + slug + '">All parts</a>' : '');
+
+    if (wantPart) {
+      bank = { title: bank.title, parts: bank.parts,
+               items: bank.items.filter(function (i) { return i.part === wantPart; }) };
+    }
 
     var n = 0;
     LEVELS.forEach(function (lv) {
@@ -84,11 +97,11 @@
       var eb = document.createElement('div');
       end.appendChild(eb);
       T.renderMarkdown(eb,
-        'Check your work against the [worked solutions](solutions.html?r=' + slug + '). ' +
+        'Check your work against the [worked solutions](solutions.html?r=' + slug + q + '). ' +
         'Every question is worked in full, including the easy ones, because the method matters ' +
         'more than the answer.\n\nIf you would rather be asked one question at a time, with help ' +
         'that responds to the particular mistake you made, use the ' +
-        '[Socratic quiz](quiz.html?r=' + slug + ') instead.');
+        '[Socratic quiz](quiz.html?r=' + slug + q + ') instead.');
       body.appendChild(end);
     }
   }).catch(function (e) { T.fail(body, e); });
