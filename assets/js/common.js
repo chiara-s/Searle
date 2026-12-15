@@ -67,6 +67,59 @@
     });
   }
 
+  /* Highlight the first mention of each key term, the way the course handouts do.
+     Only in ordinary prose: never inside maths, headings, links or code. */
+  function markTerms(root, vocab) {
+    if (!vocab || !vocab.length) return;
+    var left = {};
+    vocab.forEach(function (v) { left[v.term.toLowerCase()] = v; });
+
+    var SKIP = { SCRIPT: 1, STYLE: 1, CODE: 1, A: 1, H1: 1, H2: 1, H3: 1, H4: 1, SUMMARY: 1 };
+    var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+      acceptNode: function (n) {
+        for (var p = n.parentNode; p && p !== root; p = p.parentNode) {
+          if (p.nodeType !== 1) continue;
+          if (SKIP[p.tagName]) return NodeFilter.FILTER_REJECT;
+          if (p.classList && (p.classList.contains('katex') || p.classList.contains('term')))
+            return NodeFilter.FILTER_REJECT;
+        }
+        return n.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+      }
+    });
+
+    var texts = [], n;
+    while ((n = walker.nextNode())) texts.push(n);
+
+    texts.forEach(function (node) {
+      Object.keys(left).forEach(function (key) {
+        var v = left[key];
+        if (!v || !node || node.nodeType !== 3 || !node.parentNode) return;
+
+        var re = new RegExp('\\b(' + key.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')\\b', 'i');
+        var m = node.nodeValue.match(re);
+        if (!m) return;
+
+        var before = node.nodeValue.slice(0, m.index);
+        var after = node.nodeValue.slice(m.index + m[0].length);
+
+        var span = document.createElement('span');
+        span.className = 'term';
+        span.textContent = m[0];
+        span.setAttribute('title', v.def);
+
+        var frag = document.createDocumentFragment();
+        if (before) frag.appendChild(document.createTextNode(before));
+        frag.appendChild(span);
+        var tail = after ? document.createTextNode(after) : null;
+        if (tail) frag.appendChild(tail);
+
+        node.parentNode.replaceChild(frag, node);
+        left[key] = null;
+        node = tail;                 // keep scanning the remainder, or stop
+      });
+    });
+  }
+
   function tagSteps(root) {
     Array.prototype.slice.call(root.querySelectorAll('p > strong:first-child')).forEach(function (s) {
       var t = s.textContent.trim();
@@ -208,10 +261,35 @@
       'Serve the folder over http instead, for example with <code>python3 -m http.server</code>.</p></div>';
   }
 
+  /* ---------- theme toggle ---------- */
+
+  function initThemer() {
+    var btn = document.getElementById('themer');
+    if (!btn) return;
+    btn.addEventListener('click', function () {
+      var root = document.documentElement;
+      var now = root.getAttribute('data-theme');
+      if (!now) {
+        now = global.matchMedia && global.matchMedia('(prefers-color-scheme: dark)').matches
+          ? 'dark' : 'light';
+      }
+      var next = now === 'dark' ? 'light' : 'dark';
+      root.setAttribute('data-theme', next);
+      try { localStorage.setItem('tk-theme', next); } catch (e) { /* private mode */ }
+    });
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initThemer);
+  } else {
+    initThemer();
+  }
+
   global.Toolkit = {
     escapeHtml: escapeHtml,
     renderMarkdown: renderMarkdown,
     typesetMath: typesetMath,
+    markTerms: markTerms,
     norm: norm,
     parseNum: parseNum,
     numericallyEqual: numericallyEqual,

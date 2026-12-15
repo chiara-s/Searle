@@ -2,28 +2,27 @@
 
 ## Introduction
 
-Here is a calculation that turns up constantly in introductory economics:
+Here is a calculation that comes up constantly in introductory economics:
 
 $$\frac{11}{6} \times \frac{6}{11}$$
 
-You can get this right with a calculator. $11 \div 6 = 1.833$, $6 \div 11 = 0.545$, multiply
-them, and you get $0.999985$, which you then have to decide whether to call $1$. That took three
-operations, introduced a rounding error, and told you nothing.
+If you reach for a calculator you will get there eventually. $11 \div 6 = 1.833$,
+$6 \div 11 = 0.545$, multiply the two, and out comes $0.999985$, which you then have to squint
+at and decide is probably 1. Three operations, a rounding error, and nothing learned.
 
-Or you notice that the second fraction is the first one upside down, and write $1$.
+Or you notice that the second fraction is the first one upside down, and write 1.
 
-This guide is not about whether you *can* do the arithmetic. I assume you can. It is about how
-much of your attention the arithmetic costs you. In an exam, in a problem set, or in the middle
-of a lecture, you have a fixed amount of concentration available, and every bit of it you spend
-grinding through a division is not available for the thing the question is actually asking. The
-students who look like they are good at economics are very often students who are not spending
-any attention on this layer at all.
+I am not worried about whether you *can* do the arithmetic. Of course you can. What I care about
+is what it costs you. You have a fixed amount of concentration to spend in an exam or a seminar,
+and every scrap of it that goes on grinding through a division is a scrap you do not have left
+for the question you were actually asked. A lot of students whose economics is perfectly sound
+end up with marks that do not show it, and surprisingly often this is where it went.
 
-There is a second reason, more specific to economics. In most subjects a fraction is a
-quantity. In economics a fraction is almost always a **ratio between two things**, and it
-usually has a name: an opportunity cost, a slope, a price ratio, a rate. Leaving it as a
-fraction keeps that meaning visible. Collapsing $\frac{11}{6}$ to $1.8\overline{3}$ throws the
-meaning away and leaves you with a decimal that does not even terminate.
+There is a second reason, and it is particular to economics. In most of your subjects a fraction
+is a quantity. Here it is almost always a **ratio between two things**, and it has a name: an
+opportunity cost, a slope, a price ratio, a rate. Keep it as a fraction and the name stays
+visible. Turn it into $1.8333\ldots$ and you have thrown away the meaning in exchange for a
+decimal that does not even have the decency to terminate.
 
 ---
 
@@ -34,7 +33,8 @@ meaning away and leaves you with a decimal that does not even terminate.
 3. Fractions in algebra
 4. Where each of these shows up in your courses
 
-The three parts build on each other, but each one stands alone. Go straight to the one you need.
+The three parts build on each other, but each one stands alone. Go straight to whichever you
+need — nobody is marking you on reading this in order.
 
 ---
 
@@ -45,17 +45,18 @@ The three parts build on each other, but each one stands alone. Go straight to t
 
 ### The intuition
 
-A fraction is a single number written as a division you have not carried out yet. The useful
-thing about not carrying it out is that you can still see what the number is made of.
+A fraction is a single number written as a division you have not got round to doing yet. And not
+doing it is the useful bit, because while it is still written as a division you can see what the
+number is made of.
 
-$\frac{96}{72}$ and $\frac{4}{3}$ are the same number. The second is easier to think with,
-easier to compare against something else, and much easier to multiply by. Simplifying is not
-tidying up for the marker's benefit — it is making the number usable.
+$\frac{96}{72}$ and $\frac{4}{3}$ are the same number. But the second one you can think with. You
+can compare it to something, multiply by it, say it out loud. Simplifying is not tidying up for
+the marker's benefit — it is turning a number into something you can use.
 
 ### The technique
 
-Before you calculate anything, look for factors that appear on the top and on the bottom, and
-cancel them.
+Before you calculate anything, go looking for factors that appear on the top *and* on the
+bottom, and cancel them.
 
 **Step 1:** Find a number that divides both the numerator and the denominator.
 
@@ -63,8 +64,9 @@ cancel them.
 
 **Step 3:** Repeat until nothing is left in common.
 
-You do not have to find the largest common factor first. Taking out a 2, then another 2, then a
-3 gets you to the same place as spotting 24 straight away.
+You do not have to spot the biggest common factor straight away. Pulling out a 2, then another 2,
+then a 3 lands you in exactly the same place as spotting 24 immediately, and it is a lot less
+stressful.
 
 ### Example 1: An opportunity cost
 
@@ -78,7 +80,7 @@ kilo of tea costs $\frac{96}{72}$ kilos of coffee. Now simplify.
 
 $$\frac{96}{72} = \frac{48}{36}$$
 
-**Step 2:** Both are still even.
+**Step 2:** Still both even.
 
 $$\frac{48}{36} = \frac{24}{18}$$
 
@@ -89,9 +91,44 @@ $$\frac{24}{18} = \frac{4}{3}$$
 Nothing divides both 4 and 3, so we are done. One kilo of tea costs $\frac{4}{3}$ kilos of
 coffee — a third more than a kilo.
 
-Notice what you now know that $1.333\ldots$ would not have told you: the ratio is 4 to 3. If the
-question goes on to ask what three kilos of tea cost, the answer is 4 kilos of coffee, and you
-can see it without calculating anything.
+Here is what $\frac{4}{3}$ tells you that $1.333\ldots$ does not. The ratio is 4 to 3. So if the
+next part of the question asks what three kilos of tea cost, you already know: 4 kilos of coffee.
+No calculation, you just read it off.
+
+<figure class="diagram">
+<svg viewBox="0 0 420 312" role="img" aria-labelledby="ppf-t ppf-d">
+  <title id="ppf-t">The farm&rsquo;s production possibility frontier</title>
+  <desc id="ppf-d">A straight frontier running from 96 kilos of coffee on the vertical axis down
+  to 72 kilos of tea on the horizontal axis. A step drawn on the line shows that moving 3 kilos
+  along in tea means giving up 4 kilos of coffee, so the slope is minus four thirds.</desc>
+
+  <g class="dg-step">
+    <path d="M144 107 L214 107 L214 155 Z"/>
+    <line x1="144" y1="107" x2="214" y2="107"/>
+    <line x1="214" y1="107" x2="214" y2="155"/>
+  </g>
+
+  <g class="dg-axis">
+    <line x1="60" y1="30" x2="60" y2="240"/>
+    <line x1="60" y1="240" x2="390" y2="240"/>
+  </g>
+
+  <line class="dg-ppf" x1="60" y1="50" x2="340" y2="240"/>
+  <circle class="dg-dot" cx="144" cy="107" r="4.5"/>
+  <circle class="dg-dot" cx="214" cy="155" r="4.5"/>
+
+  <g class="dg-label">
+    <text x="52" y="54" text-anchor="end">96</text>
+    <text x="340" y="262" text-anchor="middle">72</text>
+    <text transform="rotate(-90 22 135)" x="22" y="135" text-anchor="middle" class="dg-dim">coffee (kg)</text>
+    <text x="225" y="288" text-anchor="middle" class="dg-dim">tea (kg)</text>
+    <text x="179" y="99" text-anchor="middle" class="dg-accent">+3 tea</text>
+    <text x="224" y="137" class="dg-accent">&minus;4 coffee</text>
+    <text x="104" y="203" class="dg-dim">slope = &minus;4/3</text>
+  </g>
+</svg>
+<figcaption>Every step of 3 along costs 4 down. That ratio is the opportunity cost, and it is also the slope.</figcaption>
+</figure>
 
 ### Example 2: The same farm, read the other way
 
@@ -106,26 +143,30 @@ $$\frac{72}{96} = \frac{3}{4}$$
 
 One kilo of coffee costs $\frac{3}{4}$ of a kilo of tea.
 
-This is the reciprocal of Example 1, and that is not a coincidence — it is always true. Once you
-have an opportunity cost in one direction you get the other direction for free, by flipping the
-fraction. No recalculation, and it doubles as a check on your first answer.
+Look at what just happened: $\frac{3}{4}$ is $\frac{4}{3}$ upside down. That is not a fluke, it
+is always true, and it is the closest thing to free money this guide has to offer. Work out an
+opportunity cost in one direction and you have the other one too, without touching it. It also
+doubles as a check — if flipping your answer gives you something absurd, your first answer was
+wrong.
 
 ### Common mistakes
 
-**Cancelling across a plus sign.** This is the one that costs the most marks, and it is tempting
-because it looks like cancelling.
+**Cancelling across a plus sign.** If I could delete one habit from the world it would probably
+be this one. It costs more marks than anything else here, and it is tempting precisely because it
+looks like cancelling.
 
 $$\frac{6+4}{2} = \frac{10}{2} = 5 \qquad \text{not} \qquad 6 + 2 = 8$$
 
-You can only cancel things that are **multiplied**, never things that are added. If you can
-rewrite the top as a product, you can cancel; if the top is a sum, you cannot touch it until the
-sum is dealt with. A quick way to catch yourself is to try it with small numbers you can check in
-your head, exactly as above.
+You can only cancel things that are **multiplied**. Never things that are added. If the top is a
+product you may cancel; if the top is a sum, hands off until you have dealt with the sum. When
+you are not sure, test it with numbers small enough to check in your head, exactly as above — it
+takes five seconds and it has never once let me down.
 
-**Going to decimals too early.** $\frac{96}{72} = 1.33$ looks like progress. But if the next step
-multiplies by something and the step after that divides, the rounding error grows at every
-stage, and the final answer is slightly wrong in a way that is very hard to find afterwards. Stay
-in fractions as long as you can, and convert at the very end if the question asks you to.
+**Going to decimals too early.** $\frac{96}{72} = 1.33$ feels like progress, which is what makes
+it dangerous. If the next step multiplies and the one after that divides, your rounding error
+quietly compounds, and you end up with an answer that is wrong by a little — the hardest kind of
+wrong to find. Stay in fractions as long as you possibly can. Convert at the very end, and only
+if somebody asked you to.
 
 ---
 
@@ -136,35 +177,31 @@ in fractions as long as you can, and convert at the very end if the question ask
 
 ### The intuition
 
-Multiplying two fractions is the easiest operation there is: multiply the tops, multiply the
-bottoms. There is no common denominator to find — that is only needed for adding.
+Multiplying fractions is the easiest thing in this guide: tops times tops, bottoms times bottoms,
+done. No common denominator. (That is for adding, and students bring it over here all the time.)
 
-Dividing looks harder but is the same operation in disguise. Dividing by $\frac{2}{5}$ asks "how
-many two-fifths fit into this?" Since two and a half of them fit into every whole, dividing by
-$\frac{2}{5}$ is the same as multiplying by $\frac{5}{2}$.
-
-- The **reciprocal** of a fraction is that fraction turned upside down.
-- Dividing by a number is the same as multiplying by its reciprocal.
-- Any number multiplied by its own reciprocal gives 1.
+Dividing looks harder and is not. Dividing by $\frac{2}{5}$ is asking "how many two-fifths fit
+into this?" Two and a half of them fit into every whole, so dividing by $\frac{2}{5}$ is the same
+as multiplying by $\frac{5}{2}$ — that upside-down fraction is the **reciprocal**, and you are
+going to meet it constantly.
 
 ### The technique
 
-**To multiply:** cancel first, then multiply. Any factor on any top can be cancelled against any
-factor on any bottom, including diagonally across the two fractions.
+**To multiply:** cancel first, then multiply. Any factor on any top can go against any factor on
+any bottom, including diagonally across the two fractions.
 
 **To divide:** flip the second fraction and multiply.
 
-The order matters for your sanity. Cancelling first keeps the numbers small; multiplying first
-produces something like $\frac{12}{72}$, which you then have to simplify anyway, with bigger
-numbers and more chances to slip.
+The order genuinely matters for your sanity. Cancel first and the numbers stay small. Multiply
+first and you get something like $\frac{12}{72}$, which you have to simplify anyway, now with
+bigger numbers and more places to slip.
 
 ### Example 3: Cancel before you multiply
 
 **Question:** Work out $\frac{4}{9} \times \frac{3}{8}$.
 
-**Step 1:** Look for factors to cancel diagonally. The 3 on the top and the 9 on the bottom share
-a factor of 3, becoming 1 and 3. The 4 on the top and the 8 on the bottom share a factor of 4,
-becoming 1 and 2.
+**Step 1:** Hunt for factors across the diagonal. The 3 on top and the 9 underneath share a 3, so
+they become 1 and 3. The 4 on top and the 8 underneath share a 4, so they become 1 and 2.
 
 $$\frac{4}{9} \times \frac{3}{8} \;\longrightarrow\; \frac{1}{3} \times \frac{1}{2}$$
 
@@ -172,8 +209,8 @@ $$\frac{4}{9} \times \frac{3}{8} \;\longrightarrow\; \frac{1}{3} \times \frac{1}
 
 $$\frac{1 \times 1}{3 \times 2} = \frac{1}{6}$$
 
-Compare that with multiplying first: $\frac{4 \times 3}{9 \times 8} = \frac{12}{72}$, and now you
-still have to notice that 12 divides both. Same answer, more work, more risk.
+Try it the other way for comparison: $\frac{4 \times 3}{9 \times 8} = \frac{12}{72}$, and now you
+have to notice that 12 goes into both. Same answer. More work, more risk, no reward.
 
 ### Example 4: Reciprocals in comparative advantage
 
@@ -181,8 +218,8 @@ still have to notice that 12 divides both. Same answer, more work, more risk.
 worker can make 20 bicycles **or** 10 scooters. Which country has a comparative advantage in
 bicycles?
 
-**Setting up the problem:** Comparative advantage is about what each country gives up, not about
-how much it makes. So we need the opportunity cost of one bicycle in each country.
+**Setting up the problem:** Comparative advantage is about what you give up, not how much you
+make. So ignore the totals for a moment and work out what one bicycle costs in each country.
 
 **Step 1:** In Mireland, 12 bicycles cost 4 scooters, so one bicycle costs
 $\frac{4}{12} = \frac{1}{3}$ of a scooter.
@@ -190,28 +227,28 @@ $\frac{4}{12} = \frac{1}{3}$ of a scooter.
 **Step 2:** In Portia, 20 bicycles cost 10 scooters, so one bicycle costs
 $\frac{10}{20} = \frac{1}{2}$ a scooter.
 
-**Step 3:** Compare them over a common denominator of 6.
+**Step 3:** Put them over a common denominator of 6 so you can actually compare them.
 
 $$\frac{1}{3} = \frac{2}{6} \quad \text{versus} \quad \frac{1}{2} = \frac{3}{6}$$
 
-Since $\frac{2}{6} < \frac{3}{6}$, Mireland gives up less to make a bicycle, so **Mireland** has
-the comparative advantage in bicycles.
+$\frac{2}{6} < \frac{3}{6}$, so Mireland gives up less for a bicycle. **Mireland** has the
+comparative advantage in bicycles.
 
-Portia makes more bicycles per worker, and more scooters per worker. That is absolute advantage
-in both goods, and it is a distraction — Mireland still has the comparative advantage in
-bicycles, and there are still gains from trade. Cross-check with the other good: a scooter costs
-Mireland $\frac{12}{4} = 3$ bicycles and Portia $\frac{20}{10} = 2$ bicycles, so Portia has the
-comparative advantage in scooters, exactly as the reciprocals require.
+Now, Portia makes more bicycles per worker *and* more scooters per worker. That is absolute
+advantage in both goods, and it is a red herring — it does not change the answer and there are
+still gains from trade. Check the other good if you want to see why: a scooter costs Mireland
+$\frac{12}{4} = 3$ bicycles and Portia $\frac{20}{10} = 2$ bicycles, so Portia has the comparative
+advantage in scooters. One good each, which is what the reciprocals were always going to force.
 
 ### Common mistakes
 
-**Looking for a common denominator when multiplying.** You need one for adding and subtracting.
-Multiplication does not care.
+**Hunting for a common denominator when multiplying.** You need one for adding and subtracting.
+Multiplication does not care, and looking for one wastes time you do not have.
 
 **Multiplying the denominators when dividing.** $\frac{2}{3} \div \frac{1}{6}$ is not
-$\frac{2}{18}$. Flip and multiply: $\frac{2}{3} \times \frac{6}{1} = 4$. The sanity check is to
-ask how many sixths fit into two-thirds — four. Dividing by a number below 1 always makes things
-**bigger**, so if your answer shrank, something went wrong.
+$\frac{2}{18}$. Flip and multiply: $\frac{2}{3} \times \frac{6}{1} = 4$. And there is a free
+check here — how many sixths fit into two-thirds? Four. Dividing by anything below 1 always makes
+the number **bigger**, so if your answer shrank, you know before checking anything else.
 
 ---
 
@@ -222,38 +259,38 @@ ask how many sixths fit into two-thirds — four. Dividing by a number below 1 a
 
 ### The intuition
 
-Nothing changes when letters appear. $\frac{15N}{25}$ simplifies to $\frac{3N}{5}$ for exactly
-the reason $\frac{15}{25}$ simplifies to $\frac{3}{5}$. The rules you have just used are the same
-rules; the letters stand in for numbers you do not know yet.
+Nothing changes when letters turn up. $\frac{15N}{25}$ simplifies to $\frac{3N}{5}$ for precisely
+the reason $\frac{15}{25}$ simplifies to $\frac{3}{5}$. The letters are standing in for numbers
+you do not know yet; the rules have not moved.
 
-The one rule that matters more here than anywhere else is the one from Part 1: **you can only
-cancel factors, never terms.** With numbers you could check yourself against arithmetic. With
-letters you cannot, so the rule has to be held onto deliberately.
+The rule that matters most here is the one from Part 1: **you can only cancel factors, never
+terms.** With numbers, arithmetic will catch you. With letters it will not, so you have to hold
+onto this one deliberately.
 
 ### The technique
 
-**To clear fractions from an equation:** multiply *every term on both sides* by the common
+**To clear fractions out of an equation:** multiply *every term on both sides* by the common
 denominator.
 
 **To simplify an algebraic fraction:** factorise the top and the bottom first, so you can see
-what is a factor and what is only a term.
+what is a factor and what is merely a term.
 
 ### Example 5: Clearing fractions
 
 **Question:** A tutor divides her working week between preparation and teaching. She spends
-$\frac{R}{4}$ hours preparing and $\frac{R}{6}$ hours teaching, and the two together come to 15
-hours. How much is $R$?
+$\frac{R}{4}$ hours preparing and $\frac{R}{6}$ hours teaching, and the two come to 15 hours.
+How much is $R$?
 
 **Setting up the problem:**
 
 $$\frac{R}{4} + \frac{R}{6} = 15$$
 
 **Step 1:** The common denominator is 12. Multiply every term by 12 — including the 15 on the
-right, which is the step people forget.
+right, which is the bit everybody forgets.
 
 $$12 \cdot \frac{R}{4} + 12 \cdot \frac{R}{6} = 12 \cdot 15$$
 
-**Step 2:** Simplify each term.
+**Step 2:** Tidy each term.
 
 $$3R + 2R = 180$$
 
@@ -261,47 +298,47 @@ $$3R + 2R = 180$$
 
 $$5R = 180 \qquad \Rightarrow \qquad R = 36$$
 
-**Step 4:** Check by substituting back. $\frac{36}{4} = 9$ and $\frac{36}{6} = 6$, and
-$9 + 6 = 15$. That check takes ten seconds and catches most arithmetic slips, so it is worth
-doing every time.
+**Step 4:** Put it back in and check. $\frac{36}{4} = 9$, $\frac{36}{6} = 6$, and $9 + 6 = 15$.
+Ten seconds, and it catches nearly every arithmetic slip you are capable of making. Do it every
+time.
 
 ### Example 6: A slope that should stay a fraction
 
 **Question:** A consumer faces prices $p_x$ and $p_y$ with income $m$. What is the slope of the
-budget line, and what does it mean?
+budget line, and what is it telling you?
 
 **Setting up the problem:** The budget constraint is
 
 $$p_x x + p_y y = m$$
 
-**Step 1:** Solve for $y$ so that it can be drawn.
+**Step 1:** Rearrange for $y$, so you can draw it.
 
 $$y = \frac{m}{p_y} - \frac{p_x}{p_y}\,x$$
 
-**Step 2:** Read off the slope: it is the coefficient on $x$, so $-\frac{p_x}{p_y}$.
+**Step 2:** The slope is whatever is multiplying $x$, so it is $-\frac{p_x}{p_y}$.
 
-**Step 3:** Interpret it. The slope is a ratio of two prices, and it is the rate at which the
-market lets you swap $x$ for $y$. If $p_x = 4$ and $p_y = 5$, the slope is $-\frac{4}{5}$, and you
-can read straight off it that five more units of $x$ cost you four units of $y$. Evaluating it as
-$-0.8$ loses exactly that.
+**Step 3:** Now read it. That slope is a ratio of two prices, and it is the rate at which the
+market will let you swap $x$ for $y$. Say $p_x = 4$ and $p_y = 5$. The slope is $-\frac{4}{5}$,
+and you can see immediately that five more units of $x$ will cost you four units of $y$. Write
+$-0.8$ instead and that sentence is gone.
 
-Notice also that income does not appear in the slope at all. $m$ sits in the intercept
-$\frac{m}{p_y}$, so a change in income shifts the line without tilting it.
+And notice income is nowhere in the slope. $m$ lives in the intercept $\frac{m}{p_y}$, which is
+why a change in income slides the line without tilting it.
 
 ### Common mistakes
 
-**Multiplying only some of the terms.** If you multiply through by 12, every single term gets
-multiplied, on both sides. Half-multiplying is the single most common way an otherwise correct
-rearrangement goes wrong.
+**Multiplying only some of the terms.** Multiply through by 12 and *everything* gets multiplied,
+both sides, no exceptions. Half-multiplying is the single most common way a rearrangement that
+you understood perfectly well goes wrong.
 
-**Cancelling a term in a sum.** $\frac{x+3}{3}$ is **not** $x$. The 3 on the bottom divides the
-*whole* top, so $\frac{x+3}{3} = \frac{x}{3} + 1$. If you are ever unsure, put a number in: at
-$x = 6$ the original is $\frac{9}{3} = 3$, and $x = 6$ is not 3.
+**Cancelling a term in a sum.** $\frac{x+3}{3}$ is **not** $x$. The 3 underneath divides the
+*whole* top, so $\frac{x+3}{3} = \frac{x}{3} + 1$. Not sure? Put a number in. At $x = 6$ the
+original is $\frac{9}{3} = 3$, and $x$ is 6, so that settles that.
 
-**Losing a minus sign.** $-\frac{p_x}{p_y}$ has the minus attached to the whole fraction, and it
-stays attached when you multiply through by $p_y$. Negative slopes in economics are negative for
-a reason — they mean a trade-off — so a lost sign usually produces an answer that is
-economically impossible, which is a useful thing to check for.
+**Losing a minus sign.** The minus in $-\frac{p_x}{p_y}$ belongs to the whole fraction and stays
+attached when you multiply through by $p_y$. Slopes in economics are negative for a reason — they
+mean there is a trade-off — so a lost sign usually leaves you with something economically
+impossible. Which, annoyingly, is quite a convenient way to catch it.
 
 ---
 
@@ -341,42 +378,41 @@ $$\text{cost of one unit of } X = \frac{\text{amount of } Y \text{ given up}}{\t
 
 ## Key Takeaways
 
-1. **Simplify before you calculate, not after.** Cancelling first keeps the numbers small and
-   reduces the number of places you can slip.
+1. **Simplify before you calculate, not after.** Cancelling first keeps the numbers small, and
+   small numbers are harder to get wrong.
 
-   E.g., $\frac{4}{9} \times \frac{3}{8}$ cancels down to $\frac{1}{6}$ in one step. Multiplying
-   first gives $\frac{12}{72}$, which is the same number but still needs factorising, with larger
-   numbers to factorise.
+   E.g., $\frac{4}{9} \times \frac{3}{8}$ cancels to $\frac{1}{6}$ in one move. Multiply first
+   and you are staring at $\frac{12}{72}$, which is the same number and more work.
 
-2. **A fraction in economics is usually a ratio with a name.** Keeping it as a fraction keeps the
-   name visible.
+2. **A fraction in economics is usually a ratio with a name.** Leave it as a fraction and the
+   name stays attached.
 
-   E.g., $\frac{4}{3}$ says that three kilos of tea cost four kilos of coffee. $1.333\ldots$ says
-   nothing, does not terminate, and cannot be read aloud as an economic statement.
+   E.g., $\frac{4}{3}$ says three kilos of tea cost four kilos of coffee. $1.333\ldots$ says
+   nothing, goes on forever, and cannot be read aloud as a sentence about an economy.
 
-3. **Opportunity costs in opposite directions are reciprocals.** This is a free second answer and
-   a free check.
+3. **Opportunity costs in opposite directions are reciprocals.** A free second answer, and a free
+   check on the first.
 
-   E.g., if one kilo of tea costs $\frac{4}{3}$ kilos of coffee, then one kilo of coffee costs
-   $\frac{3}{4}$ of a kilo of tea. You never have to compute the second one.
+   E.g., if a kilo of tea costs $\frac{4}{3}$ kilos of coffee, a kilo of coffee costs
+   $\frac{3}{4}$ of a kilo of tea. You never calculate the second one.
 
-4. **You can cancel factors, never terms.** This is the single most expensive mistake in the
-   guide, and it looks exactly like a legitimate move.
+4. **You can cancel factors, never terms.** The most expensive mistake in this guide, and it
+   looks exactly like a legitimate move.
 
-   E.g., $\frac{6+4}{2} = 5$, not 8. And $\frac{x+3}{3} = \frac{x}{3} + 1$, not $x$. When letters
-   are involved and arithmetic cannot save you, substitute a number and check.
+   E.g., $\frac{6+4}{2} = 5$, not 8. And $\frac{x+3}{3} = \frac{x}{3} + 1$, not $x$. Where letters
+   stop arithmetic from catching you, substitute a number and let it catch you instead.
 
-5. **Multiply every term, on both sides.** Clearing denominators only works if nothing is left
+5. **Multiply every term, on both sides.** Clearing denominators only works if nothing gets left
    behind.
 
-   E.g., in $\frac{R}{4} + \frac{R}{6} = 15$, multiplying through by 12 gives $3R + 2R = 180$.
-   Forget the right-hand side and you get $R = 3$ instead of $R = 36$ — a wrong answer that looks
-   perfectly reasonable.
+   E.g., in $\frac{R}{4} + \frac{R}{6} = 15$, multiplying by 12 gives $3R + 2R = 180$. Forget the
+   right-hand side and you get $R = 3$ rather than $R = 36$ — and $R = 3$ looks perfectly
+   respectable, which is the problem.
 
-6. **Dividing by a number below 1 makes things bigger.** Useful as an instant plausibility check.
+6. **Dividing by anything below 1 makes it bigger.** The fastest plausibility check you own.
 
-   E.g., $\frac{2}{3} \div \frac{1}{6} = 4$. If you got $\frac{2}{18}$, you multiplied instead of
-   flipping, and the direction of the change tells you so before you check anything else.
+   E.g., $\frac{2}{3} \div \frac{1}{6} = 4$. If you got $\frac{2}{18}$ you multiplied instead of
+   flipping, and the direction alone told you so.
 
 ---
 
@@ -387,8 +423,8 @@ $$\text{cost of one unit of } X = \frac{\text{amount of } Y \text{ given up}}{\t
 | **ECON 201** | Growth rates, per-capita figures, index numbers, shares of GDP |
 | **ECON 202** | Opportunity cost ratios, the slope of a PPF, comparative advantage, elasticity, the slope of a budget line |
 | **ECON 281** | Interpreting an estimated coefficient as a rate of change |
-| **ECON 310** | Marginal rates of substitution and transformation — both of which are ratios |
+| **ECON 310** | Marginal rates of substitution and transformation — both of them ratios |
 | **Outside economics** | Unit prices in a supermarket, interest rates, scaling a recipe, splitting a bill |
 
-The three resources that come next in this collection — opportunity cost, PPFs and comparative
-advantage — all end in a ratio. This one sits underneath all three, which is why it comes first.
+The next three resources in this collection — opportunity cost, PPFs and comparative advantage —
+all end in a ratio. This one sits underneath all three, which is why it goes first.

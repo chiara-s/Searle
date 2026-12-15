@@ -16,10 +16,11 @@
     bank = b;
     return T.loadText('content/' + slug + '/guide.md');
   }).then(function (md) {
-    body.innerHTML = '';                       // drop the "Loading..." placeholder
+    body.innerHTML = '';
     var doc = split(md);
     var part = wanted ? doc.parts.filter(function (p) { return p.id === wanted; })[0] : null;
-    if (wanted && !part) { wanted = null; }           // unknown part: fall back to the whole guide
+    if (wanted && !part) wanted = null;
+    partSwitcher(doc, part);
     if (part) renderPart(doc, part); else renderWhole(doc);
   }).catch(function (e) { T.fail(body, e); });
 
@@ -38,7 +39,7 @@
       var from = mk.at + mk.len;
       var to = i + 1 < marks.length ? marks[i + 1].at : head.length;
       var meta = (bank.parts || []).filter(function (p) { return p.id === mk.id; })[0] || {};
-      return { id: mk.id, title: meta.title || mk.id, md: head.slice(from, to) };
+      return { id: mk.id, title: meta.title || mk.id, vocab: meta.vocab, md: head.slice(from, to) };
     });
     return { intro: intro, parts: parts, tail: tail };
   }
@@ -47,16 +48,36 @@
     return md.replace(/<!--part:[a-z0-9-]+-->/g, '').replace(/<!--parts-end-->/g, '');
   }
 
-  /* A part's source ends with the "---" that separates it from the next part.
-     In a single-part document that rule is a stray, and it doubles up with the
-     one introduced before the practice questions. */
+  /* A part's source ends with the "---" that separates it from the next part. */
   function trimRule(md) { return md.replace(/\n-{3,}\s*$/, '\n'); }
 
-  function add(md) {
+  function minutes(md) {
+    var n = md.replace(/\$[^$]*\$/g, '').split(/\s+/).length;
+    return Math.max(2, Math.round(n / 190));
+  }
+
+  function add(md, into) {
     var d = document.createElement('div');
-    body.appendChild(d);
+    (into || body).appendChild(d);
     T.renderMarkdown(d, md);
     return d;
+  }
+
+  /* ---------- part switcher ---------- */
+
+  function partSwitcher(doc, current) {
+    if (doc.parts.length < 2) return;
+    var nav = document.createElement('nav');
+    nav.className = 'partbar';
+    nav.setAttribute('aria-label', 'Parts of this guide');
+    var html = '<a href="guide.html?r=' + slug + '"' + (current ? '' : ' class="on"') + '>All</a>';
+    doc.parts.forEach(function (p, i) {
+      html += '<a href="guide.html?r=' + slug + '&part=' + p.id + '"' +
+              (current && current.id === p.id ? ' class="on"' : '') + '>' +
+              '<b>' + (i + 1) + '</b>' + T.escapeHtml(p.title) + '</a>';
+    });
+    nav.innerHTML = html;
+    body.appendChild(nav);
   }
 
   /* ---------- the whole guide ---------- */
@@ -65,7 +86,11 @@
     document.title = bank.title + ' — The Economist’s Toolkit';
     links(null);
     add(clean(doc.intro));
-    doc.parts.forEach(function (p) { add(clean(p.md)); });
+    doc.parts.forEach(function (p) {
+      var d = add(clean(p.md));
+      T.markTerms(d, p.vocab);
+      vocabBox(p, d);
+    });
     add(clean(doc.tail));
     practice(bank.items.filter(function (i) { return i.inGuide; }), null);
     whereNext(null);
@@ -79,9 +104,10 @@
     links(part);
 
     var crumb = document.createElement('p');
-    crumb.className = 'meta';
+    crumb.className = 'meta crumb';
     crumb.innerHTML = '<a href="guide.html?r=' + slug + '">' + T.escapeHtml(bank.title) + '</a>' +
-                      ' &middot; part ' + (n + 1) + ' of ' + doc.parts.length;
+                      ' &middot; part ' + (n + 1) + ' of ' + doc.parts.length +
+                      ' &middot; about ' + minutes(part.md) + ' min';
     body.appendChild(crumb);
 
     var h1 = document.createElement('h1');
@@ -89,8 +115,10 @@
     h1.style.marginTop = '.2rem';
     body.appendChild(h1);
 
-    // The part opens with its own "## N. Title" in the source; the <h1> above replaces it.
-    add(trimRule(clean(part.md)).replace(/^##[^\n]*\n/m, ''));
+    var d = add(trimRule(clean(part.md)).replace(/^##[^\n]*\n/m, ''));
+    T.markTerms(d, part.vocab);
+    vocabBox(part, body);
+
     practice(bank.items.filter(function (i) { return i.inGuide && i.part === part.id; }), part);
 
     var nav = document.createElement('div');
@@ -105,17 +133,27 @@
     }
     body.appendChild(nav);
 
-    add('---\n\nThe rules, the key takeaways and the course mapping are at the end of the ' +
-        '[full guide](guide.html?r=' + slug + '), which has all three parts on one page.');
     whereNext(part);
   }
 
   /* ---------- shared bits ---------- */
 
+  function vocabBox(part, into) {
+    if (!part.vocab || !part.vocab.length) return;
+    var box = document.createElement('aside');
+    box.className = 'vocab';
+    var html = '<h3>New words from this part</h3><dl>';
+    part.vocab.forEach(function (v) {
+      html += '<dt>' + T.escapeHtml(v.term) + '</dt><dd>' + T.escapeHtml(v.def) + '</dd>';
+    });
+    box.innerHTML = html + '</dl>';
+    into.appendChild(box);
+  }
+
   function links(part) {
     var q = part ? '&part=' + part.id : '';
     document.getElementById('res-links').innerHTML =
-      '<a class="btn" href="quiz.html?r=' + slug + q + '">Socratic quiz</a>' +
+      '<a class="btn" href="quiz.html?r=' + slug + q + '">Test yourself</a>' +
       '<a class="btn btn-ghost" href="exercises.html?r=' + slug + q + '">More practice</a>' +
       '<a class="btn btn-quiet" href="solutions.html?r=' + slug + q + '">Worked solutions</a>';
   }
@@ -124,10 +162,10 @@
     if (!items.length) return;
     body.appendChild(document.createElement('hr'));
     var h = document.createElement('h2');
-    h.textContent = 'Practice Questions';
+    h.textContent = 'Have a go';
     body.appendChild(h);
-    add('A few questions to check that the ideas above have landed. Have a go before opening the ' +
-        'solution — the point is not the answer, it is noticing which step you hesitated on.');
+    add('Try these before you open anything. The useful bit is not the answer — it is ' +
+        'noticing which step made you pause.');
 
     items.forEach(function (it, n) {
       var card = document.createElement('div');
@@ -140,7 +178,7 @@
 
       var d = document.createElement('details');
       d.className = 'soln';
-      d.innerHTML = '<summary>Show the worked solution</summary>';
+      d.innerHTML = '<summary>Show me how it is done</summary>';
       var db = document.createElement('div');
       db.className = 'soln-body';
       d.appendChild(db);
@@ -157,14 +195,14 @@
   function whereNext(part) {
     var q = part ? '&part=' + part.id : '';
     var scope = part ? 'this part' : 'the whole guide';
-    add('### Where to go next\n\n' +
-        'If those felt comfortable, go to **[more practice](exercises.html?r=' + slug + q + ')** — ' +
-        'the full set for ' + scope + ', with harder questions and a ' +
-        '[separate solutions sheet](solutions.html?r=' + slug + q + ').\n\n' +
-        'If any of them felt shaky, try the **[Socratic quiz](quiz.html?r=' + slug + q + ')** instead. ' +
-        'It asks one question at a time and responds to the particular mistake you made, which is ' +
-        'more useful than reading a solution when you already know the answer.\n\n' +
-        'And if something here does not click, that is worth saying out loud rather than working ' +
-        'around — ask in class or in office hours.');
+    add('### Where next\n\n' +
+        'Those felt fine? Go and get **[more practice](exercises.html?r=' + slug + q + ')** — ' +
+        'the full set for ' + scope + ', harder questions included, with a ' +
+        '[solutions sheet](solutions.html?r=' + slug + q + ') kept separately so you are not ' +
+        'tempted.\n\nAny of them felt shaky? **[Test yourself](quiz.html?r=' + slug + q + ')** ' +
+        'instead. It takes one question at a time and answers the mistake you actually made, ' +
+        'which beats re-reading a solution when you already know what it says.\n\n' +
+        'And if something here simply has not clicked, say so rather than working around it ' +
+        '— in class, or in office hours. That is genuinely what the time is for.');
   }
 })();

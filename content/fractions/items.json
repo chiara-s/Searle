@@ -10,15 +10,73 @@
   "parts": [
     {
       "id": "simplifying",
-      "title": "Simplifying"
+      "title": "Simplifying",
+      "vocab": [
+        {
+          "term": "numerator",
+          "def": "The number on the top of a fraction."
+        },
+        {
+          "term": "denominator",
+          "def": "The number underneath. It tells you what size the pieces are."
+        },
+        {
+          "term": "common factor",
+          "def": "A number that divides the top and the bottom exactly. Cancelling one is what simplifying is."
+        },
+        {
+          "term": "lowest terms",
+          "def": "A fraction with no common factors left. As simple as it is going to get."
+        },
+        {
+          "term": "opportunity cost",
+          "def": "What you give up to get something. In this guide, almost always a fraction."
+        }
+      ]
     },
     {
       "id": "multiplying-and-dividing",
-      "title": "Multiplying and dividing"
+      "title": "Multiplying and dividing",
+      "vocab": [
+        {
+          "term": "reciprocal",
+          "def": "A fraction turned upside down. Dividing by a number is multiplying by its reciprocal, and any number times its own reciprocal is 1."
+        },
+        {
+          "term": "common denominator",
+          "def": "A shared bottom number, so two fractions can be added or compared. Not needed for multiplying."
+        },
+        {
+          "term": "absolute advantage",
+          "def": "Making more of something per worker. Tempting, and usually a red herring."
+        },
+        {
+          "term": "comparative advantage",
+          "def": "Giving up less to make something. This is the one that decides who should trade what."
+        }
+      ]
     },
     {
       "id": "fractions-in-algebra",
-      "title": "Fractions in algebra"
+      "title": "Fractions in algebra",
+      "vocab": [
+        {
+          "term": "term",
+          "def": "A piece of an expression separated by + or -. You may never cancel one."
+        },
+        {
+          "term": "factor",
+          "def": "A piece that is multiplied. These you may cancel."
+        },
+        {
+          "term": "coefficient",
+          "def": "The number multiplying a letter. In y = 4 - (2/3)x, the coefficient on x is -2/3, and that is the slope."
+        },
+        {
+          "term": "intercept",
+          "def": "Where a line meets an axis. On a budget line it is income divided by the price of the good on that axis."
+        }
+      ]
     }
   ],
   "items": [
