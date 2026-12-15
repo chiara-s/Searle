@@ -1,0 +1,228 @@
+# Economics Skills Resources — Searle Fellowship
+
+**Working document.** Last updated: December 2026. Supersedes the October 2026 plan and
+the "v2" revision made after mentor feedback.
+
+Status conventions used throughout: **Proposed** (agreed in principle, not written),
+**Drafting** (being written now), **Draft complete** (written, not yet used with students),
+**Piloted** (used with students), **Revised** (updated after student feedback).
+Nothing is described as finished before it has been used.
+
+---
+
+## 1. The central question
+
+> What are the small, transferable skills that make economics easier to learn, and how can
+> we help students develop them independently?
+
+Students can understand the intuition behind an economic concept and still get stuck on a
+problem, because they are uncomfortable with the arithmetic, the graph, or the way the
+question is written. If a student has to stop and think hard about what a percentage change
+is, they have very little attention left for what an elasticity means.
+
+The idea is to identify those underlying skills and write short resources students can use
+on their own: in their first economics course, while deciding whether to major or minor, or
+while preparing for something more quantitative. The skills should be useful outside
+economics too.
+
+## 2. Why this is the project, not a different one
+
+The resources are organised **by skill, not by topic**. "How to calculate a percentage
+change" is needed in macro, in micro, in finance and in econometrics, so it should be one
+resource a student can find whenever they need it — not a paragraph buried in a week 3
+handout. "How to read a graph" should teach something more general than reading a supply
+and demand diagram.
+
+Two constraints we have agreed on:
+
+- **This is not remedial mathematics.** Some students manipulate equations easily but
+  struggle to interpret them. Others have good economic intuition and little numerical
+  confidence. Others can follow a worked example but cannot start an unfamiliar question.
+  The collection has to serve all three, and must never be framed as catch-up.
+- **Fluency, not procedure.** The point is that a student sees `8/3 × 3/8` and recognises
+  reciprocals, rather than converting to decimals and grinding it out. Knowing the procedure
+  is not the same as being fluent, and only fluency frees up attention for the economics.
+
+## 3. What each resource contains
+
+Four components per skill:
+
+| Component | What it is |
+|---|---|
+| Concept guide | Short explanation: intuition, technique, worked example, common mistakes. 5–15 minutes. |
+| Practice exercises | Easy, medium and hard questions. |
+| Worked solutions | Separate. Every question, including the easy ones, worked in full. |
+| Socratic quiz | Interactive. The student attempts first; feedback responds to the specific mistake. |
+
+Guide template (seven sections, following the format already used in the behavioural
+economics guides):
+
+1. Why should you care? — a concrete reason, 2–3 sentences
+2. The intuition — one short paragraph, no jargon
+3. The technique — 1–3 steps
+4. Let's work through an example — one example, every step shown
+5. Common mistakes — one or two genuinely tempting errors
+6. Your turn! — exercises
+7. Solutions — separate file
+
+Plus a **Where will I use this?** section mapping the skill to specific courses, and to life
+outside economics.
+
+### Difficulty levels
+
+| Level | What the student should demonstrate |
+|---|---|
+| Easy | Apply one technique correctly, and understand why it works |
+| Medium | Combine techniques, or apply one in a familiar economic context |
+| Hard | Work through an unfamiliar problem: decide which method to use, and interpret the result |
+
+### Socratic quiz principles
+
+- The student must attempt an answer before receiving any help.
+- Feedback depends on the mistake made, not just on being wrong.
+- Hints become progressively more explicit.
+- The student can retry after feedback.
+- Questions move gradually further from the worked example.
+- The last question tests whether the skill transfers to a new context.
+
+The aim is not to tell students whether they are right. It is to help them notice and
+correct their own misconceptions.
+
+## 4. Phase 1 scope
+
+Restricted to **ECON 201 and ECON 202**. A narrower audience makes the pilot coherent, and
+the published course descriptions make algebra, graphing, scarcity, choice and economic
+reasoning the natural starting points. The wider catalogue in §7 is kept for later phases,
+not deleted.
+
+| Priority | Resource | What to emphasise | Status |
+|---|---|---|---|
+| 1 | Fractions | Simplify before calculating; cancel factors; reciprocals; avoid unnecessary decimals | Drafting |
+| 2 | Opportunity cost | Identifying what is actually given up | Proposed |
+| 3 | PPFs | The frontier, feasible choices, efficiency, what the slope means | Proposed |
+| 4 | Comparative advantage | Computing opportunity costs; absolute vs comparative; gains from trade | Proposed |
+| 5 | Percentages | Quick calculation; percentage change; percentage points | Proposed |
+| 6 | Graphs and slopes | Interpreting relationships, not memorising diagrams | Proposed |
+
+Resources 2, 3 and 4 are a **connected sequence**. Each has its own guide and exercises, but
+the skills build: opportunity cost is the idea, the PPF is where you see it, comparative
+advantage is what you do with it. Fractions sits underneath all three, because every one of
+them ends in a ratio.
+
+## 5. Open decisions
+
+| # | Decision | Status |
+|---|---|---|
+| 1 | Fractions as one document or three short guides | Settled — see `decisions.md` ADR-002 |
+| 2 | How much of the Socratic quiz is a structured AI conversation vs a separate interface | Settled for the prototype — see ADR-003 |
+| 3 | Whether every skill must follow exactly the same format | Open |
+| 4 | Where students find the resources, and how they are pointed at them | Open |
+| 5 | Whether to distinguish essential from advanced skills in the catalogue | Open |
+| 6 | Evaluation design, and whether it needs IRB review | Open — blocking for publication, see §6 |
+
+## 6. Evaluation
+
+What an initial evaluation could look at:
+
+- Whether students find the material understandable and useful.
+- Whether they can solve problems immediately after using a resource.
+- Whether they retain the skill after a delay.
+- Whether they can transfer it to an unfamiliar question.
+- Whether guided Socratic practice beats conventional exercises.
+- Which skills students report as hardest.
+
+One distinctive angle worth keeping: measure not only whether students get answers right,
+but whether they get better at **identifying and correcting their own mistakes**. The quiz
+engine logs which misconception each wrong answer triggered, so this is measurable rather
+than merely assertable.
+
+The design depends on how students access the resources and how many take part. If any of
+this is to be published as SoTL, the human-subjects question has to be settled before data
+is collected, not after.
+
+## 7. Full skill catalogue (later phases)
+
+Retained from the October plan. Course associations are provisional.
+
+### A. Quantitative skills
+
+| Skill | Resource | Courses |
+|---|---|---|
+| Mental arithmetic | Multiplication, division and estimation without a calculator | 201, 202 |
+| Percentages | Computing percentages quickly | 201, 202 |
+| Percentage changes | Calculating and interpreting relative changes | 201, 202, 281 |
+| Percentage points | Distinguishing percentages from percentage-point changes | 201, 281 |
+| Ratios and proportions | Working with fractions, ratios and relative quantities | 202 |
+| Weighted averages | Calculating and interpreting weighted means | 201, 281 |
+| Rearranging equations | Isolating unknown variables | 202, 310 |
+| Simultaneous equations | Solving by substitution and elimination | 202, 310 |
+| Translating words into equations | Expressing economic relationships mathematically | 202, 310 |
+| Graphs and axes | Reading and interpreting graphs | 201, 202 |
+| Slopes and intercepts | Calculating and interpreting slopes | 201, 202, 281 |
+| Movements and shifts | Changes along a relationship vs changes in the relationship | 201, 202 |
+| Areas under curves | Calculating and interpreting areas | 202, 310 |
+| Average and marginal | Totals, averages and marginal values | 202, 310 |
+| Optimization | Maxima, minima and first-order conditions | 310 |
+
+### B. Economic reasoning
+
+| Skill | Resource | Courses |
+|---|---|---|
+| Opportunity cost | Identifying the next-best alternative | 201, 202 |
+| Sunk costs | Which costs should affect a decision | 202 |
+| Marginal thinking | Costs and benefits of an additional unit | 202, 310 |
+| Incentives | How behaviour responds to changing incentives | 201, 202 |
+| Constraints | How resources limit feasible choices | 202, 310 |
+| Comparative statics | How outcomes change when a condition changes | 201, 202, 310 |
+| Ceteris paribus | The role of holding other variables constant | 201, 202 |
+| Positive and normative | Factual claims vs value judgments | 201, 202 |
+| Models and assumptions | Why economists simplify, and when it matters | All |
+
+### C. Understanding evidence and uncertainty
+
+| Skill | Resource | Courses |
+|---|---|---|
+| Expected values | Evaluating uncertain outcomes | 202, 281 |
+| Conditional probability | Probabilities given additional information | 281 |
+| Bayesian reasoning | Updating beliefs using new evidence | 281, behavioural |
+| Averages and distributions | Means, medians and dispersion | 201, 281 |
+| Correlation and causation | Associations vs causal relationships | 281 |
+| Selection bias | How samples distort conclusions | 281 |
+| Experiments | Randomization and causal identification | 281 |
+| Nominal and real | Money values vs purchasing power | 201 |
+| Growth rates | Growth, and changes in growth | 201 |
+| Stocks and flows | Point-in-time vs over-a-period quantities | 201 |
+
+### D. Problem-solving and communication
+
+| Skill | Resource | Courses |
+|---|---|---|
+| Approaching unfamiliar questions | What is known, unknown and required | All |
+| Checking answers | Units, substitution and intuition | All |
+| Choosing a representation | Graph, equation, table or explanation | All |
+| Counterexamples | Testing whether a general claim is true | All |
+| Necessary and sufficient | The logical structure of arguments | All |
+| Explaining a mechanism | Moving from what happens to why | All |
+| True/False/Uncertain | Making and justifying precise claims | 201, 202 |
+| Interpreting results | What a calculation means, in words | All |
+| Reading research | Questions, methods and conclusions | 281+ |
+
+## 8. Current status
+
+Done:
+
+- Central question defined.
+- Skill catalogue drafted (above).
+- Skill-based rather than topic-based approach agreed.
+- Four components per resource agreed.
+- Phase 1 narrowed to ECON 201/202 after mentor feedback.
+- Three difficulty levels with full worked solutions agreed.
+- Repository and public site created.
+- Socratic quiz engine prototyped on the fractions item bank.
+
+Next:
+
+- Finish the fractions resource and use it with students.
+- Build opportunity cost → PPF → comparative advantage as a sequence.
+- Settle the evaluation design and the human-subjects question.
+- Decide how students are pointed at the resources.

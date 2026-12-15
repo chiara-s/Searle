@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/lib/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/lib/marked.umd.js"></script>
+  <script defer src="assets/lib/katex/katex.min.js"></script>
+  <script defer src="assets/lib/katex/auto-render.min.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <title>The Economist's Toolkit</title>
+  <meta name="description" content="Short, skill-based resources for students in introductory economics at Northwestern.">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="index.html">The Economist&rsquo;s Toolkit</a>
+  <nav><a href="index.html">Resources</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="wrap" id="main">
+  <div class="prose">
+    <h1>The Economist&rsquo;s Toolkit</h1>
+    <p class="lede">Short resources for the small skills that make economics easier to learn.</p>
+
+    <p>You can understand the intuition behind an economic idea perfectly well and still get
+    stuck on a problem &mdash; because of the arithmetic, or the graph, or the way the question
+    is written. If you have to stop and think hard about what a percentage change is, there is
+    very little attention left over for what an elasticity means.</p>
+
+    <p>These resources are about that layer. Each one takes about ten minutes, assumes almost
+    nothing, and is organised by <strong>skill rather than by topic</strong>, so you can come
+    back to it from any course that needs it.</p>
+
+    <div class="note">
+      <span class="note-label">This is not catch-up material</span>
+      <p>Some students rearrange equations easily but find them hard to interpret. Others have
+      good economic intuition and little numerical confidence. Others can follow a worked
+      example but freeze on an unfamiliar question. All three are normal, none of them is a
+      deficiency, and these resources are built for all three.</p>
+    </div>
+  </div>
+
+  <h2>Resources</h2>
+  <div class="card-grid" id="cards"></div>
+
+  <div class="prose">
+    <h2>How each resource works</h2>
+    <p>Every skill comes with four things:</p>
+    <ul>
+      <li><strong>A guide</strong> &mdash; the intuition, the technique, one worked example, and
+      the mistakes that are genuinely tempting rather than merely possible.</li>
+      <li><strong>Practice exercises</strong> at three levels: easy, medium and hard.</li>
+      <li><strong>Worked solutions</strong>, separately, for every question including the easy
+      ones &mdash; because the method matters more than the answer.</li>
+      <li><strong>A Socratic quiz</strong>, which asks you one question at a time and responds to
+      the particular mistake you made rather than just telling you that you were wrong.</li>
+    </ul>
+    <p>Nothing you type into the quiz leaves your browser. There is no account, no sign-in, and
+    nothing is recorded anywhere.</p>
+  </div>
+</main>
+
+<footer class="site"><div class="wrap">
+  <p>Built as a Searle Fellowship project at Northwestern University.
+  <a href="about.html">About this project</a>.</p>
+</div></footer>
+
+<script>
+(function () {
+  var RESOURCES = [
+    { slug: 'fractions', title: 'Fractions', ready: true,
+      blurb: 'Simplify before you calculate, spot reciprocals, and keep a ratio looking like a ratio.' },
+    { slug: 'opportunity-cost', title: 'Opportunity cost', ready: false,
+      blurb: 'Working out what is actually given up when you make a choice.' },
+    { slug: 'ppf', title: 'Production possibility frontiers', ready: false,
+      blurb: 'The frontier, feasible choices, efficiency, and what the slope is telling you.' },
+    { slug: 'comparative-advantage', title: 'Comparative advantage', ready: false,
+      blurb: 'Opportunity costs again: absolute versus comparative, and where the gains from trade come from.' },
+    { slug: 'percentages', title: 'Percentages', ready: false,
+      blurb: 'Quick calculation, percentage changes, and the difference a percentage point makes.' },
+    { slug: 'graphs-and-slopes', title: 'Graphs and slopes', ready: false,
+      blurb: 'Reading a relationship off a diagram instead of memorising the diagram.' }
+  ];
+  var box = document.getElementById('cards');
+  RESOURCES.forEach(function (r) {
+    var c = document.createElement('div');
+    c.className = 'card';
+    var links = r.ready
+      ? '<a href="guide.html?r=' + r.slug + '">Guide</a>' +
+        '<a href="exercises.html?r=' + r.slug + '">Exercises</a>' +
+        '<a href="solutions.html?r=' + r.slug + '">Solutions</a>' +
+        '<a href="quiz.html?r=' + r.slug + '">Quiz</a>'
+      : '';
+    c.innerHTML =
+      '<span class="pill ' + (r.ready ? 'pill-ready">Ready' : 'pill-soon">In preparation') + '</span>' +
+      '<h3>' + r.title + '</h3><p>' + r.blurb + '</p>' +
+      '<div class="card-links">' + links + '</div>';
+    box.appendChild(c);
+  });
+})();
+</script>
+</body>
+</html>

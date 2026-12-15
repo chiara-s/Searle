@@ -1,0 +1,7 @@
+.DS_Store
+Thumbs.db
+*.swp
+node_modules/
+# Student data never belongs in the repository.
+assessment/data/
+*-attempts.json

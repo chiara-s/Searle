@@ -1,0 +1,677 @@
+{
+  "slug": "fractions",
+  "title": "Fractions",
+  "subtitle": "Simplify before you calculate, and keep the ratio visible.",
+  "minutes": 12,
+  "courses": [
+    "ECON 201",
+    "ECON 202"
+  ],
+  "parts": [
+    {
+      "id": "simplifying",
+      "title": "Simplifying"
+    },
+    {
+      "id": "multiplying-and-dividing",
+      "title": "Multiplying and dividing"
+    },
+    {
+      "id": "fractions-in-algebra",
+      "title": "Fractions in algebra"
+    }
+  ],
+  "items": [
+    {
+      "id": "fr-e1",
+      "level": "easy",
+      "part": "simplifying",
+      "skill": "Cancelling common factors",
+      "prompt": "Simplify $\\dfrac{84}{36}$ as far as it will go.",
+      "answerType": "fraction",
+      "accept": [
+        "7/3"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "2.33",
+            "2.333",
+            "2.3333",
+            "2.34",
+            "2.3"
+          ],
+          "note": "That is the right number, but the question asked you to simplify. Leave it as $\\frac{7}{3}$ — the 7 and the 3 are telling you that three units cost seven, which the decimal hides."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "partial",
+          "label": "Stopped simplifying too early",
+          "match": [
+            "42/18",
+            "21/9",
+            "28/12",
+            "14/6"
+          ],
+          "feedback": "Good — you are going the right way, and that is a genuine simplification. But you are not finished: is there still a number that divides both the top and the bottom?"
+        },
+        {
+          "id": "subtract",
+          "label": "Subtracted instead of dividing",
+          "match": [
+            "48",
+            "48/0",
+            "2/1"
+          ],
+          "feedback": "Simplifying means *dividing* the top and the bottom by the same number, not subtracting. Try dividing both by 2 and see what you get."
+        }
+      ],
+      "hints": [
+        "Start with the easiest common factor there is. Are both 84 and 36 even?",
+        "Dividing by 2 twice gets you to $\\frac{21}{9}$. Now: what number divides both 21 and 9?",
+        "Both 21 and 9 are divisible by 3. $21 \\div 3 = 7$ and $9 \\div 3 = 3$."
+      ],
+      "solution": "Both numbers are even, so divide both by 2:\n\n$$\\frac{84}{36} = \\frac{42}{18}$$\n\nStill both even, so divide by 2 again:\n\n$$\\frac{42}{18} = \\frac{21}{9}$$\n\nNow 2 no longer works, but 3 divides both:\n\n$$\\frac{21}{9} = \\frac{7}{3}$$\n\nNothing divides both 7 and 9, so this is as far as it goes. **Answer: $\\frac{7}{3}$.**\n\nYou could also have spotted that 12 divides both at the start, and gone straight there. Both\nroutes are fine — taking out small factors repeatedly is usually faster than hunting for the\nlargest one.",
+      "variant": {
+        "prompt": "Now try $\\dfrac{90}{54}$.",
+        "accept": [
+          "5/3"
+        ],
+        "solution": "Divide both by 2: $\\frac{45}{27}$. Divide both by 9: $\\frac{5}{3}$. (Or divide both by 18 in one step.) **Answer: $\\frac{5}{3}$.**"
+      }
+    },
+    {
+      "id": "fr-e2",
+      "level": "easy",
+      "part": "multiplying-and-dividing",
+      "skill": "Recognising reciprocals",
+      "prompt": "Work out $\\dfrac{8}{3} \\times \\dfrac{3}{8}$.",
+      "answerType": "fraction",
+      "accept": [
+        "1",
+        "1/1"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "1.000125",
+            "1.0001",
+            "1.00"
+          ],
+          "note": "Right answer, but that trailing rounding error is the sign you went through decimals. The fractions cancel exactly, so the answer is exactly 1."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "unsimplified",
+          "label": "Multiplied out without cancelling",
+          "match": [
+            "24/24"
+          ],
+          "feedback": "That is correct, and it simplifies. $\\frac{24}{24}$ is just 1. Worth noticing you could have seen that before multiplying: the 8s and the 3s cancel against each other."
+        },
+        {
+          "id": "added",
+          "label": "Added instead of multiplying",
+          "match": [
+            "16/11",
+            "11/16",
+            "16/6",
+            "11/11"
+          ],
+          "feedback": "It looks like you added the tops and the bottoms. Multiplying fractions is simpler than that: tops times tops, bottoms times bottoms, and no common denominator needed."
+        },
+        {
+          "id": "squared",
+          "label": "Paired the numbers up wrongly",
+          "match": [
+            "64/9",
+            "9/64"
+          ],
+          "feedback": "Check which numbers are on top and which are underneath. The tops are 8 and 3; the bottoms are 3 and 8."
+        }
+      ],
+      "hints": [
+        "Before calculating anything, look at the two fractions side by side. How is the second one related to the first?",
+        "The second fraction is the first one turned upside down. That means the 8 on the top cancels the 8 on the bottom, and the 3 on the top cancels the 3 on the bottom.",
+        "Everything cancels, so you are left with 1 over 1."
+      ],
+      "solution": "The second fraction is the **reciprocal** of the first — the same fraction upside down.\n\nCancel across the multiplication. The 8 on the top of the first cancels with the 8 on the\nbottom of the second; the 3 on the bottom of the first cancels with the 3 on the top of the\nsecond:\n\n$$\\frac{8}{3} \\times \\frac{3}{8} = \\frac{8 \\times 3}{3 \\times 8} = \\frac{24}{24} = 1$$\n\n**Answer: 1.**\n\nAny number multiplied by its reciprocal is 1. This is worth holding onto, because in\ncomparative advantage questions the opportunity cost of A in terms of B and the opportunity\ncost of B in terms of A are always reciprocals of each other.",
+      "variant": {
+        "prompt": "Now try $\\dfrac{5}{12} \\times \\dfrac{12}{5}$.",
+        "accept": [
+          "1",
+          "1/1"
+        ],
+        "solution": "Reciprocals again — the 5s cancel and the 12s cancel. **Answer: 1.**"
+      }
+    },
+    {
+      "id": "fr-e3",
+      "level": "easy",
+      "part": "multiplying-and-dividing",
+      "skill": "Dividing by a fraction",
+      "prompt": "Work out $\\dfrac{1}{2} \\div \\dfrac{1}{4}$.",
+      "answerType": "fraction",
+      "accept": [
+        "2",
+        "2/1"
+      ],
+      "misconceptions": [
+        {
+          "id": "multiplied",
+          "label": "Multiplied instead of flipping",
+          "match": [
+            "1/8",
+            "0.125"
+          ],
+          "feedback": "You multiplied the two fractions. Dividing is different: flip the second fraction over, then multiply. Also worth a sanity check — you divided by a number smaller than 1, so the answer has to come out *bigger* than $\\frac{1}{2}$, not smaller."
+        },
+        {
+          "id": "flipped-wrong",
+          "label": "Flipped the first fraction",
+          "match": [
+            "1/2",
+            "0.5",
+            "8"
+          ],
+          "feedback": "Check which fraction gets flipped. It is the one you are dividing *by* — the second one."
+        }
+      ],
+      "hints": [
+        "Try asking it in words: how many quarters fit into a half?",
+        "Dividing by a fraction is the same as multiplying by its reciprocal. The reciprocal of $\\frac{1}{4}$ is $\\frac{4}{1}$.",
+        "So the calculation is $\\frac{1}{2} \\times \\frac{4}{1}$."
+      ],
+      "solution": "Flip the second fraction and multiply:\n\n$$\\frac{1}{2} \\div \\frac{1}{4} = \\frac{1}{2} \\times \\frac{4}{1} = \\frac{4}{2} = 2$$\n\n**Answer: 2.**\n\nThe sanity check: dividing by a number *less than 1* always makes the result bigger. If your\nanswer came out smaller than $\\frac{1}{2}$, something went wrong. And in words the answer is\nobvious — two quarters fit into a half.",
+      "variant": {
+        "prompt": "Now try $\\dfrac{2}{3} \\div \\dfrac{1}{6}$.",
+        "accept": [
+          "4",
+          "4/1"
+        ],
+        "solution": "Flip and multiply: $\\frac{2}{3} \\times \\frac{6}{1} = \\frac{12}{3} = 4$. **Answer: 4.**"
+      }
+    },
+    {
+      "id": "fr-e4",
+      "level": "easy",
+      "part": "fractions-in-algebra",
+      "skill": "Simplifying with letters",
+      "prompt": "Simplify $\\dfrac{2Q}{6}$.",
+      "answerType": "fraction",
+      "accept": [
+        "q/3",
+        "1q/3",
+        "(1/3)q",
+        "q/3.0"
+      ],
+      "misconceptions": [
+        {
+          "id": "subtracted",
+          "label": "Subtracted from the denominator",
+          "match": [
+            "q/4",
+            "2q/4"
+          ],
+          "feedback": "It looks like you took 2 away from the 6. Simplifying means dividing both the top and the bottom by the same number, not subtracting."
+        },
+        {
+          "id": "cancelled-q",
+          "label": "Cancelled the letter",
+          "match": [
+            "2/6",
+            "1/3"
+          ],
+          "feedback": "The $Q$ has not gone anywhere — nothing on the bottom cancels it. Only the 2 and the 6 share a factor."
+        }
+      ],
+      "hints": [
+        "Ignore the $Q$ for a second. What does $\\frac{2}{6}$ simplify to?",
+        "$\\frac{2}{6} = \\frac{1}{3}$. Now put the $Q$ back on the top.",
+        "The answer is $\\frac{Q}{3}$."
+      ],
+      "solution": "The letter changes nothing. The 2 on the top and the 6 on the bottom share a factor of 2:\n\n$$\\frac{2Q}{6} = \\frac{Q}{3}$$\n\n**Answer: $\\frac{Q}{3}$.**\n\nThe $Q$ stays where it is, because there is no $Q$ on the bottom to cancel it against. The\nrule is the same one as with numbers: you can only cancel something that appears as a factor\non both the top and the bottom.",
+      "variant": {
+        "prompt": "Now simplify $\\dfrac{15P}{25}$.",
+        "accept": [
+          "3p/5",
+          "(3/5)p"
+        ],
+        "solution": "15 and 25 share a factor of 5. $\\frac{15P}{25} = \\frac{3P}{5}$. **Answer: $\\frac{3P}{5}$.**"
+      }
+    },
+    {
+      "id": "fr-m1",
+      "level": "medium",
+      "part": "simplifying",
+      "skill": "Opportunity cost as a ratio",
+      "prompt": "A country can produce either 84 units of food or 36 units of clothing.\n\nWhat is the opportunity cost of **one unit of food**, in units of clothing?",
+      "answerType": "fraction",
+      "accept": [
+        "3/7"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "0.43",
+            "0.428",
+            "0.4286",
+            "0.429"
+          ],
+          "note": "Right value, but leave it as $\\frac{3}{7}$ — that tells you seven units of food cost three of clothing, which is a much more useful thing to be holding in your head."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "match": [
+            "7/3",
+            "21/9",
+            "84/36",
+            "2.33",
+            "2.333"
+          ],
+          "feedback": "That is the opportunity cost of one unit of **clothing**, in food. The question asked for the other direction. The two are reciprocals of each other — so flip it over."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted the quantities",
+          "match": [
+            "48",
+            "-48"
+          ],
+          "feedback": "Opportunity cost is a *ratio*, not a difference. Ask: giving up all the food gets me how much clothing? Then divide to get the cost of one unit."
+        }
+      ],
+      "hints": [
+        "Opportunity cost of one unit of food = how much clothing you have to give up to get it.",
+        "All 84 units of food cost you all 36 units of clothing. So one unit of food costs $\\frac{36}{84}$ units of clothing.",
+        "Now simplify $\\frac{36}{84}$: both divide by 12."
+      ],
+      "solution": "Producing all 84 units of food means giving up all 36 units of clothing. So\n\n$$\\text{cost of 1 unit of food} = \\frac{36}{84} \\text{ units of clothing}$$\n\nSimplify — both are divisible by 12:\n\n$$\\frac{36}{84} = \\frac{3}{7}$$\n\n**Answer: $\\frac{3}{7}$ units of clothing.**\n\nNotice this is the reciprocal of the $\\frac{7}{3}$ from the guide, which was the cost of one\nunit of *clothing* in food. That is always true, and it is a free check: whenever you have\nworked out an opportunity cost in one direction, you get the other direction by flipping the\nfraction. No recalculation needed.",
+      "variant": {
+        "prompt": "Same country. What is the opportunity cost of **three** units of food, in clothing?",
+        "accept": [
+          "9/7"
+        ],
+        "solution": "Three times $\\frac{3}{7}$ is $\\frac{9}{7}$. **Answer: $\\frac{9}{7}$ units of clothing** (a little over one)."
+      }
+    },
+    {
+      "id": "fr-m2",
+      "level": "medium",
+      "part": "multiplying-and-dividing",
+      "skill": "Cancelling before multiplying",
+      "prompt": "Work out $\\dfrac{3}{4} \\times \\dfrac{8}{9}$, simplified.",
+      "answerType": "fraction",
+      "accept": [
+        "2/3"
+      ],
+      "misconceptions": [
+        {
+          "id": "unsimplified",
+          "label": "Correct but not simplified",
+          "match": [
+            "24/36",
+            "12/18",
+            "8/12",
+            "6/9"
+          ],
+          "feedback": "That is the right number and it still simplifies. Find what divides both the top and the bottom. (And next time, cancelling *before* you multiply keeps the numbers small — you would have gone straight to $\\frac{2}{3}$.)"
+        },
+        {
+          "id": "added",
+          "label": "Added across",
+          "match": [
+            "11/13",
+            "11/4",
+            "13/11"
+          ],
+          "feedback": "It looks like you added. For multiplication you need no common denominator at all — multiply the tops together and the bottoms together."
+        },
+        {
+          "id": "cross",
+          "label": "Multiplied top by bottom",
+          "match": [
+            "27/32",
+            "32/27"
+          ],
+          "feedback": "Check the pairing: tops multiply with tops, bottoms with bottoms. You seem to have crossed them over."
+        }
+      ],
+      "hints": [
+        "Before multiplying anything, look for factors you can cancel diagonally between the two fractions.",
+        "The 3 on the top and the 9 on the bottom share a factor of 3. The 8 on the top and the 4 on the bottom share a factor of 4.",
+        "After cancelling you are left with $\\frac{1}{1} \\times \\frac{2}{3}$."
+      ],
+      "solution": "Cancel first. The 3 (top of the first) and the 9 (bottom of the second) share a factor of 3,\nbecoming 1 and 3. The 8 (top of the second) and the 4 (bottom of the first) share a factor of\n4, becoming 2 and 1:\n\n$$\\frac{3}{4} \\times \\frac{8}{9} = \\frac{1 \\times 2}{1 \\times 3} = \\frac{2}{3}$$\n\n**Answer: $\\frac{2}{3}$.**\n\nMultiplying first gives $\\frac{24}{36}$, which is the same number but still needs\nsimplifying, with bigger numbers to factorise. Cancelling first is strictly less work.",
+      "variant": {
+        "prompt": "Now try $\\dfrac{5}{6} \\times \\dfrac{9}{10}$.",
+        "accept": [
+          "3/4"
+        ],
+        "solution": "Cancel 5 against 10 (leaving 1 and 2) and 9 against 6 (leaving 3 and 2): $\\frac{1 \\times 3}{2 \\times 2} = \\frac{3}{4}$. **Answer: $\\frac{3}{4}$.**"
+      }
+    },
+    {
+      "id": "fr-m3",
+      "level": "medium",
+      "part": "fractions-in-algebra",
+      "skill": "Clearing fractions from an equation",
+      "prompt": "A firm splits its output across two plants. The first produces $\\dfrac{Q}{3}$ units and the second $\\dfrac{Q}{6}$ units, and together they produce 12 units.\n\nFind $Q$.",
+      "answerType": "number",
+      "accept": [
+        "24"
+      ],
+      "misconceptions": [
+        {
+          "id": "rhs",
+          "label": "Did not multiply the right-hand side",
+          "match": [
+            "4"
+          ],
+          "feedback": "You multiplied the left-hand side by 6 but left the 12 alone. Every term on **both** sides has to be multiplied — otherwise it is no longer the same equation."
+        },
+        {
+          "id": "stopped",
+          "label": "Stopped one step early",
+          "match": [
+            "72"
+          ],
+          "feedback": "Almost — 72 is the value of $3Q$, not of $Q$. One more step."
+        },
+        {
+          "id": "added-denoms",
+          "label": "Added the denominators",
+          "match": [
+            "108",
+            "2"
+          ],
+          "feedback": "Check how you combined $\\frac{Q}{3}$ and $\\frac{Q}{6}$. To add them you need a common denominator of 6, which makes them $\\frac{2Q}{6}$ and $\\frac{Q}{6}$."
+        }
+      ],
+      "hints": [
+        "Write the equation down first, then get rid of the fractions before doing anything else.",
+        "The common denominator is 6. Multiply every term — on both sides — by 6.",
+        "That gives $2Q + Q = 72$."
+      ],
+      "solution": "The equation is\n\n$$\\frac{Q}{3} + \\frac{Q}{6} = 12$$\n\nMultiply **every term on both sides** by the common denominator, 6:\n\n$$6 \\cdot \\frac{Q}{3} + 6 \\cdot \\frac{Q}{6} = 6 \\cdot 12$$\n\n$$2Q + Q = 72$$\n\n$$3Q = 72$$\n\n$$Q = 24$$\n\n**Answer: $Q = 24$.**\n\nCheck by substituting back: $\\frac{24}{3} = 8$, $\\frac{24}{6} = 4$, and $8 + 4 = 12$. That\ncheck takes a few seconds and catches almost every arithmetic slip, so it is worth doing\nevery time.",
+      "variant": {
+        "prompt": "Now solve $\\dfrac{Q}{2} + \\dfrac{Q}{5} = 14$.",
+        "accept": [
+          "20"
+        ],
+        "solution": "Multiply through by 10: $5Q + 2Q = 140$, so $7Q = 140$ and $Q = 20$. Check: $10 + 4 = 14$. **Answer: $Q = 20$.**"
+      }
+    },
+    {
+      "id": "fr-m4",
+      "level": "medium",
+      "part": "fractions-in-algebra",
+      "skill": "Reading a slope as a ratio",
+      "prompt": "A consumer faces prices $p_x = 2$ and $p_y = 3$ with income $m = 60$.\n\nWritten as $y = \\dfrac{m}{p_y} - \\dfrac{p_x}{p_y}x$, what is the **slope** of the budget line?",
+      "answerType": "fraction",
+      "accept": [
+        "-2/3"
+      ],
+      "misconceptions": [
+        {
+          "id": "sign",
+          "label": "Lost the minus sign",
+          "match": [
+            "2/3"
+          ],
+          "feedback": "The value is right but the sign is missing. A budget line slopes downwards — buying more of one good means buying less of the other — so the slope has to be negative."
+        },
+        {
+          "id": "flipped",
+          "label": "Inverted the price ratio",
+          "match": [
+            "-3/2",
+            "3/2"
+          ],
+          "feedback": "Check which price goes on top. The slope is $-\\frac{p_x}{p_y}$, so the price of the good on the *horizontal* axis goes on top."
+        },
+        {
+          "id": "intercept",
+          "label": "Gave the intercept",
+          "match": [
+            "20",
+            "-20"
+          ],
+          "feedback": "That is $\\frac{m}{p_y}$, the vertical intercept — where the line meets the $y$ axis. The slope is the coefficient on $x$."
+        }
+      ],
+      "hints": [
+        "The slope is the number multiplying $x$, including its sign.",
+        "That number is $-\\frac{p_x}{p_y}$. Substitute $p_x = 2$ and $p_y = 3$.",
+        "Income does not appear in the slope at all — it only moves the line, it does not tilt it."
+      ],
+      "solution": "The slope is the coefficient on $x$:\n\n$$-\\frac{p_x}{p_y} = -\\frac{2}{3}$$\n\n**Answer: $-\\frac{2}{3}$.**\n\nTwo things worth taking from this. First, income does not appear — $m$ sits in the intercept\n$\\frac{m}{p_y} = 20$, so changing income shifts the line without tilting it. Second, leave\nthe slope as $-\\frac{2}{3}$ rather than $-0.67$: in that form you can read straight off it\nthat three more units of $x$ cost you two units of $y$.",
+      "variant": {
+        "prompt": "Same formula, now with $p_x = 5$, $p_y = 4$, $m = 80$. What is the slope?",
+        "accept": [
+          "-5/4"
+        ],
+        "solution": "$-\\frac{p_x}{p_y} = -\\frac{5}{4}$. **Answer: $-\\frac{5}{4}$.** (The intercept is $\\frac{80}{4} = 20$, but that is not what was asked.)"
+      }
+    },
+    {
+      "id": "fr-h1",
+      "level": "hard",
+      "part": "simplifying",
+      "skill": "Opportunity cost from a movement along a PPF",
+      "prompt": "A country moves along its production possibility frontier from producing\n(120 food, 40 cloth) to producing (85 food, 54 cloth).\n\nWhat is the opportunity cost of **one unit of cloth**, in units of food?",
+      "answerType": "fraction",
+      "accept": [
+        "5/2"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "2.5"
+          ],
+          "note": "Correct. Still, $\\frac{5}{2}$ is the better form to carry forward: it says two units of cloth cost five of food, which is exactly the kind of statement the next part of a question tends to need."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "match": [
+            "2/5",
+            "14/35",
+            "0.4"
+          ],
+          "feedback": "That is the cost of one unit of *food* in cloth. The question asked for the cost of cloth, so you want food given up divided by cloth gained — flip it over."
+        },
+        {
+          "id": "levels",
+          "label": "Used the levels, not the changes",
+          "match": [
+            "120/40",
+            "3",
+            "85/54"
+          ],
+          "feedback": "Opportunity cost along a PPF comes from the *movement*, not from the endpoints. Work out how much food was given up and how much cloth was gained."
+        },
+        {
+          "id": "arith",
+          "label": "Slipped in the subtraction",
+          "match": [
+            "35/14",
+            "-35/14"
+          ],
+          "feedback": "The two changes are right — 35 food given up, 14 cloth gained — but check which goes on top. You want food per unit of cloth, so food is the numerator... and $\\frac{35}{14}$ does simplify."
+        }
+      ],
+      "hints": [
+        "Start with the two changes. How much food was given up, and how much cloth was gained?",
+        "Food falls by $120 - 85 = 35$. Cloth rises by $54 - 40 = 14$.",
+        "So 14 units of cloth cost 35 units of food, which makes one unit of cloth $\\frac{35}{14}$ — now simplify."
+      ],
+      "solution": "Work with the **changes**, not the levels.\n\nFood given up: $120 - 85 = 35$.\nCloth gained: $54 - 40 = 14$.\n\nSo 14 units of cloth cost 35 units of food, and one unit of cloth costs\n\n$$\\frac{35}{14}$$\n\nBoth are divisible by 7:\n\n$$\\frac{35}{14} = \\frac{5}{2}$$\n\n**Answer: $\\frac{5}{2}$ units of food**, or two and a half.\n\nTwo checks worth doing. The magnitude of the PPF's slope over this stretch is also\n$\\frac{5}{2}$ — opportunity cost and slope are the same thing, which is why reading a slope\nis a skill worth having. And the reverse direction is the reciprocal: one unit of food costs\n$\\frac{2}{5}$ of a unit of cloth.",
+      "variant": {
+        "prompt": "Same frontier. The country now moves from (85 food, 54 cloth) to (61 food, 62 cloth). What is the opportunity cost of one unit of cloth here?",
+        "accept": [
+          "3",
+          "3/1"
+        ],
+        "solution": "Food falls by 24, cloth rises by 8. $\\frac{24}{8} = 3$. **Answer: 3 units of food.** Note it has risen from $\\frac{5}{2}$ to 3 — that is the PPF bowing outwards, and it is what increasing opportunity cost means."
+      }
+    },
+    {
+      "id": "fr-h2",
+      "level": "hard",
+      "part": "fractions-in-algebra",
+      "skill": "Clearing fractions when a numerator is a sum",
+      "prompt": "Solve for $Q$:  $\\dfrac{Q+2}{2} + \\dfrac{Q}{3} = 7$",
+      "answerType": "fraction",
+      "accept": [
+        "36/5",
+        "7.2"
+      ],
+      "misconceptions": [
+        {
+          "id": "cancelled-term",
+          "label": "Cancelled a term out of the sum",
+          "match": [
+            "21/4",
+            "5.25"
+          ],
+          "feedback": "It looks like you simplified $\\frac{Q+2}{2}$ to $Q$. That is the trap: the 2 underneath divides the *whole* top, not just the $Q$. Check it with a number — at $Q=4$, $\\frac{4+2}{2} = 3$, which is not 4."
+        },
+        {
+          "id": "distribute",
+          "label": "Did not distribute across the bracket",
+          "match": [
+            "8"
+          ],
+          "feedback": "After multiplying by 6 you should have $3(Q+2)$, and the 3 multiplies *both* things inside the bracket: $3Q + 6$, not $3Q + 2$."
+        },
+        {
+          "id": "rhs",
+          "label": "Did not multiply the right-hand side",
+          "match": [
+            "6/5",
+            "1.2"
+          ],
+          "feedback": "The 7 on the right has to be multiplied by 6 as well. Every term, both sides."
+        }
+      ],
+      "hints": [
+        "Do not try to simplify $\\frac{Q+2}{2}$ on its own. Clear all the fractions first.",
+        "Multiply every term on both sides by 6. The first term becomes $3(Q+2)$ — keep the bracket.",
+        "Expand: $3Q + 6 + 2Q = 42$."
+      ],
+      "solution": "Resist simplifying the first fraction on its own — the top is a sum, so nothing cancels.\nClear the fractions instead. The common denominator is 6:\n\n$$6 \\cdot \\frac{Q+2}{2} + 6 \\cdot \\frac{Q}{3} = 6 \\cdot 7$$\n\n$$3(Q+2) + 2Q = 42$$\n\nExpand the bracket — the 3 multiplies both terms inside it:\n\n$$3Q + 6 + 2Q = 42$$\n\n$$5Q = 36$$\n\n$$Q = \\frac{36}{5}$$\n\n**Answer: $Q = \\frac{36}{5}$** (that is 7.2).\n\nCheck: $\\frac{7.2 + 2}{2} = 4.6$ and $\\frac{7.2}{3} = 2.4$, and $4.6 + 2.4 = 7$.\n\nThe answer not being a whole number is not a sign you have gone wrong. Economics problems\nproduce ugly numbers all the time, and a fraction is the honest way to write one.",
+      "variant": {
+        "prompt": "Now solve $\\dfrac{Q+3}{4} + \\dfrac{Q}{2} = 6$.",
+        "accept": [
+          "7"
+        ],
+        "solution": "Multiply through by 4: $(Q+3) + 2Q = 24$, so $3Q + 3 = 24$, $3Q = 21$, $Q = 7$. Check: $\\frac{10}{4} = 2.5$ and $\\frac{7}{2} = 3.5$, summing to 6. **Answer: $Q = 7$.**"
+      }
+    },
+    {
+      "id": "fr-h3",
+      "level": "hard",
+      "part": "multiplying-and-dividing",
+      "skill": "Comparing fractions to find comparative advantage",
+      "prompt": "In Alba, one worker can make 8 shirts **or** 3 tables.\nIn Brava, one worker can make 10 shirts **or** 5 tables.\n\nWhich country has a comparative advantage in **shirts**?",
+      "answerType": "choice",
+      "options": [
+        "Alba",
+        "Brava",
+        "Neither — they are the same"
+      ],
+      "accept": [
+        "alba"
+      ],
+      "misconceptions": [
+        {
+          "id": "absolute",
+          "label": "Used absolute advantage",
+          "match": [
+            "brava"
+          ],
+          "feedback": "Brava does make more shirts per worker, but that is *absolute* advantage. Comparative advantage is about which country gives up less to make a shirt. Work out the opportunity cost of one shirt in each country and compare those."
+        },
+        {
+          "id": "same",
+          "label": "Did not compare the fractions",
+          "match": [
+            "neither — they are the same",
+            "neither"
+          ],
+          "feedback": "They are not equal — compare $\\frac{3}{8}$ with $\\frac{1}{2}$ by putting them over the same denominator."
+        }
+      ],
+      "hints": [
+        "Do not compare how many shirts each country makes. Compare what each one has to give up to make a shirt.",
+        "In Alba, 8 shirts cost 3 tables, so one shirt costs $\\frac{3}{8}$ of a table. Do the same for Brava.",
+        "Brava: 10 shirts cost 5 tables, so one shirt costs $\\frac{5}{10} = \\frac{1}{2}$ a table. Now compare $\\frac{3}{8}$ and $\\frac{1}{2}$ — put them over 8."
+      ],
+      "solution": "Comparative advantage is about opportunity cost, not output.\n\n**Alba.** One worker makes 8 shirts or 3 tables, so 8 shirts cost 3 tables, and\n\n$$\\text{1 shirt} = \\frac{3}{8} \\text{ tables}$$\n\n**Brava.** One worker makes 10 shirts or 5 tables, so\n\n$$\\text{1 shirt} = \\frac{5}{10} = \\frac{1}{2} \\text{ tables}$$\n\nCompare them over a common denominator of 8:\n\n$$\\frac{3}{8} \\quad \\text{versus} \\quad \\frac{1}{2} = \\frac{4}{8}$$\n\n$\\frac{3}{8} < \\frac{4}{8}$, so Alba gives up less to make a shirt.\n\n**Answer: Alba.**\n\nThis is why Brava producing more shirts per worker is a distraction. Brava has the absolute\nadvantage in both goods; Alba still has the comparative advantage in shirts, and there are\ngains from trade. Check the other good as a cross-check: a table costs Alba $\\frac{8}{3}$\nshirts and Brava $\\frac{10}{5} = 2$ shirts, so Brava has the comparative advantage in tables\n— exactly as it must, since the reciprocals have to come out the other way round.",
+      "variant": {
+        "prompt": "Same two countries. Which has the comparative advantage in **tables**?",
+        "accept": [
+          "brava"
+        ],
+        "solution": "A table costs Alba $\\frac{8}{3} \\approx 2.67$ shirts and costs Brava $\\frac{10}{5} = 2$ shirts. Brava gives up less. **Answer: Brava.** Each country has a comparative advantage in exactly one good — the reciprocals guarantee it."
+      }
+    },
+    {
+      "id": "fr-h4",
+      "level": "hard",
+      "part": "simplifying",
+      "skill": "Interpreting a ratio in the right direction",
+      "prompt": "A PPF is drawn with **food on the vertical axis** and **cloth on the horizontal axis**. Its slope is $-\\dfrac{5}{2}$.\n\nA student says: *\"So one unit of food costs $\\frac{5}{2}$ units of cloth.\"*\n\nIs the student right?",
+      "answerType": "choice",
+      "options": [
+        "Yes — that is what the slope says",
+        "No — one unit of cloth costs 5/2 units of food",
+        "No — one unit of food costs 5/2 units of cloth, but the sign is wrong"
+      ],
+      "accept": [
+        "no — one unit of cloth costs 5/2 units of food"
+      ],
+      "misconceptions": [
+        {
+          "id": "accepted",
+          "label": "Read the ratio the wrong way round",
+          "match": [
+            "yes — that is what the slope says",
+            "yes"
+          ],
+          "feedback": "Think about what the slope measures: it is the change in the *vertical* variable per unit change in the *horizontal* one. Vertical is food, horizontal is cloth — so it tells you food given up per unit of cloth gained."
+        },
+        {
+          "id": "sign",
+          "label": "Focused on the sign",
+          "match": [
+            "no — one unit of food costs 5/2 units of cloth, but the sign is wrong"
+          ],
+          "feedback": "The sign is not the problem — a downward-sloping PPF is exactly what we expect, and opportunity costs are quoted as positive amounts. The problem is which good is being priced in which."
+        }
+      ],
+      "hints": [
+        "Write down what a slope means in general: change in the vertical variable per one-unit change in the horizontal variable.",
+        "Here the vertical variable is food and the horizontal one is cloth. So the slope measures food per unit of cloth.",
+        "That makes $\\frac{5}{2}$ the amount of food given up for one unit of cloth — the student has named the wrong good."
+      ],
+      "solution": "A slope is the change in the **vertical** variable for a one-unit change in the **horizontal**\nvariable. Here that is food per unit of cloth.\n\nSo a slope of $-\\frac{5}{2}$ says: moving one unit to the right along the frontier — one more\nunit of cloth — costs $\\frac{5}{2}$ units of food.\n\n**Answer: No. One unit of *cloth* costs $\\frac{5}{2}$ units of food.**\n\nThe student has the right number attached to the wrong good. The cost of one unit of food is\nthe reciprocal, $\\frac{2}{5}$ of a unit of cloth.\n\nThe sign is a red herring. The minus sign tells you the frontier slopes downwards, which is\njust the statement that there is a trade-off at all; opportunity costs themselves are quoted\nas positive amounts.\n\nA habit worth building: whenever you write down an opportunity cost, say the whole sentence\nout loud — \"one unit of *this* costs this much of *that*\". Most errors of this kind survive\nprecisely because the number is never attached to its units.",
+      "variant": {
+        "prompt": "Same axes. If instead the slope were $-\\frac{2}{5}$, what would one unit of **food** cost?",
+        "accept": [
+          "5/2",
+          "2.5"
+        ],
+        "solution": "A slope of $-\\frac{2}{5}$ means one unit of cloth costs $\\frac{2}{5}$ of a unit of food. Food is therefore the reciprocal: one unit of food costs $\\frac{5}{2}$ units of cloth. **Answer: $\\frac{5}{2}$.**"
+      }
+    }
+  ]
+}

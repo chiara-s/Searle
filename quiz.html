@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="assets/lib/katex/katex.min.css">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script defer src="assets/lib/marked.umd.js"></script>
+  <script defer src="assets/lib/katex/katex.min.js"></script>
+  <script defer src="assets/lib/katex/auto-render.min.js"></script>
+  <script defer src="assets/js/common.js"></script>
+  <script defer src="assets/js/quiz.js"></script>
+  <title>Socratic quiz &mdash; The Economist's Toolkit</title>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="masthead"><div class="wrap">
+  <a class="brand" href="index.html">The Economist&rsquo;s Toolkit</a>
+  <nav><a href="index.html">Resources</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main class="wrap" id="main">
+
+  <!-- ---------- setup ---------- -->
+  <section id="setup">
+    <div class="prose">
+      <p class="meta">Socratic quiz</p>
+      <h1 id="res-title">&nbsp;</h1>
+      <p class="lede">One question at a time, with help that responds to the mistake you actually made.</p>
+      <p>You have to attempt an answer before any help appears &mdash; that is deliberate, because
+      feedback is far more useful once you have committed to something. If you get a question
+      wrong, you will be told what the wrong answer suggests rather than simply shown the right
+      one, and you can try again. If you need the worked solution, you get a second question
+      with different numbers afterwards.</p>
+      <p><strong>Nothing leaves your browser.</strong> No account, no sign-in, nothing recorded.</p>
+    </div>
+
+    <h2>What would you like to practise?</h2>
+    <h3>Parts</h3>
+    <div class="choices" id="part-choices"></div>
+    <h3>Difficulty</h3>
+    <div class="choices" id="level-choices">
+      <label><input type="checkbox" checked value="easy"><span><strong>Easy</strong> &mdash; apply one technique correctly, and understand why it works</span></label>
+      <label><input type="checkbox" checked value="medium"><span><strong>Medium</strong> &mdash; combine techniques, or apply one in a familiar economic context</span></label>
+      <label><input type="checkbox" checked value="hard"><span><strong>Hard</strong> &mdash; decide which method to use, and interpret the result</span></label>
+    </div>
+    <div class="btn-row"><button class="btn" id="start">Start</button></div>
+  </section>
+
+  <!-- ---------- runner ---------- -->
+  <section id="runner" hidden>
+    <div class="progress" id="progress"></div>
+    <p class="meta" id="counter"></p>
+
+    <div class="qblock">
+      <div>
+        <span class="qskill" id="skill"></span>
+        <span class="lvl" id="level"></span>
+        <span class="qnum" id="variant-flag" hidden>&nbsp;&middot; one more like it</span>
+      </div>
+      <div id="prompt"></div>
+
+      <div id="text-answer">
+        <label for="answer" class="meta">Your answer</label><br>
+        <input type="text" id="answer" autocomplete="off" autocapitalize="off" spellcheck="false"
+               aria-label="Your answer" placeholder="e.g. 7/3">
+      </div>
+      <div class="choices" id="choice-answer" hidden></div>
+
+      <div class="btn-row">
+        <button class="btn" id="check">Check</button>
+        <button class="btn btn-ghost" id="hint">Give me a hint</button>
+        <button class="btn btn-quiet" id="reveal" hidden>Show me how</button>
+        <button class="btn" id="next" hidden>Next question &rarr;</button>
+      </div>
+
+      <div id="feedback"></div>
+      <div class="note" id="solution" hidden></div>
+    </div>
+  </section>
+
+  <!-- ---------- summary ---------- -->
+  <section id="summary" hidden>
+    <div class="prose" id="summary-body"></div>
+    <div class="btn-row">
+      <button class="btn" id="again">Go again</button>
+      <a class="btn btn-ghost" href="index.html">Other resources</a>
+      <button class="btn btn-quiet" id="export">Download my attempts</button>
+    </div>
+    <div class="prose">
+      <p class="meta" style="margin-top:1.5rem">The download is a file on your own computer. It is
+      not sent anywhere, and you are under no obligation to share it.</p>
+    </div>
+  </section>
+
+</main>
+<footer class="site"><div class="wrap"><p>The Economist&rsquo;s Toolkit &mdash; Northwestern University.</p></div></footer>
+</body>
+</html>
