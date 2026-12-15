@@ -27,6 +27,52 @@
     html = html.replace(/ZmathZ(\d+)Z/g, function (_, i) { return escapeHtml(p.store[+i]); });
     el.innerHTML = html;
     typesetMath(el);
+    decorate(el);
+  }
+
+  /* ---------- structure the rendered prose ----------
+     Worked examples and step labels are written as ordinary Markdown, so that the
+     source stays readable and portable. They are given structure here instead. */
+
+  function decorate(root) {
+    groupExamples(root);
+    tagSteps(root);
+  }
+
+  function groupExamples(root) {
+    var heads = Array.prototype.slice.call(root.querySelectorAll('h3'));
+    heads.forEach(function (h) {
+      if (!/^example\b/i.test(h.textContent.trim())) return;
+      if (h.parentNode && h.parentNode.classList.contains('example')) return;
+
+      var sec = document.createElement('section');
+      sec.className = 'example';
+      h.parentNode.insertBefore(sec, h);
+
+      var node = h;
+      while (node) {
+        var next = node.nextSibling;
+        sec.appendChild(node);
+        node = next;
+        if (node && node.nodeType === 1 && /^H[1-3]$/.test(node.tagName)) break;
+        if (node && node.nodeType === 1 && node.tagName === 'HR') break;
+      }
+      // Split "Example 3: Cancel before you multiply" into a badge and a title.
+      var m = h.textContent.match(/^Example\s+(\d+)\s*[:.]?\s*(.*)$/i);
+      if (m) {
+        h.innerHTML = '<span class="ex-badge">Example ' + m[1] + '</span>' +
+                      '<span class="ex-title">' + escapeHtml(m[2]) + '</span>';
+        h.classList.add('ex-head');
+      }
+    });
+  }
+
+  function tagSteps(root) {
+    Array.prototype.slice.call(root.querySelectorAll('p > strong:first-child')).forEach(function (s) {
+      var t = s.textContent.trim();
+      if (/^Step\s+\d+\s*[:.]/.test(t)) { s.parentNode.classList.add('step'); s.classList.add('step-label'); }
+      else if (/^(Question|Setting up the problem)\s*[:.]/.test(t)) { s.parentNode.classList.add('qline'); }
+    });
   }
 
   function typesetMath(el) {
