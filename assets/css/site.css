@@ -407,21 +407,19 @@ button.term {
 }
 button.term:hover { background: var(--purple-wash); border-bottom-color: var(--purple); }
 
-.term-def {
-  display: none; position: absolute; top: calc(100% + .55rem); left: 0;
-  width: max-content; max-width: min(19rem, 70vw); z-index: 40;
+.term-pop {
+  position: fixed; z-index: 90; opacity: 0;
+  width: max-content; max-width: min(21rem, calc(100vw - 2rem));
   background: var(--bg); color: var(--ink-soft);
   border: 1px solid var(--purple-edge); border-radius: var(--radius-sm);
   box-shadow: var(--shadow-lift);
-  padding: .6rem .75rem;
-  font: 400 .87rem/1.45 var(--sans); white-space: normal; text-align: left;
+  padding: .65rem .8rem;
+  font: 400 .88rem/1.45 var(--sans); text-align: left;
+  pointer-events: none; transition: opacity .12s ease;
 }
-button.term:hover .term-def,
-button.term:focus-visible .term-def,
-button.term[aria-expanded="true"] .term-def { display: block; }
+.term-pop.on { opacity: 1; }
 
-/* Near the right-hand edge of the measure, flip the card back inside it. */
-button.term:nth-last-of-type(1) .term-def { left: auto; right: 0; }
+
 
 .vocab {
   margin: 2rem 0; padding: 1.1rem 1.3rem;
@@ -475,3 +473,36 @@ figure.diagram figcaption {
   :root:not([data-theme="light"]) .themer .moon { display: block; }
   :root:not([data-theme="light"]) .themer .sun { display: none; }
 }
+
+/* ---------- what usually goes wrong, on the solutions page ---------- */
+
+details.pitfalls summary { color: var(--flag); }
+details.pitfalls summary:hover { background: var(--flag-wash); }
+
+ul.pit-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .95rem; }
+ul.pit-list > li {
+  margin: 0; padding: .75rem .9rem;
+  border: 1px solid var(--rule); border-left: 3px solid var(--flag);
+  border-radius: 0 var(--radius-sm) var(--radius-sm) 0; background: var(--bg);
+}
+.pit-label { font: 650 .92rem/1.35 var(--sans); color: var(--ink); }
+.ev {
+  display: inline-block; margin-left: .5rem; vertical-align: 1px;
+  font: 650 .62rem/1 var(--sans); text-transform: uppercase; letter-spacing: .07em;
+  padding: .28rem .45rem; border-radius: 999px; border: 1px solid transparent;
+}
+.ev-documented { background: var(--good-wash); color: var(--good); border-color: var(--good-edge); }
+.ev-thin { background: var(--purple-wash); color: var(--purple); border-color: var(--purple-edge); }
+.pit-name { margin: .45rem 0 .25rem; font-size: .9rem; color: var(--ink-soft); }
+.pit-why { margin: 0; font-size: .9rem; color: var(--ink-soft); }
+.pit-why p { margin: 0; }
+sup.refmark {
+  font: 650 .62rem/1 var(--sans); color: var(--purple);
+  background: var(--purple-wash); border-radius: 3px; padding: .1rem .22rem; margin-left: .12rem;
+}
+
+section.refs { margin-top: 3rem; }
+ol.ref-list { font: 400 .9rem/1.55 var(--sans); color: var(--ink-soft); padding-left: 1.4rem; }
+ol.ref-list li { margin-bottom: .7rem; }
+ol.ref-list a { color: var(--ink-soft); text-decoration-color: var(--purple-light); }
+ol.ref-list a:hover { color: var(--purple); }

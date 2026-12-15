@@ -34,7 +34,7 @@
                   '.html?r=' + slug + '">All parts</a>' : '');
 
     if (wantPart) {
-      bank = { title: bank.title, parts: bank.parts,
+      bank = { title: bank.title, parts: bank.parts, research: bank.research,
                items: bank.items.filter(function (i) { return i.part === wantPart; }) };
     }
 
@@ -75,7 +75,11 @@
           T.renderMarkdown(sb, it.solution);
           card.appendChild(sol);
 
-          if (it.variant) {
+          if (it.misconceptions && it.misconceptions.length) {
+          card.appendChild(pitfalls(it, bank));
+        }
+
+        if (it.variant) {
             var d = document.createElement('details');
             d.className = 'soln';
             d.innerHTML = '<summary>One more like it</summary>';
@@ -104,5 +108,101 @@
         '[Socratic quiz](quiz.html?r=' + slug + q + ') instead.');
       body.appendChild(end);
     }
+    if (withSolutions) references(bank);
   }).catch(function (e) { T.fail(body, e); });
+
+  /* ---------- what usually goes wrong, and whether anyone has studied it ---------- */
+
+  var refSeen = [];      // ordered list of citations actually used on this page
+
+  function refNumber(cite, url) {
+    for (var i = 0; i < refSeen.length; i++) if (refSeen[i].cite === cite) return i + 1;
+    refSeen.push({ cite: cite, url: url });
+    return refSeen.length;
+  }
+
+  function pitfalls(it, bank) {
+    var research = bank.research || {};
+    var d = document.createElement('details');
+    d.className = 'soln pitfalls';
+    d.innerHTML = '<summary>What usually goes wrong here</summary>';
+    var box = document.createElement('div');
+    box.className = 'soln-body';
+
+    var list = document.createElement('ul');
+    list.className = 'pit-list';
+
+    it.misconceptions.forEach(function (mc) {
+      var r = research[mc.research] || {};
+      var li = document.createElement('li');
+
+      var head = '<span class="pit-label">' + T.escapeHtml(mc.label) + '</span>';
+      if (r.evidence === 'documented' || r.evidence === 'thin') {
+        head += '<span class="ev ev-' + r.evidence + '">' +
+                (r.evidence === 'documented' ? 'in the literature' : 'reported, little data') +
+                '</span>';
+      }
+      li.innerHTML = head;
+
+      if (r.name && r.evidence !== 'practice') {
+        var nm = document.createElement('p');
+        nm.className = 'pit-name';
+        nm.innerHTML = 'Known as <strong>' + T.escapeHtml(r.name) + '</strong>' +
+          (r.sources || []).map(function (sc) {
+            return '<sup class="refmark">' + refNumber(sc.cite, sc.url) + '</sup>';
+          }).join('') + '.';
+        li.appendChild(nm);
+      }
+
+      var why = document.createElement('p');
+      why.className = 'pit-why';
+      li.appendChild(why);
+      T.renderMarkdown(why, r.note || mc.feedback);
+
+      list.appendChild(li);
+    });
+
+    box.appendChild(list);
+    d.appendChild(box);
+    return d;
+  }
+
+  function references(bank) {
+    if (!refSeen.length) return;
+    var wrap = document.createElement('section');
+    wrap.className = 'prose refs';
+    var h = document.createElement('h2');
+    h.textContent = 'References';
+    wrap.appendChild(h);
+
+    var p0 = document.createElement('p');
+    p0.className = 'lede';
+    p0.style.fontSize = '.95rem';
+    p0.textContent = 'The mistakes flagged above are not all equally well established. ' +
+      'These are the sources behind the ones that are.';
+    wrap.appendChild(p0);
+
+    var ol = document.createElement('ol');
+    ol.className = 'ref-list';
+    refSeen.forEach(function (r) {
+      var li = document.createElement('li');
+      li.innerHTML = r.url
+        ? '<a href="' + r.url + '" rel="noopener">' + T.escapeHtml(r.cite) + '</a>'
+        : T.escapeHtml(r.cite);
+      ol.appendChild(li);
+    });
+    wrap.appendChild(ol);
+
+    var note = document.createElement('p');
+    note.className = 'meta';
+    note.style.textTransform = 'none';
+    note.style.letterSpacing = '0';
+    note.innerHTML = 'Mistakes without a reference are ones we see in marking rather than ' +
+      'ones the research literature has named. See ' +
+      '<a href="https://github.com/chiara-s/Searle/blob/main/docs/misconceptions.md">the full note</a> ' +
+      'on where each of these comes from.';
+    wrap.appendChild(note);
+
+    body.appendChild(wrap);
+  }
 })();

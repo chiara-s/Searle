@@ -102,18 +102,11 @@
         var before = node.nodeValue.slice(0, m.index);
         var after = node.nodeValue.slice(m.index + m[0].length);
 
-        var tid = 'termdef-' + key.replace(/\s+/g, '-');
         var span = document.createElement('button');
         span.className = 'term';
         span.type = 'button';
-        span.setAttribute('aria-describedby', tid);
+        span.dataset.def = v.def;
         span.appendChild(document.createTextNode(m[0]));
-        var def = document.createElement('span');
-        def.className = 'term-def';
-        def.id = tid;
-        def.setAttribute('role', 'tooltip');
-        def.textContent = v.def;
-        span.appendChild(def);
 
         var frag = document.createDocumentFragment();
         if (before) frag.appendChild(document.createTextNode(before));
@@ -129,28 +122,77 @@
     wireTerms(root);
   }
 
-  /* One definition open at a time, and dismissable — hover alone is no use on a phone. */
+  /* Definition cards.
+     The card is built in the body and positioned with fixed coordinates rather than
+     being an absolutely positioned child of the term. An inline <button> is not a
+     dependable containing block — Safari in particular — and a body-level card also
+     cannot be clipped by an ancestor or slide under the sticky masthead. */
+
+  var pop = null, popOwner = null;
+
+  function showDef(btn) {
+    if (popOwner === btn) return;
+    hideDef();
+    popOwner = btn;
+
+    pop = document.createElement('div');
+    pop.className = 'term-pop';
+    pop.id = 'term-pop';
+    pop.setAttribute('role', 'tooltip');
+    pop.textContent = btn.dataset.def || '';
+    document.body.appendChild(pop);
+
+    btn.setAttribute('aria-describedby', 'term-pop');
+    btn.setAttribute('aria-expanded', 'true');
+
+    var r = btn.getBoundingClientRect();
+    var pad = 10;
+    var w = pop.offsetWidth, h = pop.offsetHeight;
+    var left = Math.min(Math.max(pad, r.left), Math.max(pad, window.innerWidth - w - pad));
+    var top = r.bottom + 8;
+    if (top + h > window.innerHeight - pad) top = Math.max(pad, r.top - h - 8);
+    pop.style.left = Math.round(left) + 'px';
+    pop.style.top = Math.round(top) + 'px';
+    pop.classList.add('on');
+  }
+
+  function hideDef() {
+    if (popOwner) {
+      popOwner.removeAttribute('aria-describedby');
+      popOwner.setAttribute('aria-expanded', 'false');
+    }
+    if (pop && pop.parentNode) pop.parentNode.removeChild(pop);
+    pop = null; popOwner = null;
+  }
+
   function wireTerms(root) {
     Array.prototype.slice.call(root.querySelectorAll('button.term')).forEach(function (btn) {
       if (btn.dataset.wired) return;
       btn.dataset.wired = '1';
       btn.setAttribute('aria-expanded', 'false');
+
+      btn.addEventListener('mouseenter', function () { showDef(btn); });
+      btn.addEventListener('mouseleave', function () { if (!btn.dataset.pinned) hideDef(); });
+      btn.addEventListener('focus', function () { showDef(btn); });
+      btn.addEventListener('blur', function () { delete btn.dataset.pinned; hideDef(); });
       btn.addEventListener('click', function (e) {
         e.stopPropagation();
-        var open = btn.getAttribute('aria-expanded') === 'true';
-        closeTerms();
-        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+        e.preventDefault();
+        if (btn.dataset.pinned) { delete btn.dataset.pinned; hideDef(); }
+        else { btn.dataset.pinned = '1'; showDef(btn); }
       });
     });
   }
 
   function closeTerms() {
-    Array.prototype.slice.call(document.querySelectorAll('button.term[aria-expanded="true"]'))
-      .forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+    if (popOwner) delete popOwner.dataset.pinned;
+    hideDef();
   }
 
   document.addEventListener('click', closeTerms);
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeTerms(); });
+  window.addEventListener('scroll', function () { if (pop) closeTerms(); }, { passive: true });
+  window.addEventListener('resize', closeTerms);
 
   function tagSteps(root) {
     Array.prototype.slice.call(root.querySelectorAll('p > strong:first-child')).forEach(function (s) {

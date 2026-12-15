@@ -121,3 +121,16 @@ python3 -m http.server 8777
 
 Then open <http://127.0.0.1:8777/>. Work through the quiz once, getting things deliberately
 wrong, and check that each misconception fires and reads well.
+
+## When you change the CSS or JavaScript
+
+The pages link assets with a version query, `assets/css/site.css?v=20261215c`. Bump that
+string in every HTML file when you change a stylesheet or a script, otherwise returning
+visitors keep the copy their browser already has:
+
+```bash
+sed -i '' 's/?v=20261215c/?v=20261216a/g' *.html     # macOS
+```
+
+GitHub Pages sets a short cache lifetime, so this mostly matters for people who had the page
+open recently — which, while you are working on it, is you.
