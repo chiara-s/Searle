@@ -109,7 +109,8 @@
             "27/12",
             "18/8"
           ],
-          "feedback": "Good — that is a genuine simplification and you are going the right way. But you are not finished: is there still a number that divides both the top and the bottom?"
+          "feedback": "Good — that is a genuine simplification and you are going the right way. But you are not finished: is there still a number that divides both the top and the bottom?",
+          "research": "incomplete-simplification"
         },
         {
           "id": "subtract",
@@ -118,7 +119,8 @@
             "30",
             "30/0"
           ],
-          "feedback": "Simplifying means *dividing* the top and the bottom by the same number, not subtracting one from the other. Try dividing both by 2 and see where that gets you."
+          "feedback": "Simplifying means *dividing* the top and the bottom by the same number, not subtracting one from the other. Try dividing both by 2 and see where that gets you.",
+          "research": "natural-number-bias"
         }
       ],
       "hints": [
@@ -165,7 +167,8 @@
           "match": [
             "66/66"
           ],
-          "feedback": "That is correct, and it simplifies: $\\frac{66}{66}$ is just 1. Worth noticing you could have seen that before multiplying — the 11s and the 6s cancel against each other."
+          "feedback": "That is correct, and it simplifies: $\\frac{66}{66}$ is just 1. Worth noticing you could have seen that before multiplying — the 11s and the 6s cancel against each other.",
+          "research": "incomplete-simplification"
         },
         {
           "id": "mispaired",
@@ -174,7 +177,8 @@
             "121/36",
             "36/121"
           ],
-          "feedback": "Check which numbers are on top and which are underneath. The tops are 11 and 6; the bottoms are 6 and 11."
+          "feedback": "Check which numbers are on top and which are underneath. The tops are 11 and 6; the bottoms are 6 and 11.",
+          "research": "procedural-slip"
         }
       ],
       "hints": [
@@ -212,7 +216,8 @@
             "3/32",
             "0.09375"
           ],
-          "feedback": "You multiplied the two fractions. Dividing is different: flip the second fraction over, then multiply. A sanity check too — you divided by a number smaller than 1, so the answer has to come out *bigger* than $\\frac{3}{4}$, not smaller."
+          "feedback": "You multiplied the two fractions. Dividing is different: flip the second fraction over, then multiply. A sanity check too — you divided by a number smaller than 1, so the answer has to come out *bigger* than $\\frac{3}{4}$, not smaller.",
+          "research": "intuitive-division-model"
         },
         {
           "id": "flipped-wrong",
@@ -221,7 +226,8 @@
             "1/6",
             "4/24"
           ],
-          "feedback": "Check which fraction gets flipped. It is the one you are dividing *by* — the second one."
+          "feedback": "Check which fraction gets flipped. It is the one you are dividing *by* — the second one.",
+          "research": "procedural-slip"
         }
       ],
       "hints": [
@@ -259,7 +265,8 @@
             "p/6",
             "12p/6"
           ],
-          "feedback": "It looks like you took 12 away from the 18. Simplifying means dividing both the top and the bottom by the same number, not subtracting."
+          "feedback": "It looks like you took 12 away from the 18. Simplifying means dividing both the top and the bottom by the same number, not subtracting.",
+          "research": "natural-number-bias"
         },
         {
           "id": "cancelled-letter",
@@ -268,7 +275,8 @@
             "12/18",
             "2/3"
           ],
-          "feedback": "The $P$ has not gone anywhere — there is nothing on the bottom to cancel it against. Only the 12 and the 18 share a factor."
+          "feedback": "The $P$ has not gone anywhere — there is nothing on the bottom to cancel it against. Only the 12 and the 18 share a factor.",
+          "research": "illegal-cancellation"
         },
         {
           "id": "partial",
@@ -277,7 +285,8 @@
             "6p/9",
             "4p/6"
           ],
-          "feedback": "Right direction, but keep going — 6 and 9 still share a factor."
+          "feedback": "Right direction, but keep going — 6 and 9 still share a factor.",
+          "research": "incomplete-simplification"
         }
       ],
       "hints": [
@@ -325,7 +334,8 @@
             "1.67",
             "1.666"
           ],
-          "feedback": "That is the opportunity cost of one **desk**, in chairs. The question asked for the other direction, and the two are reciprocals — so flip it over."
+          "feedback": "That is the opportunity cost of one **desk**, in chairs. The question asked for the other direction, and the two are reciprocals — so flip it over.",
+          "research": "opportunity-cost-direction"
         },
         {
           "id": "difference",
@@ -334,7 +344,8 @@
             "18",
             "-18"
           ],
-          "feedback": "Opportunity cost is a *ratio*, not a difference. Ask: giving up all the chairs gets me how many desks? Then divide to get the cost of one."
+          "feedback": "Opportunity cost is a *ratio*, not a difference. Ask: giving up all the chairs gets me how many desks? Then divide to get the cost of one.",
+          "research": "additive-not-multiplicative"
         },
         {
           "id": "partial",
@@ -343,7 +354,8 @@
             "27/45",
             "9/15"
           ],
-          "feedback": "That is the right ratio. Now simplify it — both numbers share a factor."
+          "feedback": "That is the right ratio. Now simplify it — both numbers share a factor.",
+          "research": "incomplete-simplification"
         }
       ],
       "hints": [
@@ -380,7 +392,8 @@
             "28/105",
             "20/75"
           ],
-          "feedback": "That is the right number and it still simplifies. Find what divides both the top and the bottom. (And next time, cancelling *before* multiplying keeps the numbers small — you would have gone straight to $\\frac{4}{15}$.)"
+          "feedback": "That is the right number and it still simplifies. Find what divides both the top and the bottom. (And next time, cancelling *before* multiplying keeps the numbers small — you would have gone straight to $\\frac{4}{15}$.)",
+          "research": "incomplete-simplification"
         },
         {
           "id": "cross",
@@ -389,7 +402,8 @@
             "250/294",
             "125/147"
           ],
-          "feedback": "Check the pairing: tops multiply with tops, bottoms with bottoms. You seem to have crossed them over."
+          "feedback": "Check the pairing: tops multiply with tops, bottoms with bottoms. You seem to have crossed them over.",
+          "research": "procedural-slip"
         },
         {
           "id": "added",
@@ -398,7 +412,8 @@
             "24/46",
             "12/23"
           ],
-          "feedback": "It looks like you added. For multiplication you need no common denominator at all — multiply the tops together and the bottoms together."
+          "feedback": "It looks like you added. For multiplication you need no common denominator at all — multiply the tops together and the bottoms together.",
+          "research": "natural-number-bias"
         }
       ],
       "hints": [
@@ -433,7 +448,8 @@
           "match": [
             "3"
           ],
-          "feedback": "You multiplied the left-hand side by 10 but left the 21 alone. Every term on **both** sides has to be multiplied, or it is no longer the same equation."
+          "feedback": "You multiplied the left-hand side by 10 but left the 21 alone. Every term on **both** sides has to be multiplied, or it is no longer the same equation.",
+          "research": "incomplete-operation"
         },
         {
           "id": "stopped",
@@ -441,7 +457,8 @@
           "match": [
             "210"
           ],
-          "feedback": "Almost — 210 is the value of $7H$, not of $H$. One more step."
+          "feedback": "Almost — 210 is the value of $7H$, not of $H$. One more step.",
+          "research": "incomplete-simplification"
         },
         {
           "id": "added-denoms",
@@ -450,7 +467,8 @@
             "147",
             "3/7"
           ],
-          "feedback": "Check how you combined $\\frac{H}{5}$ and $\\frac{H}{2}$. To add them you need a common denominator of 10, which makes them $\\frac{2H}{10}$ and $\\frac{5H}{10}$."
+          "feedback": "Check how you combined $\\frac{H}{5}$ and $\\frac{H}{2}$. To add them you need a common denominator of 10, which makes them $\\frac{2H}{10}$ and $\\frac{5H}{10}$.",
+          "research": "natural-number-bias"
         }
       ],
       "hints": [
@@ -485,7 +503,8 @@
           "match": [
             "3/8"
           ],
-          "feedback": "The value is right but the sign is missing. A budget line slopes downwards — buying more of one good means buying less of the other — so the slope has to be negative."
+          "feedback": "The value is right but the sign is missing. A budget line slopes downwards — buying more of one good means buying less of the other — so the slope has to be negative.",
+          "research": "sign-loss"
         },
         {
           "id": "flipped",
@@ -494,7 +513,8 @@
             "-8/3",
             "8/3"
           ],
-          "feedback": "Check which price goes on top. The slope is $-\\frac{p_x}{p_y}$, so the price of the good on the *horizontal* axis goes on top."
+          "feedback": "Check which price goes on top. The slope is $-\\frac{p_x}{p_y}$, so the price of the good on the *horizontal* axis goes on top.",
+          "research": "procedural-slip"
         },
         {
           "id": "intercept",
@@ -503,7 +523,8 @@
             "12",
             "-12"
           ],
-          "feedback": "That is $\\frac{m}{p_y}$, the vertical intercept — where the line meets the $y$ axis. The slope is the coefficient on $x$."
+          "feedback": "That is $\\frac{m}{p_y}$, the vertical intercept — where the line meets the $y$ axis. The slope is the coefficient on $x$.",
+          "research": "slope-height-confusion"
         }
       ],
       "hints": [
@@ -551,7 +572,8 @@
             "0.67",
             "0.667"
           ],
-          "feedback": "That is the cost of one *laptop* in tablets. The question asked for the cost of a tablet, so you want laptops given up divided by tablets gained — flip it over."
+          "feedback": "That is the cost of one *laptop* in tablets. The question asked for the cost of a tablet, so you want laptops given up divided by tablets gained — flip it over.",
+          "research": "opportunity-cost-direction"
         },
         {
           "id": "levels",
@@ -563,7 +585,8 @@
             "60/54",
             "10/9"
           ],
-          "feedback": "Opportunity cost along a PPF comes from the *movement*, not from the endpoints. Work out how many laptops were given up and how many tablets were gained."
+          "feedback": "Opportunity cost along a PPF comes from the *movement*, not from the endpoints. Work out how many laptops were given up and how many tablets were gained.",
+          "research": "slope-height-confusion"
         },
         {
           "id": "unsimplified",
@@ -573,7 +596,8 @@
             "18/12",
             "9/6"
           ],
-          "feedback": "The two changes are right — 36 laptops given up, 24 tablets gained. Now simplify $\\frac{36}{24}$: both divide by 12."
+          "feedback": "The two changes are right — 36 laptops given up, 24 tablets gained. Now simplify $\\frac{36}{24}$: both divide by 12.",
+          "research": "incomplete-simplification"
         }
       ],
       "hints": [
@@ -620,7 +644,8 @@
             "15/2",
             "7.5"
           ],
-          "feedback": "It looks like you simplified $\\frac{R+2}{2}$ to $R$. That is the trap: the 2 underneath divides the *whole* top, not just the $R$. Check it with a number — at $R=4$, $\\frac{4+2}{2} = 3$, which is not 4."
+          "feedback": "It looks like you simplified $\\frac{R+2}{2}$ to $R$. That is the trap: the 2 underneath divides the *whole* top, not just the $R$. Check it with a number — at $R=4$, $\\frac{4+2}{2} = 3$, which is not 4.",
+          "research": "illegal-cancellation"
         },
         {
           "id": "distribute",
@@ -629,7 +654,8 @@
             "88/7",
             "12.57"
           ],
-          "feedback": "After multiplying by 10 you should have $5(R+2)$, and the 5 multiplies *both* things inside the bracket: $5R + 10$, not $5R + 2$."
+          "feedback": "After multiplying by 10 you should have $5(R+2)$, and the 5 multiplies *both* things inside the bracket: $5R + 10$, not $5R + 2$.",
+          "research": "illegal-cancellation"
         },
         {
           "id": "rhs",
@@ -638,7 +664,8 @@
             "-1/7",
             "-0.14"
           ],
-          "feedback": "The 9 on the right has to be multiplied by 10 as well. Every term, both sides."
+          "feedback": "The 9 on the right has to be multiplied by 10 as well. Every term, both sides.",
+          "research": "incomplete-operation"
         }
       ],
       "hints": [
@@ -678,7 +705,8 @@
           "match": [
             "dunmore"
           ],
-          "feedback": "Dunmore does make more drones per worker — and more cameras too — but that is *absolute* advantage. Comparative advantage is about which country gives up less to make a drone. Work out the opportunity cost of one drone in each country and compare those."
+          "feedback": "Dunmore does make more drones per worker — and more cameras too — but that is *absolute* advantage. Comparative advantage is about which country gives up less to make a drone. Work out the opportunity cost of one drone in each country and compare those.",
+          "research": "absolute-vs-comparative"
         },
         {
           "id": "same",
@@ -687,7 +715,8 @@
             "neither — they are the same",
             "neither"
           ],
-          "feedback": "They are not equal — compare $\\frac{2}{3}$ with $\\frac{6}{5}$ by putting them over a common denominator of 15."
+          "feedback": "They are not equal — compare $\\frac{2}{3}$ with $\\frac{6}{5}$ by putting them over a common denominator of 15.",
+          "research": "natural-number-bias"
         }
       ],
       "hints": [
@@ -728,7 +757,8 @@
             "yes — that is what the slope says",
             "yes"
           ],
-          "feedback": "Think about what a slope measures: the change in the *vertical* variable per one-unit change in the *horizontal* one. Vertical is steel, horizontal is textiles — so it tells you steel given up per roll of textiles gained."
+          "feedback": "Think about what a slope measures: the change in the *vertical* variable per one-unit change in the *horizontal* one. Vertical is steel, horizontal is textiles — so it tells you steel given up per roll of textiles gained.",
+          "research": "slope-height-confusion"
         },
         {
           "id": "sign",
@@ -736,7 +766,8 @@
           "match": [
             "no — the value is right but the sign should be positive"
           ],
-          "feedback": "The sign is not the problem — a downward-sloping frontier is exactly what we expect, and opportunity costs are quoted as positive amounts anyway. The problem is which good is being priced in which."
+          "feedback": "The sign is not the problem — a downward-sloping frontier is exactly what we expect, and opportunity costs are quoted as positive amounts anyway. The problem is which good is being priced in which.",
+          "research": "sign-loss"
         }
       ],
       "hints": [
@@ -754,5 +785,62 @@
         "solution": "A slope of $-\\frac{4}{7}$ means one roll of textiles costs $\\frac{4}{7}$ of a tonne of steel. Steel is therefore the reciprocal: one tonne costs $\\frac{7}{4}$ rolls of textiles. **Answer: $\\frac{7}{4}$.**"
       }
     }
-  ]
+  ],
+  "research": {
+    "illegal-cancellation": {
+      "name": "Illegal cancellation",
+      "evidence": "documented",
+      "note": "Cancelling across a sum rather than cancelling a shared factor. One of the most common algebra errors recorded; a study of grade-11 students found illegal cancellation accounted for roughly half of all errors recorded. Usually read as over-generalising the distributive law."
+    },
+    "natural-number-bias": {
+      "name": "Natural number bias",
+      "evidence": "documented",
+      "note": "Carrying whole-number rules across to fractions - treating a fraction as two separate numbers rather than one quantity. Term from Ni and Zhou (2005); also called whole number bias. Persists into adulthood: adults judge fractions by their whole-number parts first and only integrate when that fails."
+    },
+    "intuitive-division-model": {
+      "name": "Division makes smaller",
+      "evidence": "documented",
+      "note": "Fischbein, Deri, Nello and Marino (1985), Journal for Research in Mathematics Education 16(1), 3-17. Division is intuitively modelled as sharing out, so dividing by a number below 1 violates the model and students reach for multiplication instead."
+    },
+    "slope-height-confusion": {
+      "name": "Slope-height confusion",
+      "evidence": "documented",
+      "note": "Reading a point's height off a graph instead of its rate of change. Leinhardt, Zaslavsky and Stein (1990), Review of Educational Research 60(1), 1-64. Later work reports it in college populations, not only school ones."
+    },
+    "opportunity-cost-direction": {
+      "name": "Opportunity cost, named in the wrong direction",
+      "evidence": "documented",
+      "note": "Ferraro and Taylor (2005) found PhD economists performed poorly on a textbook opportunity cost question. Polley (2015) argues much of that is confusion over units and direction rather than the concept itself - which is exactly the error this item targets."
+    },
+    "absolute-vs-comparative": {
+      "name": "Absolute advantage mistaken for comparative advantage",
+      "evidence": "thin",
+      "note": "Widely reported in teaching practice - a Stanford diagnostic reports the pattern in classes of 400-500 - but without systematic data. Self and Becker (CESifo WP 5238) find students compute comparative advantage correctly and then misapply it. Worth treating as a hypothesis this project could help test."
+    },
+    "additive-not-multiplicative": {
+      "name": "Difference used where a ratio is needed",
+      "evidence": "general",
+      "note": "Sits in the additive-versus-multiplicative reasoning literature. No specific study verified for this exact item."
+    },
+    "incomplete-operation": {
+      "name": "Operation not applied to every term",
+      "evidence": "practice",
+      "note": "Multiplying through an equation but leaving a term behind. Adjacent to work on students' operational reading of the equals sign; no specific study verified."
+    },
+    "incomplete-simplification": {
+      "name": "Stopped before the end",
+      "evidence": "practice",
+      "note": "Not a research finding. Reported constantly in marking, and worth catching because the student's method was right."
+    },
+    "procedural-slip": {
+      "name": "Procedural slip",
+      "evidence": "practice",
+      "note": "A step performed in the wrong order or with the wrong pairing. Not a misconception about the mathematics - included so the feedback can say so rather than imply a deeper problem."
+    },
+    "sign-loss": {
+      "name": "Sign dropped",
+      "evidence": "practice",
+      "note": "Not a research finding. Included because in economics a lost sign usually produces an economically impossible answer, which makes it checkable."
+    }
+  }
 }

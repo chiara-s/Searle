@@ -102,10 +102,18 @@
         var before = node.nodeValue.slice(0, m.index);
         var after = node.nodeValue.slice(m.index + m[0].length);
 
-        var span = document.createElement('span');
+        var tid = 'termdef-' + key.replace(/\s+/g, '-');
+        var span = document.createElement('button');
         span.className = 'term';
-        span.textContent = m[0];
-        span.setAttribute('title', v.def);
+        span.type = 'button';
+        span.setAttribute('aria-describedby', tid);
+        span.appendChild(document.createTextNode(m[0]));
+        var def = document.createElement('span');
+        def.className = 'term-def';
+        def.id = tid;
+        def.setAttribute('role', 'tooltip');
+        def.textContent = v.def;
+        span.appendChild(def);
 
         var frag = document.createDocumentFragment();
         if (before) frag.appendChild(document.createTextNode(before));
@@ -118,7 +126,31 @@
         node = tail;                 // keep scanning the remainder, or stop
       });
     });
+    wireTerms(root);
   }
+
+  /* One definition open at a time, and dismissable — hover alone is no use on a phone. */
+  function wireTerms(root) {
+    Array.prototype.slice.call(root.querySelectorAll('button.term')).forEach(function (btn) {
+      if (btn.dataset.wired) return;
+      btn.dataset.wired = '1';
+      btn.setAttribute('aria-expanded', 'false');
+      btn.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var open = btn.getAttribute('aria-expanded') === 'true';
+        closeTerms();
+        btn.setAttribute('aria-expanded', open ? 'false' : 'true');
+      });
+    });
+  }
+
+  function closeTerms() {
+    Array.prototype.slice.call(document.querySelectorAll('button.term[aria-expanded="true"]'))
+      .forEach(function (b) { b.setAttribute('aria-expanded', 'false'); });
+  }
+
+  document.addEventListener('click', closeTerms);
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeTerms(); });
 
   function tagSteps(root) {
     Array.prototype.slice.call(root.querySelectorAll('p > strong:first-child')).forEach(function (s) {

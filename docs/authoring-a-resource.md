@@ -77,6 +77,13 @@ disagreement.
 
 ### Writing the misconceptions
 
+Before inventing one, read `docs/misconceptions.md` and check the `research` block already in
+`items.json`. Several of these errors recur across skills, and reusing the existing entry keeps
+the evidence base honest and the feedback consistent. Each misconception carries a `research`
+key; if yours is genuinely new, add an entry and label it honestly — `documented`, `thin`,
+`general` or `practice`.
+
+
 This is the part that takes the time, and it is the part that makes the resource worth
 having. For each question, ask: **what will a student who gets this wrong actually type?**
 Not every possible wrong answer — the two or three that come from a specific, nameable piece

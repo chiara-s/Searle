@@ -399,12 +399,29 @@ p.crumb { margin: .2rem 0 0; }
 
 /* ---------- key terms and vocabulary ---------- */
 
-.term {
-  border-bottom: 2px solid var(--purple-edge);
-  color: var(--purple); font-weight: 560; cursor: help;
-  padding-bottom: .5px;
+button.term {
+  display: inline; position: relative;
+  font: inherit; font-weight: 560; color: var(--purple);
+  background: none; border: 0; border-bottom: 2px solid var(--purple-edge);
+  padding: 0; margin: 0; cursor: pointer; text-align: left;
 }
-.term:hover { background: var(--purple-wash); border-bottom-color: var(--purple); }
+button.term:hover { background: var(--purple-wash); border-bottom-color: var(--purple); }
+
+.term-def {
+  display: none; position: absolute; top: calc(100% + .55rem); left: 0;
+  width: max-content; max-width: min(19rem, 70vw); z-index: 40;
+  background: var(--bg); color: var(--ink-soft);
+  border: 1px solid var(--purple-edge); border-radius: var(--radius-sm);
+  box-shadow: var(--shadow-lift);
+  padding: .6rem .75rem;
+  font: 400 .87rem/1.45 var(--sans); white-space: normal; text-align: left;
+}
+button.term:hover .term-def,
+button.term:focus-visible .term-def,
+button.term[aria-expanded="true"] .term-def { display: block; }
+
+/* Near the right-hand edge of the measure, flip the card back inside it. */
+button.term:nth-last-of-type(1) .term-def { left: auto; right: 0; }
 
 .vocab {
   margin: 2rem 0; padding: 1.1rem 1.3rem;
