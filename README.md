@@ -21,15 +21,20 @@ them explicit, in pieces small enough to use alone.
 | `content/<slug>/items.json` | The item bank: questions, expected wrong answers, hints, solutions |
 | `assets/` | Stylesheet, scripts, and vendored copies of `marked` and KaTeX |
 | `docs/` | Project plan, programme requirements, decision log, authoring guide |
-| `eportfolio/` | Searle ePortfolio artifacts |
+| `portfolio.html`, `eportfolio/` | The Searle ePortfolio — this site is also the fellowship portfolio |
 
 Phase 1 covers **ECON 201 and ECON 202**. Six resources are planned; **Fractions** is drafted.
 
 ## How a resource is built
 
-Each skill has four components — a guide, practice exercises, separate worked solutions, and
-an interactive Socratic quiz. The last three are all generated from one `items.json`, so they
-cannot drift apart.
+Each skill has a guide (which ends with a few practice questions of its own), a fuller set of
+practice exercises, separate worked solutions, and an interactive Socratic quiz. A student
+meets these as several short documents rather than one long one.
+
+All of them are generated from a single `items.json` per resource. This is about authoring,
+not about what the student sees: they still get the separate documents — what they do not get
+is four hand-maintained copies of the same question, three of which will eventually disagree
+with the fourth.
 
 The thing that makes the quiz worth having is that **every question carries the specific
 wrong answers we expect, and what each one reveals**. A student who answers `7/3` when the
@@ -69,6 +74,11 @@ download them.
 
 ## Licence
 
-**Not yet decided** — see the open decisions in `docs/project-plan.md`. Worth settling before
-the repository is made public, since it governs whether other instructors can adapt the
-material.
+Teaching content (`content/`, and the explanatory text on the site) is **CC BY 4.0** — adapt
+it freely, for any purpose, just give credit. See `LICENSE-CONTENT.md`.
+
+The code (the pages, `assets/js`, `assets/css`) is **MIT** — see `LICENSE`. The quiz engine is
+content-agnostic, so it will run on any item bank in the same format, in any subject.
+
+The ePortfolio is personal fellowship documentation rather than teaching material, and is not
+offered under an open licence.

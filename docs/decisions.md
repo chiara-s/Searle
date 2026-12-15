@@ -23,70 +23,83 @@ which gives a course-shaped route into a skill-shaped library.
 
 ---
 
-## ADR-002 — Fractions is one guide with three independently-linkable parts
-
-**Decided.** December 2026. Supersedes the open question of "one document or three".
-
-The argument for three documents was findability: a student who needs to simplify a
-fraction should not have to scroll past material on algebra. The argument for one was that
-the three parts genuinely build on each other, and splitting duplicates the setup.
-
-We are doing both: **one guide, three parts**, each with its own anchor
-(`#simplifying`, `#multiplying-and-dividing`, `#fractions-in-algebra`), its own worked
-example, its own common mistakes, and its own practice items tagged by part. A student can
-be sent straight to one part, and the quiz can be filtered to one part, without the content
-being written three times.
-
-*Why:* findability was the real requirement, and anchors deliver it. Splitting the file was
-only ever a proxy for that.
-
-*Revisit if:* the single page gets long enough that a student landing on an anchor still
-feels lost. The split is cheap to perform later because the item bank already tags every
-item with its part.
-
----
-
-## ADR-003 — The Socratic quiz is a static interface over a declarative item bank
-
-**Decided.** December 2026. Settles the open question of "structured AI conversation vs
-separate interactive interface", for the prototype.
-
-Each question is a data record carrying its prompt, accepted answers, the **specific wrong
-answers we expect** and what each one reveals, progressive hints, a variant question with
-different numbers, and a fully worked solution. The interface is plain HTML and JavaScript
-reading that record.
-
-*Why three reasons:*
-
-1. **Determinism.** A student who is already unsure should not be told something subtly
-   wrong. Authored feedback can be checked by a human once and is then correct every time.
-2. **It makes the evaluation possible.** Because each wrong answer is mapped to a named
-   misconception, the engine can report *which* misconception a cohort kept hitting. A
-   free-form conversation produces transcripts, not data.
-3. **No infrastructure.** It is a static site. No server, no accounts, no student data
-   leaving the browser, and therefore a much shorter conversation about ethics and privacy.
-
-The cost is authoring effort: someone has to anticipate the wrong answers. That is
-acceptable, and arguably it *is* the pedagogical work — predicting student errors is what
-makes the feedback worth reading.
-
-*Revisit if:* authoring the misconception lists becomes the bottleneck, or students produce
-wrong answers we did not anticipate often enough that the fallback hints dominate. A
-sensible middle path then is to keep the deterministic engine and use a model offline, at
-authoring time, to propose candidate wrong answers for a human to approve.
-
----
-
-## ADR-004 — One item bank, many renderings
+## ADR-002 — Fractions is one guide with three parts, and the guide carries its own short practice set
 
 **Decided.** December 2026.
 
-Practice exercises, worked solutions and the Socratic quiz are generated from a single
-`items.json` per resource. They are never authored separately.
+The guide is one document with three independently-linkable parts (`#simplifying`,
+`#multiplying-and-dividing`, `#fractions-in-algebra`), each with its own worked examples,
+common mistakes and anchor. It ends with five practice questions and revealable solutions.
+The full set of twelve, and the separate worked-solutions sheet, live on their own pages.
 
-*Why:* three separately-authored artefacts containing the same arithmetic will disagree
-within a quarter, and the disagreement will be found by a student. One source makes that
-impossible.
+So a student meets the material as a sequence of small documents: *read a part → try a few →
+go and get more practice if you want it*. Nobody is handed twelve questions and a wall of
+theory at once.
+
+*Why not three separate guide files:* the argument for splitting was findability, and anchors
+deliver that without writing the setup three times. The argument against was that the parts
+genuinely build on one another. Anchors satisfy both.
+
+*Revisit if:* the single page gets long enough that a student landing on an anchor still feels
+lost. Splitting later is cheap, because every item is already tagged with its part.
+
+---
+
+## ADR-003 — Authored, deterministic feedback; SocraticTest is the delivery platform
+
+**Decided.** December 2026. Settles "structured AI conversation vs separate interactive
+interface".
+
+The quizzes will be delivered through **SocraticTest** (<https://socratictest.com/>), set up
+separately. What this decision fixes is not the platform but the *content model*: every
+question is a data record carrying its prompt, accepted answers, the **specific wrong answers
+we expect** and what each one reveals, progressive hints, a variant with different numbers,
+and a fully worked solution.
+
+A working quiz interface over that model is in this repository (`quiz.html`). It exists for
+three reasons: to prove the model is complete enough to drive a real quiz, to let us test
+question wording before committing it to a platform, and so there is a fallback that needs no
+account and no third party.
+
+*Why authored feedback rather than a live model:*
+
+1. **Determinism.** A student who is already unsure should not be told something subtly wrong.
+   Authored feedback is checked once by a human and is then correct every time.
+2. **It makes the evaluation possible.** Because each wrong answer maps to a named
+   misconception, we can report *which* misconception a cohort kept hitting. A free-form
+   conversation produces transcripts, not data.
+3. **Portability.** The item bank is plain data, so it can be exported to SocraticTest, to a
+   printed sheet, or to whatever replaces either.
+
+The cost is authoring effort: someone has to anticipate the wrong answers. That is acceptable,
+and arguably it *is* the pedagogical work — predicting student errors is what makes the
+feedback worth reading.
+
+*Open:* the export from `items.json` into SocraticTest's import format. Not needed until the
+platform is set up.
+
+*Revisit if:* authoring the misconception lists becomes the bottleneck. A sensible middle path
+is to keep authored feedback and use a model offline, at authoring time, to propose candidate
+wrong answers for a human to approve.
+
+---
+
+## ADR-004 — One source, many documents
+
+**Decided.** December 2026.
+
+The practice exercises, the worked solutions, the guide's short practice set and the Socratic
+quiz are all generated from a single `items.json` per resource.
+
+This is about *authoring*, not about what the student sees. The student still gets several
+small separate documents, which is the point — see ADR-002. What they do not get is four
+hand-maintained copies of the same question.
+
+The failure this prevents is concrete. Suppose question 7's answer has a slip, and it is fixed
+in the solutions sheet. Unless somebody remembers, the same slip stays in the quiz, in the
+printable sheet and in the guide. Nobody notices, because nobody re-reads all four. A student
+notices, concludes the materials cannot be trusted, and stops using them. One source makes
+that impossible: fix it once and every document is right.
 
 *Revisit if:* never, probably. If the format becomes awkward, change the format, not the
 principle.
@@ -106,3 +119,39 @@ repository is self-contained. GitHub Pages serves it as-is.
 
 *Revisit if:* the number of resources makes hand-maintained index pages tedious. At that
 point generate the indexes with a small script, and keep everything else static.
+
+---
+
+## ADR-006 — CC BY 4.0 for the teaching material, MIT for the code
+
+**Decided.** December 2026.
+
+Teaching content under Creative Commons Attribution 4.0; the site and quiz engine under MIT.
+Both allow adaptation and commercial use; CC BY requires credit.
+
+*Why:* another instructor should be able to take a guide, swap the examples for their own
+course and use it, without asking permission first. Credit matters; a permission bottleneck
+does not help anyone.
+
+*Note:* the ePortfolio is personal fellowship documentation, not teaching material, and is
+excluded from the open licence.
+
+---
+
+## ADR-007 — Evaluation and IRB are parked until the framework is tested
+
+**Decided.** December 2026.
+
+No data is being collected from students at this stage. The immediate need is to test whether
+the format works at all, which does not require a study.
+
+*What this defers:* the evaluation design, and the IRB application that has to precede any
+data collection intended for publication.
+
+*What it does not defer:* the item bank already records which misconception each wrong answer
+triggers, so the instrumentation exists whenever we decide to use it. Nothing about the
+current build forecloses a study later.
+
+*Revisit:* before any student work is collected, and in good time before the spring deadlines
+if the project is to become a SoTL publication. Approval has to precede collection, not follow
+it.

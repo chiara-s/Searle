@@ -79,7 +79,8 @@
           "5/3"
         ],
         "solution": "Divide both by 2: $\\frac{45}{27}$. Divide both by 9: $\\frac{5}{3}$. (Or divide both by 18 in one step.) **Answer: $\\frac{5}{3}$.**"
-      }
+      },
+      "inGuide": true
     },
     {
       "id": "fr-e2",
@@ -145,7 +146,8 @@
           "1/1"
         ],
         "solution": "Reciprocals again — the 5s cancel and the 12s cancel. **Answer: 1.**"
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-e3",
@@ -192,7 +194,8 @@
           "4/1"
         ],
         "solution": "Flip and multiply: $\\frac{2}{3} \\times \\frac{6}{1} = \\frac{12}{3} = 4$. **Answer: 4.**"
-      }
+      },
+      "inGuide": true
     },
     {
       "id": "fr-e4",
@@ -240,7 +243,8 @@
           "(3/5)p"
         ],
         "solution": "15 and 25 share a factor of 5. $\\frac{15P}{25} = \\frac{3P}{5}$. **Answer: $\\frac{3P}{5}$.**"
-      }
+      },
+      "inGuide": true
     },
     {
       "id": "fr-m1",
@@ -298,7 +302,8 @@
           "9/7"
         ],
         "solution": "Three times $\\frac{3}{7}$ is $\\frac{9}{7}$. **Answer: $\\frac{9}{7}$ units of clothing** (a little over one)."
-      }
+      },
+      "inGuide": true
     },
     {
       "id": "fr-m2",
@@ -354,7 +359,8 @@
           "3/4"
         ],
         "solution": "Cancel 5 against 10 (leaving 1 and 2) and 9 against 6 (leaving 3 and 2): $\\frac{1 \\times 3}{2 \\times 2} = \\frac{3}{4}$. **Answer: $\\frac{3}{4}$.**"
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-m3",
@@ -405,7 +411,8 @@
           "20"
         ],
         "solution": "Multiply through by 10: $5Q + 2Q = 140$, so $7Q = 140$ and $Q = 20$. Check: $10 + 4 = 14$. **Answer: $Q = 20$.**"
-      }
+      },
+      "inGuide": true
     },
     {
       "id": "fr-m4",
@@ -457,7 +464,8 @@
           "-5/4"
         ],
         "solution": "$-\\frac{p_x}{p_y} = -\\frac{5}{4}$. **Answer: $-\\frac{5}{4}$.** (The intercept is $\\frac{80}{4} = 20$, but that is not what was asked.)"
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-h1",
@@ -521,7 +529,8 @@
           "3/1"
         ],
         "solution": "Food falls by 24, cloth rises by 8. $\\frac{24}{8} = 3$. **Answer: 3 units of food.** Note it has risen from $\\frac{5}{2}$ to 3 — that is the PPF bowing outwards, and it is what increasing opportunity cost means."
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-h2",
@@ -574,7 +583,8 @@
           "7"
         ],
         "solution": "Multiply through by 4: $(Q+3) + 2Q = 24$, so $3Q + 3 = 24$, $3Q = 21$, $Q = 7$. Check: $\\frac{10}{4} = 2.5$ and $\\frac{7}{2} = 3.5$, summing to 6. **Answer: $Q = 7$.**"
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-h3",
@@ -622,7 +632,8 @@
           "brava"
         ],
         "solution": "A table costs Alba $\\frac{8}{3} \\approx 2.67$ shirts and costs Brava $\\frac{10}{5} = 2$ shirts. Brava gives up less. **Answer: Brava.** Each country has a comparative advantage in exactly one good — the reciprocals guarantee it."
-      }
+      },
+      "inGuide": false
     },
     {
       "id": "fr-h4",
@@ -671,7 +682,8 @@
           "2.5"
         ],
         "solution": "A slope of $-\\frac{2}{5}$ means one unit of cloth costs $\\frac{2}{5}$ of a unit of food. Food is therefore the reciprocal: one unit of food costs $\\frac{5}{2}$ units of cloth. **Answer: $\\frac{5}{2}$.**"
-      }
+      },
+      "inGuide": false
     }
   ]
 }

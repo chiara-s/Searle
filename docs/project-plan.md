@@ -49,24 +49,30 @@ Four components per skill:
 
 | Component | What it is |
 |---|---|
-| Concept guide | Short explanation: intuition, technique, worked example, common mistakes. 5–15 minutes. |
-| Practice exercises | Easy, medium and hard questions. |
+| Concept guide | Intuition, technique, two worked examples per part, common mistakes, key takeaways — and a short practice set of its own, so the student can check they have it before moving on. 10–15 minutes. |
+| Practice exercises | The full set: easy, medium and hard, on its own page. |
 | Worked solutions | Separate. Every question, including the easy ones, worked in full. |
-| Socratic quiz | Interactive. The student attempts first; feedback responds to the specific mistake. |
+| Socratic quiz | Interactive, delivered through SocraticTest. The student attempts first; feedback responds to the specific mistake. |
 
-Guide template (seven sections, following the format already used in the behavioural
-economics guides):
+The student meets this as a sequence of small documents, not one long one: read a part, try a
+few questions, go and get more practice if you want it. The guide format follows the house
+style already used in the behavioural economics guides — several worked examples with
+numbered steps, a key-takeaways section, a reference block of rules, and practice questions
+with solutions kept separately.
 
-1. Why should you care? — a concrete reason, 2–3 sentences
-2. The intuition — one short paragraph, no jargon
-3. The technique — 1–3 steps
-4. Let's work through an example — one example, every step shown
-5. Common mistakes — one or two genuinely tempting errors
-6. Your turn! — exercises
-7. Solutions — separate file
+Guide template:
 
-Plus a **Where will I use this?** section mapping the skill to specific courses, and to life
-outside economics.
+1. Introduction — why this matters, with a concrete example of the cost of not having it
+2. Key topics — a numbered list of what the guide covers
+3. For each part: the intuition, the technique as numbered steps, **two worked examples** with
+   `**Question:**` / `**Setting up the problem:**` / `**Step 1:**` structure, and common mistakes
+4. Useful rules — a reference block to come back to
+5. Key takeaways — numbered, each with an `E.g.,` that makes it concrete
+6. Where will I use this? — a table mapping to ECON 201, 202, 281, 310 and life outside economics
+7. Practice questions — a few, with solutions that reveal on click
+
+Two worked examples per part rather than one: the first shows the technique, the second shows
+it somewhere the student would not have expected it.
 
 ### Difficulty levels
 
@@ -113,16 +119,27 @@ them ends in a ratio.
 
 | # | Decision | Status |
 |---|---|---|
-| 1 | Fractions as one document or three short guides | Settled — see `decisions.md` ADR-002 |
-| 2 | How much of the Socratic quiz is a structured AI conversation vs a separate interface | Settled for the prototype — see ADR-003 |
-| 3 | Whether every skill must follow exactly the same format | Open |
-| 4 | Where students find the resources, and how they are pointed at them | Open |
-| 5 | Whether to distinguish essential from advanced skills in the catalogue | Open |
-| 6 | Evaluation design, and whether it needs IRB review | Open — blocking for publication, see §6 |
+| 1 | Fractions as one document or three short guides | Settled — ADR-002 |
+| 2 | How the Socratic quizzes are delivered | Settled — SocraticTest, ADR-003 |
+| 3 | Licence | Settled — CC BY 4.0 content, MIT code, ADR-006 |
+| 4 | Public venue for sharing the project | Settled — Searle is sponsoring the talk |
+| 5 | Evaluation design and IRB | Parked until the framework is tested — ADR-007 |
+| 6 | Whether every skill must follow exactly the same format | Open |
+| 7 | Where students find the resources, and how they are pointed at them | Open |
+| 8 | Whether to distinguish essential from advanced skills in the catalogue | Open |
+| 9 | Exporting `items.json` into SocraticTest's import format | Open, not yet needed |
 
 ## 6. Evaluation
 
-What an initial evaluation could look at:
+**Parked for now.** No student data is being collected at this stage; the immediate job is to
+find out whether the format works. The IRB application will be made before any collection, and
+has to precede it rather than follow it. See ADR-007.
+
+The instrumentation already exists, which is the part that would have been expensive to
+retrofit: every wrong answer maps to a named misconception, so a study can be run later
+without rewriting the materials.
+
+When we come back to it, what an evaluation could look at:
 
 - Whether students find the material understandable and useful.
 - Whether they can solve problems immediately after using a resource.
@@ -217,12 +234,15 @@ Done:
 - Four components per resource agreed.
 - Phase 1 narrowed to ECON 201/202 after mentor feedback.
 - Three difficulty levels with full worked solutions agreed.
-- Repository and public site created.
-- Socratic quiz engine prototyped on the fractions item bank.
+- Repository and public site created, and the site doubles as the ePortfolio.
+- Quiz engine prototyped on the fractions item bank; SocraticTest chosen for delivery.
+- Licence settled: CC BY 4.0 for content, MIT for code.
+- Public venue settled: Searle is sponsoring the talk.
 
 Next:
 
-- Finish the fractions resource and use it with students.
+- Set up SocraticTest and work out the export from `items.json`.
 - Build opportunity cost → PPF → comparative advantage as a sequence.
-- Settle the evaluation design and the human-subjects question.
+- Use the fractions resource with students and find out whether the format holds.
 - Decide how students are pointed at the resources.
+- Come back to the evaluation design and the IRB application before collecting anything.
