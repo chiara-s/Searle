@@ -37,11 +37,23 @@ published cohort guide.
   a department or school talk, a conference proposal, a workshop or Learning & Teaching
   Guide for the Searle Center, or an article. The faculty mentor helps find and sponsor it.
 - **Lightning talk** at the Spring Retreat.
-- **ePortfolio**, containing four artifacts:
-  - Welcome page — a bio focused on who you are *as an educator*, and your goals for the year
-  - "Before" teaching statement — the one submitted with the application, **unchanged**
-  - Revised teaching statement — reflecting growth across the year
-  - The learning & teaching project — process components, final product, and the public presentation
+- **ePortfolio**. Four required components, confirmed for the 2026–27 cohort:
+
+  | Component | What it has to do |
+  |---|---|
+  | **Statement of purpose** | Situate the reader. Who I am, what the project is, and how to engage with what follows. This is the orientation, not a summary. |
+  | **Artifacts** | The elements of the project, and **what motivated each one**. Allowed to be playful — sketches and doodles are welcome, not everything has to be a polished deliverable. |
+  | **Curation notes** | Reflections on what was learned and how the project changed over the year. The place to go into depth on growth as an educator, and to say *why each included thing was included*. |
+  | **Explanation of organization** | A guide through the page, so a reader knows where they are and what to look at next. |
+
+  The teaching statements sit inside **Artifacts**: the "before" one submitted with the
+  application, kept **unchanged**, and the revised one written against it. The project — process,
+  final product and public presentation — is also an artifact, with the reasoning for it in the
+  curation notes.
+
+  Note the emphasis. Three of the four components are about *reflection and framing*, not about
+  the work itself. The portfolio is assessed on whether a reader can follow the thinking, not on
+  how much got built.
 - **Attendance**: quarterly retreats, Teaching Salons, project working group meetings,
   quarterly mentor meetings, and the ceremony.
 

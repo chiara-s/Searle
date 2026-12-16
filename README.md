@@ -12,6 +12,12 @@ question is written. Those difficulties are rarely taught explicitly, which mean
 distributed by prior schooling rather than by ability or effort. This is an attempt to make
 them explicit, in pieces small enough to use alone.
 
+## Picking this up
+
+**Read [`docs/CONTEXT.md`](docs/CONTEXT.md) first.** It is a brief for starting cold: what the
+project is, where everything lives, what is already settled, what is next, and the conventions
+that are easy to break. One read should save re-deriving anything.
+
 ## What is here
 
 | Path | What it is |
@@ -20,7 +26,7 @@ them explicit, in pieces small enough to use alone.
 | `content/<slug>/guide.md` | A concept guide |
 | `content/<slug>/items.json` | The item bank: questions, expected wrong answers, hints, solutions |
 | `assets/` | Stylesheet, scripts, and vendored copies of `marked` and KaTeX |
-| `docs/` | Project plan, programme requirements, decision log, authoring guide |
+| `docs/` | Context brief, project plan, programme requirements, decision log, misconceptions note, authoring guide |
 | `portfolio.html`, `eportfolio/` | The Searle ePortfolio — this site is also the fellowship portfolio |
 
 Phase 1 covers **ECON 201 and ECON 202**. Six resources are planned; **Fractions** is drafted.
