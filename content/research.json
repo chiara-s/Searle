@@ -179,6 +179,35 @@
       "evidence": "practice",
       "note": "The deepest misunderstanding in the topic, and the one with the longest reach outside the classroom. Specialisation raises total output, so there is more to share than before. How the gain is divided is a separate and genuinely contested question; whether there is a gain is not.",
       "sources": []
+    },
+    "wrong-base": {
+      "name": "Divided by the new value, not the original",
+      "evidence": "general",
+      "note": "A percentage change is always relative to where you started. Dividing by the new figure gives a plausible-looking number that is simply answering a different question. Sits with the proportional-reasoning literature; no specific study traced for these items.",
+      "sources": []
+    },
+    "percentages-added-not-compounded": {
+      "name": "Added successive percentages instead of compounding",
+      "evidence": "documented",
+      "note": "Treating two changes in a row as additive: up 10% then up 10% read as 20%, or up 20% then down 20% read as returning to the start. The second change applies to a different base. This sits in the over-use-of-linearity family - applying an additive or proportional rule where the process is multiplicative - which Van Dooren and colleagues catalogue across school mathematics. The cited paper surveys the phenomenon rather than testing this exact item.",
+      "sources": [
+        {
+          "cite": "Van Dooren, W., De Bock, D., Janssens, D., & Verschaffel, L. (2008). The linear imperative: an inventory and conceptual analysis of students' overuse of linearity. Journal for Research in Mathematics Education, 39(3), 311–342.",
+          "url": "https://nctm.org/Publications/journal-for-research-in-mathematics-education/2008/Vol39/Issue3/The-Linear-Imperative_-An-Inventory-and-Conceptual-Analysis-of-Students_-Overuse-of-Linearity"
+        }
+      ]
+    },
+    "reverse-percentage": {
+      "name": "Added the percentage back to undo it",
+      "evidence": "general",
+      "note": "Recovering an original value by adding the percentage to the reduced figure, rather than dividing by the factor. It fails because the percentage was taken of the larger number. Well known in teaching practice as the reversal error; no specific study traced.",
+      "sources": []
+    },
+    "points-versus-per-cent": {
+      "name": "Confused percentage points with per cent",
+      "evidence": "general",
+      "note": "When the quantity is itself a percentage, a change can be described as a difference in points or as a relative change, and the two give different numbers. Saying \"rose by 1%\" when a rate went from 5% to 6% almost always understates the change, and the gap is widest when the starting value is small. Worth noting: a search of the education literature turned up practitioner guidance - data-journalism style guides, curriculum notes - but no research-grade study of this specific confusion. For something this consequential that is a genuine gap, and a candidate for this project to help fill.",
+      "sources": []
     }
   }
 }

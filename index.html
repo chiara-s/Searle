@@ -5,11 +5,11 @@
   <script>(function(){try{var t=localStorage.getItem("tk-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="assets/lib/katex/katex.min.css">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261217d">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261217e">
   <script defer src="assets/lib/marked.umd.js"></script>
   <script defer src="assets/lib/katex/katex.min.js"></script>
   <script defer src="assets/lib/katex/auto-render.min.js"></script>
-  <script defer src="assets/js/common.js?v=20261217d"></script>
+  <script defer src="assets/js/common.js?v=20261217e"></script>
   <title>The Economist's Toolkit</title>
   <meta name="description" content="Short, skill-based nuggets for students in introductory economics at Northwestern.">
 </head>
@@ -106,8 +106,13 @@
         { id: 'who-should-make-what', title: 'Who should make what' },
         { id: 'gains-from-trade', title: 'When trade makes both better off' }
       ] },
-    { slug: 'percentages', title: 'Percentages', ready: false,
-      blurb: 'Quick calculation, percentage changes, and the difference a percentage point makes.' },
+    { slug: 'percentages', title: 'Percentages', ready: true,
+      blurb: 'Fast in your head, and right about the difference a percentage point makes.',
+      parts: [
+        { id: 'in-your-head', title: 'Doing them in your head' },
+        { id: 'percentage-changes', title: 'Percentage changes' },
+        { id: 'points-versus-per-cent', title: 'Per cent versus percentage points' }
+      ] },
     { slug: 'graphs-and-slopes', title: 'Graphs and slopes', ready: false,
       blurb: 'Reading a relationship off a diagram instead of memorising the diagram.' }
   ];

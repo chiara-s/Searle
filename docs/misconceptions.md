@@ -126,3 +126,29 @@ triggered, a cohort working through it would produce exactly the data that is mi
 - Ni & Zhou (2005) — whole number bias in rational number learning
 - Ferraro & Taylor (2005), *B.E. JEAP* — opportunity cost among economists; and the Potter & Sanders (2012) and Polley (2015) replies
 - Self & Becker, CESifo WP 5238 — teaching and learning alternatives to comparative advantage
+
+---
+
+## Added later: percentages, and a gap worth noticing
+
+Two entries came out of the percentages nugget.
+
+**Adding successive percentages instead of compounding** is `documented`. It belongs to the
+over-use-of-linearity family — applying an additive rule where the process is multiplicative —
+which Van Dooren, De Bock, Janssens and Verschaffel catalogue in *The linear imperative* (JRME
+39(3), 2008). The paper surveys the phenomenon rather than testing this exact item, and the
+entry says so.
+
+**Confusing percentage points with per cent** is labelled `general`, and the reason is worth
+recording. Searching the education literature turned up plenty of practitioner guidance —
+data-journalism style guides, curriculum notes, teaching modules — and no research-grade study
+of this specific confusion.
+
+That is surprising. It is consequential well outside the classroom: it shows up in reporting on
+unemployment, interest rates, vaccination coverage and poverty, and the slip almost always runs
+in the direction that makes a change sound smaller. If it really is under-studied, then a cohort
+working through `points-versus-per-cent` would produce exactly the data that is missing — which
+makes it the second item in this collection, alongside absolute-versus-comparative advantage,
+where the project could contribute a finding rather than just apply one.
+
+Both are flagged in `content/research.json` so the claim stays honest either way.
