@@ -506,3 +506,41 @@ ol.ref-list { font: 400 .9rem/1.55 var(--sans); color: var(--ink-soft); padding-
 ol.ref-list li { margin-bottom: .7rem; }
 ol.ref-list a { color: var(--ink-soft); text-decoration-color: var(--purple-light); }
 ol.ref-list a:hover { color: var(--purple); }
+
+/* ---------- the brick hero ----------
+   A bridge that comes apart into bricks and goes back together. */
+
+.hero-brick { margin: .4rem 0 1.6rem; }
+
+button.brickwork {
+  display: block; width: 100%; padding: 0; margin: 0;
+  background: none; border: 0; cursor: pointer; border-radius: var(--radius);
+}
+button.brickwork svg { width: 100%; height: auto; display: block; overflow: visible; }
+button.brickwork:focus-visible { outline: 2.5px solid var(--purple-bright); outline-offset: 6px; }
+
+.brick {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform .62s cubic-bezier(.22,.9,.3,1), opacity .5s ease;
+  transition-delay: var(--d, 0ms);
+  will-change: transform;
+}
+.is-apart .brick {
+  transform: translate(var(--dx), var(--dy)) rotate(var(--r));
+}
+
+.brick .body { fill: var(--purple); stroke: none; }
+.brick .stud { fill: var(--purple); opacity: .75; }
+.brick.tone-1 .body, .brick.tone-1 .stud { fill: var(--purple-bright); }
+.brick.tone-2 .body, .brick.tone-2 .stud { fill: var(--purple-light); }
+
+.hero-brick .caption {
+  font: 400 .92rem/1.55 var(--sans); color: var(--ink-faint);
+  margin: .2rem 0 0; text-align: center;
+}
+.hero-brick .caption b { color: var(--purple); font-weight: 600; }
+
+@media (prefers-reduced-motion: reduce) {
+  .brick { transition-delay: 0ms !important; }
+}
