@@ -106,9 +106,11 @@ arrange; the repository is public and the teaching statement is published as wri
 
 ## Where the work stands
 
-**Done.** Site and repository. **Two nuggets complete**: *Fractions* (3 parts, 6 worked
-examples, 12 questions) and *Trade-offs and opportunity cost* (4 parts, 8 worked examples, 15
-questions, with PPFs folded in as part 4 — ADR-009). Each has full worked solutions, a Socratic
+**Done.** Site and repository. **Three nuggets complete**: *Fractions* (3 parts, 12 questions),
+*Trade-offs and opportunity cost* (4 parts, 15 questions, with PPFs folded in as part 4 —
+ADR-009) and *Comparative advantage* (3 parts, 12 questions). They are a deliberate chain:
+fractions gives the ratios, trade-offs gives the opportunity costs, comparative advantage
+compares two of them. Each has full worked solutions, a Socratic
 quiz, key-term definitions and vocabulary boxes. The ePortfolio is structured around its four
 required components.
 
@@ -123,9 +125,7 @@ Add new entries there, not in a nugget's own file.
 
 **Next, roughly in order.**
 
-1. **Comparative advantage** — next in the sequence, and nothing more than two opportunity costs
-   compared, so parts 3 and 4 of the trade-offs nugget already do most of the work. (PPFs are no
-   longer a separate nugget: ADR-009.)
+1. **Percentages**, then **graphs and slopes** — the last two of phase 1.
 2. **SocraticTest** is being set up in January at the earliest. Then write the export from
    `items.json` into its import format.
 3. **Percentages** and **graphs and slopes** complete phase 1.

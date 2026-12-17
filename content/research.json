@@ -161,6 +161,24 @@
       "evidence": "general",
       "note": "A straight-line frontier says all resources are equally suited to both goods. They rarely are, which is why frontiers bow outwards and why opportunity cost increases. Sits in the same family as slope-height confusion - reading one slope off a curve that has a different slope everywhere.",
       "sources": []
+    },
+    "input-output-table-flip": {
+      "name": "Used the output formula on an hours table",
+      "evidence": "general",
+      "note": "Output tables and input (hours) tables give opportunity costs the opposite way up, and nothing in the table announces which one you are holding. Inverting it produces a plausible fraction and usually hands the comparative advantage to the wrong side, so the answer comes out confidently backwards. Sits with slope-height confusion: reading a number off the right table in the wrong direction.",
+      "sources": []
+    },
+    "terms-of-trade-range": {
+      "name": "Assumed any exchange rate works",
+      "evidence": "practice",
+      "note": "Treating the existence of a comparative advantage as enough, without checking the price. A rate outside the two opportunity costs leaves one side worse off than not trading. Not a research finding, but it is the step most often skipped once the interesting part feels finished.",
+      "sources": []
+    },
+    "trade-as-zero-sum": {
+      "name": "Treated one side's gain as the other's loss",
+      "evidence": "practice",
+      "note": "The deepest misunderstanding in the topic, and the one with the longest reach outside the classroom. Specialisation raises total output, so there is more to share than before. How the gain is divided is a separate and genuinely contested question; whether there is a gain is not.",
+      "sources": []
     }
   }
 }
