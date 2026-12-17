@@ -545,3 +545,10 @@ button.brickwork:focus-visible { outline: 2.5px solid var(--purple-bright); outl
 @media (prefers-reduced-motion: reduce) {
   .brick { transition-delay: 0ms !important; }
 }
+
+/* Element types in the hero. Plates and tiles sit a shade apart so the mixture
+   is visible rather than merely present. */
+.brick.k-plate .body { opacity: .92; }
+.brick.k-tile  .body { opacity: .82; }
+.brick.k-round .body { opacity: .95; }
+.brick.k-round .stud { opacity: .45; }
