@@ -21,7 +21,7 @@ assessed on whether a reader can follow the thinking.
 |---|---|
 | Statement of purpose | Drafted. Needs a pass in her own voice |
 | Artifacts | Seven listed. **Missing the playful ones** — whiteboard photos, the first skill-catalogue sketch, mentor meeting notes |
-| Curation notes | Three substantive reflections drafted, all about *building*. Needs one about *teaching* once students have used it |
+| Curation notes | Five reflections: three corrections, two things that were not anticipated (errors as a design method; GitHub making the work extensible by others). All about *building* — needs one about *teaching* once students have used it |
 | Explanation of organization | Drafted, including a suggested fifteen-minute route |
 | "Before" teaching statement | Published as written: `teaching-statement-before.pdf`. **Do not edit it** |
 | Revised teaching statement | Due spring, written against the "before" version |
