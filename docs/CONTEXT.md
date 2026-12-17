@@ -99,16 +99,22 @@ Full reasoning in `docs/decisions.md`.
 | ADR-006 | CC BY 4.0 for content, MIT for code |
 | ADR-007 | Evaluation and IRB parked until the framework is tested |
 | ADR-008 | "Nuggets" for students, "skills" in the documents |
+| ADR-009 | PPFs live inside the trade-offs nugget, not beside it |
 
 Also settled outside the ADRs: the public venue is a Searle-sponsored talk, so nothing to
 arrange; the repository is public and the teaching statement is published as written.
 
 ## Where the work stands
 
-**Done.** Site and repository. **Two nuggets complete**: fractions and opportunity cost. Each
-has a guide with six worked examples across three parts, 12 questions at three levels, full
-worked solutions, a Socratic quiz, key-term definitions and vocabulary boxes. The ePortfolio is
-structured around its four required components.
+**Done.** Site and repository. **Two nuggets complete**: *Fractions* (3 parts, 6 worked
+examples, 12 questions) and *Trade-offs and opportunity cost* (4 parts, 8 worked examples, 15
+questions, with PPFs folded in as part 4 — ADR-009). Each has full worked solutions, a Socratic
+quiz, key-term definitions and vocabulary boxes. The ePortfolio is structured around its four
+required components.
+
+A homepage hero exists but is **not live**: a brick Tower Bridge that comes apart and goes back
+together, on branch `claude/brick-hero`, previewable at `/preview/brick-hero.html`. The
+component and preview are on `main`; the homepage change is not.
 
 The misconception catalogue is **shared**, at `content/research.json` — 16 entries, loaded by
 every nugget and merged with any local additions. Opportunity cost reuses six entries that
@@ -117,9 +123,9 @@ Add new entries there, not in a nugget's own file.
 
 **Next, roughly in order.**
 
-1. **PPFs**, then **comparative advantage** — the rest of the connected sequence. Comparative
-   advantage is just two opportunity costs compared, so part 3 of the opportunity cost nugget
-   already does most of the work.
+1. **Comparative advantage** — next in the sequence, and nothing more than two opportunity costs
+   compared, so parts 3 and 4 of the trade-offs nugget already do most of the work. (PPFs are no
+   longer a separate nugget: ADR-009.)
 2. **SocraticTest** is being set up in January at the earliest. Then write the export from
    `items.json` into its import format.
 3. **Percentages** and **graphs and slopes** complete phase 1.

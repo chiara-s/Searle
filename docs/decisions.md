@@ -199,3 +199,36 @@ has one name, what it teaches has another, and neither is strained.
 *Revisit if:* students find the name off-putting rather than disarming. Their reaction is worth
 collecting when the materials are first used — a name that lands badly with the people it was
 chosen for is not worth defending.
+
+---
+
+## ADR-009 — PPFs live inside the trade-offs nugget, not beside it
+
+**Decided.** December 2026. Supersedes the plan's separate "PPFs" resource.
+
+The nugget formerly called *Opportunity cost* is now **Trade-offs and opportunity cost**, with
+four parts: the next-best alternative, which costs count, putting a number on it, and the whole
+frontier. There is no standalone PPF nugget.
+
+*Why not split them.* The original proposal was to split by *who* is choosing — one nugget for
+individual trade-offs, one for society's. That is a topic split, and ADR-001 says we organise by
+skill. The skill is identical on both sides: work out what was given up, net off what was
+avoided, express it as a ratio. Splitting by scale would teach that skill twice and leave a
+student meeting it again as though it were new.
+
+*What the frontier adds that is genuinely its own:* where a point sits (on, inside, outside),
+the difference between attainable and efficient, that **the opportunity cost of moving to the
+frontier is zero**, and why a frontier bows. None of that is a repeat of parts 1 to 3, which is
+exactly why it earns a part rather than a nugget.
+
+*What we kept from the original idea.* The scale thread. Parts 1 and 2 are one person choosing;
+parts 3 and 4 are a workshop, a region, an economy. The guide says so explicitly, because
+noticing it is the same question at different scales is worth more than either half alone.
+
+*On the name.* "Trade-offs" leads, because it is the warm word and the one a student will use
+unprompted. "Opportunity cost" stays in the title, because it is the term that appears in every
+exam and every textbook, and a nugget nobody can find by searching for it is not doing its job.
+
+*Revisit if:* the nugget gets long enough that four parts feels like a course rather than a
+nugget. The split would then be along part 3/4 — the ratio and the frontier — not along
+individual versus society.
