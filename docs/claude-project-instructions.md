@@ -41,6 +41,9 @@ Then start each new conversation inside the project. Nothing below needs saying 
 >   work in five years and be editable without a toolchain.
 > - **Bump the asset version string** in every HTML file when changing CSS or JS.
 >
+> - **Vocabulary.** Students see **nuggets**; the documents say **skills**. Do not collapse the
+>   two — "organised by skill, not by topic" is the claim that justifies the structure.
+>
 > **Voice.** I write in the first person, directly, with dry asides and opinions stated as
 > opinions. Not balanced, not bloodless, never promotional. If a draft reads like a consultancy
 > deck, it is wrong. The behavioural economics guides are the format reference; my teaching

@@ -426,5 +426,5 @@ $$\text{cost of one unit of } X = \frac{\text{amount of } Y \text{ given up}}{\t
 | **ECON 310** | Marginal rates of substitution and transformation — both of them ratios |
 | **Outside economics** | Unit prices in a supermarket, interest rates, scaling a recipe, splitting a bill |
 
-The next three resources in this collection — opportunity cost, PPFs and comparative advantage —
-all end in a ratio. This one sits underneath all three, which is why it goes first.
+The next three nuggets — opportunity cost, PPFs and comparative advantage — all end in a ratio.
+This one sits underneath all three, which is why it goes first.

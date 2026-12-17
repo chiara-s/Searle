@@ -170,3 +170,32 @@ current build forecloses a study later.
 *Revisit:* before any student work is collected, and in good time before the spring deadlines
 if the project is to become a SoTL publication. Approval has to precede collection, not follow
 it.
+
+---
+
+## ADR-008 — "Nuggets" for students, "skills" in the documents
+
+**Decided.** December 2026. Mentor's suggestion.
+
+Students meet the individual resources as **nuggets**: the site, the navigation and the guide
+copy all use that word. The project plan, the decision log, the authoring guide and the
+`skill` field in every item bank keep saying **skill**.
+
+*Why both:* the two words are doing different jobs, and collapsing them would cost us one of
+them.
+
+"Nugget" is for students. It is warm, it is small, and it carries no implication that you ought
+to have known this already — which matters a great deal for material that must never read as
+remedial. It also sets the right expectation about size: nobody thinks a nugget is a meal.
+
+"Skill" is the argument. ADR-001 is *organise by skill, not by topic*, and that sentence is the
+justification for the whole structure — it is why one resource can serve ECON 201, 202, 281 and
+310 at once, and it is what we will say to colleagues, in the talk, and in anything written up.
+"Organised by nugget rather than topic" means nothing. So the claim keeps its vocabulary.
+
+The two meet cleanly on the site: *each nugget is about a skill rather than a topic*. The unit
+has one name, what it teaches has another, and neither is strained.
+
+*Revisit if:* students find the name off-putting rather than disarming. Their reaction is worth
+collecting when the materials are first used — a name that lands badly with the people it was
+chosen for is not worth defending.

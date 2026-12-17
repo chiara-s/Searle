@@ -73,6 +73,11 @@ in pieces small enough to use alone.
   `python3 tools/check-variety.py content/<slug>`
 - **Serve over http to test** — `python3 -m http.server 8777`. Opening the files from disk
   breaks the `fetch` calls that load content.
+- **Vocabulary (ADR-008).** Students see **nuggets**; the documents say **skills**. The site,
+  navigation and guide copy use "nugget" for the unit; the project plan, decision log, authoring
+  guide and the `skill` field in each item bank keep "skill", because *organise by skill, not by
+  topic* is the claim that justifies the structure. On the site they meet as "each nugget is
+  about a skill rather than a topic".
 - **Voice:** first person, direct, dry where it lands, opinions stated as opinions. Not balanced
   and bloodless. The behavioural economics guides in the original uploads are the style
   reference; the teaching statement is the voice reference.
@@ -90,6 +95,7 @@ Full reasoning in `docs/decisions.md`.
 | ADR-005 | No build step |
 | ADR-006 | CC BY 4.0 for content, MIT for code |
 | ADR-007 | Evaluation and IRB parked until the framework is tested |
+| ADR-008 | "Nuggets" for students, "skills" in the documents |
 
 Also settled outside the ADRs: the public venue is a Searle-sponsored talk, so nothing to
 arrange; the repository is public and the teaching statement is published as written.
