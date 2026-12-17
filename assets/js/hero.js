@@ -58,25 +58,41 @@
     btn.appendChild(svg);
     host.appendChild(btn);
 
-    var apart = false, timer = null;
-    function set(on) {
-      apart = on;
+    /* Four independent reasons the bridge might be apart, rather than one toggle.
+       A tap both focuses the button and fires click, so a naive toggle opened it and
+       then immediately shut it again. */
+    var pinned = false, hovering = false, keyed = false, auto = false, timer = null;
+
+    function render() {
+      var on = pinned || hovering || keyed || auto;
       btn.classList.toggle('is-apart', on);
       btn.setAttribute('aria-pressed', String(on));
     }
 
+    function keyboardFocus() {
+      try { return btn.matches(':focus-visible'); }
+      catch (e) { return true; }                 // older Safari: assume keyboard
+    }
+
     btn.addEventListener('pointerenter', function (e) {
-      if (e.pointerType === 'touch') return;      // touch gets the click handler instead
-      clearTimeout(timer); set(true);
+      if (e.pointerType === 'touch') return;     // touch gets the click handler instead
+      hovering = true; render();
     });
-    btn.addEventListener('pointerleave', function () { clearTimeout(timer); set(false); });
-    btn.addEventListener('focus', function () { set(true); });
-    btn.addEventListener('blur', function () { set(false); });
+    btn.addEventListener('pointerleave', function () { hovering = false; render(); });
+
+    btn.addEventListener('focus', function () {
+      if (!keyboardFocus()) return;              // focus from a tap or click is not a request
+      keyed = true; render();
+    });
+    btn.addEventListener('blur', function () {
+      keyed = false; pinned = false; clearTimeout(timer); render();
+    });
+
     btn.addEventListener('click', function () {
       clearTimeout(timer);
-      set(!apart);
-      if (!apart) return;
-      timer = setTimeout(function () { set(false); }, 2600);
+      pinned = !pinned;
+      render();
+      if (pinned) timer = setTimeout(function () { pinned = false; render(); }, 2600);
     });
 
     // Show it once, unprompted, the first time it comes into view — otherwise nobody
@@ -88,9 +104,9 @@
         entries.forEach(function (en) {
           if (!en.isIntersecting || seen) return;
           seen = true; io.disconnect();
-          timer = setTimeout(function () {
-            set(true);
-            timer = setTimeout(function () { set(false); }, 1900);
+          setTimeout(function () {
+            auto = true; render();
+            setTimeout(function () { auto = false; render(); }, 1900);
           }, 650);
         });
       }, { threshold: 0.45 });
