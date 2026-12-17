@@ -143,6 +143,24 @@
       "evidence": "practice",
       "note": "Including a cost that would be the same whichever option is chosen — rent you pay either way, a subscription, living costs. Not a research finding, but it is the mirror image of the sunk-cost error and the same question fixes both: what would be different if I chose the other thing?",
       "sources": []
+    },
+    "always-a-trade-off": {
+      "name": "Assumed there is always a trade-off",
+      "evidence": "practice",
+      "note": "Treating \"no free lunch\" as universal, when it describes points on the frontier only. From inside a frontier you can have more of both, and the opportunity cost of improving is zero. Not a research finding, but it follows students a long way - it is the same instinct that makes unemployment look costless.",
+      "sources": []
+    },
+    "inside-is-impossible": {
+      "name": "Confused inside the frontier with outside it",
+      "evidence": "practice",
+      "note": "Reading a point inside the frontier as unattainable rather than merely wasteful. Attainability and efficiency are two separate questions and are worth asking separately.",
+      "sources": []
+    },
+    "resources-assumed-identical": {
+      "name": "Assumed every resource is equally good at everything",
+      "evidence": "general",
+      "note": "A straight-line frontier says all resources are equally suited to both goods. They rarely are, which is why frontiers bow outwards and why opportunity cost increases. Sits in the same family as slope-height confusion - reading one slope off a curve that has a different slope everywhere.",
+      "sources": []
     }
   }
 }

@@ -1,8 +1,8 @@
 {
   "slug": "opportunity-cost",
-  "title": "Opportunity cost",
+  "title": "Trade-offs and opportunity cost",
   "subtitle": "What you actually gave up, which is rarely what you paid.",
-  "minutes": 14,
+  "minutes": 18,
   "courses": [
     "ECON 201",
     "ECON 202"
@@ -71,6 +71,24 @@
         {
           "term": "increasing opportunity cost",
           "def": "Each extra unit costing more of the other good than the last. It is why frontiers are drawn bowed outwards."
+        }
+      ]
+    },
+    {
+      "id": "the-whole-frontier",
+      "title": "The whole frontier",
+      "vocab": [
+        {
+          "term": "efficient",
+          "def": "Getting everything you can out of what you have. On the frontier, not inside it."
+        },
+        {
+          "term": "attainable",
+          "def": "Something you could actually produce now. Points on and inside the frontier are attainable; points outside are not."
+        },
+        {
+          "term": "idle",
+          "def": "A resource that could be producing and is not — unemployed workers, unused land. The reason a point sits inside the frontier."
         }
       ]
     }
@@ -751,6 +769,170 @@
         ],
         "solution": "Mugs fall by 36, bowls rise by 12. $\\frac{36}{12} = 3$ mugs. **Answer: 3.** It has risen from $\\frac{9}{4}$ to 3 — the frontier bowing outwards, which is increasing opportunity cost."
       }
+    },
+    {
+      "id": "oc-e5",
+      "level": "easy",
+      "part": "the-whole-frontier",
+      "inGuide": true,
+      "skill": "Reading where a point sits",
+      "prompt": "An economy is producing at a point **inside** its production possibility frontier.\n\nWhich of these is true?",
+      "answerType": "choice",
+      "options": [
+        "It is attainable, but something is idle or badly used",
+        "It is impossible — nothing inside the frontier can be produced",
+        "It is efficient, because it is within what the economy can manage"
+      ],
+      "accept": [
+        "it is attainable, but something is idle or badly used"
+      ],
+      "misconceptions": [
+        {
+          "id": "impossible",
+          "label": "Read inside as unattainable",
+          "research": "inside-is-impossible",
+          "match": [
+            "it is impossible — nothing inside the frontier can be produced",
+            "it is impossible"
+          ],
+          "feedback": "Inside the frontier is very much attainable — the economy is producing there right now. It is *outside* the frontier that is unavailable. Inside means attainable but wasteful."
+        },
+        {
+          "id": "efficient",
+          "label": "Called it efficient because it is possible",
+          "research": "inside-is-impossible",
+          "match": [
+            "it is efficient, because it is within what the economy can manage",
+            "it is efficient"
+          ],
+          "feedback": "Attainable and efficient are two different questions. The point is attainable, but something is sitting idle — efficient means being *on* the frontier, using everything."
+        }
+      ],
+      "hints": [
+        "Ask two separate questions: can the economy produce this, and is it getting everything it could?",
+        "It is producing there, so it is clearly attainable.",
+        "But it could produce more of both goods, so something is not being used."
+      ],
+      "solution": "**Answer: it is attainable, but something is idle or badly used.**\n\nTwo questions, not one.\n\n**Attainable?** Yes — the economy is producing there. Only points *outside* the frontier are unavailable.\n\n**Efficient?** No. Efficient means on the frontier, with everything in use. Inside it, something is idle: unemployed workers, unused land, machinery nobody is running.\n\nThe practical upshot is in the next question, and it is the interesting part: from inside the frontier you can have more of both goods at once.",
+      "variant": {
+        "prompt": "And a point **outside** the frontier — what is true of that?",
+        "accept": [
+          "not attainable",
+          "unattainable",
+          "impossible",
+          "not possible"
+        ],
+        "solution": "**Not attainable**, at least not now. More resources or better technology would move the frontier out and could bring it within reach, but with what the economy has today it cannot be produced."
+      }
+    },
+    {
+      "id": "oc-m5",
+      "level": "medium",
+      "part": "the-whole-frontier",
+      "inGuide": true,
+      "skill": "The cost of moving to the frontier",
+      "prompt": "An island could produce 96 tonnes of timber and 60 tonnes of fish if it used everything it had. At the moment it produces 60 tonnes of timber and 36 of fish.\n\nWhat is the opportunity cost of moving to the frontier?",
+      "answerType": "text",
+      "accept": [
+        "zero",
+        "0",
+        "nothing",
+        "none"
+      ],
+      "misconceptions": [
+        {
+          "id": "trade-off",
+          "label": "Assumed something must be given up",
+          "research": "always-a-trade-off",
+          "match": [
+            "36",
+            "24",
+            "60",
+            "36 timber",
+            "24 fish"
+          ],
+          "feedback": "You have worked out how much *more* the island could produce, which is right — 36 tonnes of timber and 24 of fish. But that is the gain, and nothing has to be given up to get it. From inside the frontier you can have more of both."
+        },
+        {
+          "id": "levels",
+          "label": "Compared the two points as a ratio",
+          "research": "slope-height-confusion",
+          "match": [
+            "1.6",
+            "96/60",
+            "8/5"
+          ],
+          "feedback": "A ratio is the right tool when you are moving *along* the frontier. This move is from inside it to on it, where both goods rise together — so there is no trade-off to express as a ratio."
+        }
+      ],
+      "hints": [
+        "Compare what the island produces now with what it could produce.",
+        "It could have 36 more tonnes of timber AND 24 more of fish.",
+        "So what does it have to give up to get there?"
+      ],
+      "solution": "**Answer: zero. Nothing has to be given up.**\n\nThe island produces 60 tonnes of timber and 36 of fish when it could manage 96 and 60. Moving to the frontier means **more of both** — 36 extra tonnes of timber and 24 extra of fish — with nothing traded away.\n\nThis is the exception to \"there is no free lunch\". That saying describes points *on* the frontier, where more of one good genuinely does mean less of the other. Inside the frontier, lunch is free.\n\nWorth being precise about what zero cost does and does not mean. It does not mean easy: getting there might need training, investment, or years. It means nothing is being sacrificed in exchange — which is exactly why idle resources are treated as a serious problem rather than a neutral fact.",
+      "variant": {
+        "prompt": "Once the island is on its frontier, producing 96 tonnes of timber and 60 of fish, is the opportunity cost of more fish still zero? Answer yes or no.",
+        "accept": [
+          "no"
+        ],
+        "solution": "**No.** On the frontier everything is in use, so more fish now means less timber. That is the point at which trade-offs start, and the point at which part 3's ratio becomes the tool you need."
+      }
+    },
+    {
+      "id": "oc-h5",
+      "level": "hard",
+      "part": "the-whole-frontier",
+      "inGuide": false,
+      "skill": "Why opportunity cost increases",
+      "prompt": "A country moves workers from textiles into electronics. The first 300 workers cost 15 tonnes of cloth, the next 300 cost 38 tonnes, and the next 300 cost 84 tonnes.\n\nWhy does each batch cost more than the last?",
+      "answerType": "choice",
+      "options": [
+        "Workers are not equally suited to both industries, and those best suited to electronics moved first",
+        "Electronics become more valuable as output grows",
+        "Textiles get harder to produce once some workers have left"
+      ],
+      "accept": [
+        "workers are not equally suited to both industries, and those best suited to electronics moved first"
+      ],
+      "misconceptions": [
+        {
+          "id": "value",
+          "label": "Explained it with value rather than suitability",
+          "research": "resources-assumed-identical",
+          "match": [
+            "electronics become more valuable as output grows",
+            "electronics become more valuable"
+          ],
+          "feedback": "Opportunity cost here is measured in tonnes of cloth given up, not in value. The question is why each extra batch costs more *cloth* — which is about what those workers were good at, not what the output sells for."
+        },
+        {
+          "id": "mechanism",
+          "label": "Invented a knock-on effect",
+          "research": "resources-assumed-identical",
+          "match": [
+            "textiles get harder to produce once some workers have left",
+            "textiles get harder"
+          ],
+          "feedback": "Moving one group of workers does not make the remaining workers worse at textiles. The rising cost comes from *which* workers move, and in what order."
+        }
+      ],
+      "hints": [
+        "Opportunity cost is measured in cloth given up. Ask which workers moved first.",
+        "If you were organising this, which workers would you move into electronics first?",
+        "The ones best suited to electronics — and therefore least productive in textiles. So very little cloth is lost at first."
+      ],
+      "solution": "**Answer: workers are not equally suited to both industries, and those best suited to electronics moved first.**\n\nA sensible country moves the most suitable workers first: those with the aptitude for electronics who were never much use at a loom. Moving them loses barely any cloth, so the first 300 cost only 15 tonnes.\n\nTo keep expanding, it has to start moving skilled weavers. Now each batch costs a great deal — 84 tonnes by the third.\n\nThis is what makes a frontier bow outwards rather than run straight. A straight-line frontier would be claiming every resource is equally good at everything, which is almost never true. When you see one in a textbook it is a simplification for the sake of easy arithmetic, not a description of an economy.\n\nAnd it has a practical consequence worth carrying: a bowed frontier has a **different slope at every point**, so there is no single opportunity cost for the whole curve. Always work out the ratio for the stretch you are actually on.",
+      "variant": {
+        "prompt": "If the three batches had instead cost 15, 15 and 15 tonnes, what would the frontier look like?",
+        "accept": [
+          "a straight line",
+          "straight",
+          "a straight line frontier",
+          "linear"
+        ],
+        "solution": "**A straight line.** Constant opportunity cost means a constant slope. It implies every worker is equally good at both jobs — convenient for arithmetic, rarely true of people."
+      }
     }
   ],
   "commonWords": [
@@ -762,6 +944,15 @@
     "give",
     "given",
     "gave",
-    "up"
+    "up",
+    "frontier",
+    "production",
+    "possibility",
+    "economy",
+    "region",
+    "produce",
+    "producing",
+    "trade",
+    "offs"
   ]
 }

@@ -1,4 +1,4 @@
-# Opportunity Cost: Working Out What You Actually Gave Up
+# Trade-offs: Working Out What You Actually Gave Up
 
 ## Introduction
 
@@ -25,9 +25,15 @@ are usually the ones that feel most like costs.
 1. The next-best alternative, and why it is only one thing
 2. Which costs count, and which do not
 3. Putting a number on it, and why it is usually a fraction
+4. The whole frontier: every choice available at once
 
 Each part stands alone. If you already know what opportunity cost means and keep getting the
 arithmetic wrong, go straight to part 3.
+
+One thread runs through all four. Parts 1 and 2 are mostly about one person choosing — an
+afternoon, a degree, a van. Parts 3 and 4 are the same question asked by a workshop, a region or
+a whole economy. It is deliberately the same question. The scale changes; the reasoning does
+not, and noticing that is worth more than either half on its own.
 
 ---
 
@@ -280,6 +286,90 @@ $2.5$ says nothing, and if the next step multiplies, your rounding error comes w
 
 ---
 
+---
+
+<!--part:the-whole-frontier-->
+<a id="the-whole-frontier"></a>
+
+## 4. The Whole Frontier
+
+### The intuition
+
+So far we have taken one choice at a time. A **production possibility frontier** does something
+more ambitious: it draws *every* combination you could produce, all at once, given what you have.
+
+That picture divides the world into three.
+
+- **On the frontier.** You are using everything you have, as well as you can. Here, and only
+  here, more of one good means less of the other.
+- **Inside it.** Attainable, but something is idle or badly used. From here you can have more of
+  both — which is to say the opportunity cost of improving is *zero*.
+- **Outside it.** Not available. Not now, anyway.
+
+That middle case is the one worth holding onto. "There is no free lunch" is a claim about points
+on the frontier. Inside it, lunch is very much free, and most interesting economic policy is
+about exactly that.
+
+### The technique
+
+**Step 1:** Ask whether the point is attainable — on or inside the frontier, or beyond it.
+
+**Step 2:** Ask whether it is efficient — on the frontier, or inside it.
+
+**Step 3:** Only if you are *on* the frontier, ask what moving costs. That is part 3's ratio.
+
+### Example 7: A point inside
+
+**Question:** A region could produce 80 tonnes of grain and 40 tonnes of fruit if it used
+everything it had. At the moment it is producing 50 of grain and 25 of fruit. What is the
+opportunity cost of moving to the frontier?
+
+**Setting up the problem:** The current point is inside the frontier, so resources are sitting
+idle — unemployed workers, unused land, machinery nobody is running.
+
+**Step 1:** Moving to the frontier means producing more grain *and* more fruit.
+
+**Step 2:** Nothing has to be given up to do it.
+
+**Step 3:** So the opportunity cost is **zero**.
+
+This is not a trick. It is why unemployment is treated as such a serious problem: output is being
+given up for nothing in return. Note too that "zero opportunity cost" does not mean "easy" —
+getting to the frontier may take training, investment or years. It means nothing is being
+*traded away*.
+
+### Example 8: Why the frontier bows outwards
+
+**Question:** A country shifts land from wheat to vineyards. The first 10 hectares cost 40 tonnes
+of wheat. The next 10 cost 70 tonnes. The next 10 cost 120. Why does the cost keep rising?
+
+**Setting up the problem:** Each stretch has a bigger opportunity cost than the one before. In
+part 3's language, the ratio is rising as you move along.
+
+**Step 1:** Land is not uniform. Some is steep and stony — poor for wheat, fine for vines.
+
+**Step 2:** A sensible country moves the *most* suitable land first. The first hectares given to
+vines were nearly useless for wheat, so little wheat was lost.
+
+**Step 3:** To keep expanding you must start converting good wheat land. Now every hectare costs
+a great deal of wheat.
+
+So the frontier bends. A straight-line frontier would say every resource is equally good at
+everything, which is almost never true — and when you see one in a textbook, it is a
+simplification, not a claim about the world.
+
+### Common mistakes
+
+**Assuming there is always a trade-off.** From inside the frontier there is not. Check where you
+are before you start subtracting.
+
+**Confusing "inside" with "impossible".** Inside is perfectly attainable; it is just wasteful.
+Outside is the unattainable one.
+
+**Reading a bowed frontier as though it had one slope.** It has a different slope at every point,
+which is the whole content of increasing opportunity cost. Work out the ratio *for the stretch
+you are on*.
+
 <!--parts-end-->
 
 ## Useful Rules
@@ -299,6 +389,14 @@ $$\text{if one } X \text{ costs } \frac{a}{b}\, Y, \text{ then one } Y \text{ co
 **Economic profit**
 
 $$\text{economic profit} = \text{revenue} - \text{explicit costs} - \text{implicit costs}$$
+
+**Where a point sits relative to the frontier**
+
+| Position | Attainable? | Efficient? | Cost of moving to the frontier |
+|---|---|---|---|
+| On it | yes | yes | — you are already there |
+| Inside it | yes | no | zero: you can have more of both |
+| Outside it | no | — | not available |
 
 **The test for whether something is a cost**
 
@@ -336,7 +434,14 @@ $$\text{economic profit} = \text{revenue} - \text{explicit costs} - \text{implic
    E.g., rent you would pay either way drops out. So does a subscription, a salary, or a sunk
    deposit. This single question resolves most of part 2.
 
-6. **From a trade-off, the answer is a fraction — leave it as one.** And remember the other
+6. **Inside the frontier, nothing has to be given up.** "No free lunch" describes points on the
+   frontier, not inside it.
+
+   E.g., a region producing 50 grain and 25 fruit when it could manage 80 and 40 can have more of
+   both. The opportunity cost of fixing that is zero — which is precisely why idle resources
+   matter.
+
+7. **From a trade-off, the answer is a fraction — leave it as one.** And remember the other
    direction is free.
 
    E.g., if a day buys 90 loaves or 36 cakes, a cake costs $\frac{5}{2}$ loaves and a loaf costs
@@ -354,6 +459,6 @@ $$\text{economic profit} = \text{revenue} - \text{explicit costs} - \text{implic
 | **ECON 310** | Marginal rates of substitution and transformation, and the shadow price on a constraint |
 | **Outside economics** | Whether to finish a degree, take a job, keep a car, or walk out of a bad film |
 
-This nugget leans on [fractions](guide.html?r=fractions), and the next two — PPFs and
-comparative advantage — lean on this one. Comparative advantage in particular is nothing more
-than comparing two opportunity costs, so if part 3 landed, you have already done most of it.
+This nugget leans on [fractions](guide.html?r=fractions), and comparative advantage leans on
+this one — it is nothing more than two opportunity costs compared, so if parts 3 and 4 landed,
+you have already done most of it.

@@ -103,17 +103,18 @@ not deleted.
 
 | Priority | Resource | What to emphasise | Status |
 |---|---|---|---|
-| 1 | Fractions | Simplify before calculating; cancel factors; reciprocals; avoid unnecessary decimals | Drafting |
-| 2 | Opportunity cost | Identifying what is actually given up | Proposed |
-| 3 | PPFs | The frontier, feasible choices, efficiency, what the slope means | Proposed |
-| 4 | Comparative advantage | Computing opportunity costs; absolute vs comparative; gains from trade | Proposed |
-| 5 | Percentages | Quick calculation; percentage change; percentage points | Proposed |
-| 6 | Graphs and slopes | Interpreting relationships, not memorising diagrams | Proposed |
+| 1 | Fractions | Simplify before calculating; cancel factors; reciprocals; avoid unnecessary decimals | Draft complete |
+| 2 | Trade-offs and opportunity cost | What is actually given up; which costs count; the ratio; the whole frontier | Draft complete |
+| 3 | Comparative advantage | Computing opportunity costs; absolute vs comparative; gains from trade | Proposed |
+| 4 | Percentages | Quick calculation; percentage change; percentage points | Proposed |
+| 5 | Graphs and slopes | Interpreting relationships, not memorising diagrams | Proposed |
 
-Resources 2, 3 and 4 are a **connected sequence**. Each has its own guide and exercises, but
-the skills build: opportunity cost is the idea, the PPF is where you see it, comparative
-advantage is what you do with it. Fractions sits underneath all three, because every one of
-them ends in a ratio.
+PPFs were originally a separate resource and are now part 4 of the trade-offs nugget: the skill
+is the same one, and splitting by scale would have taught it twice. See ADR-009.
+
+Resources 2 and 3 are a **connected sequence**: opportunity cost is the idea, the frontier is
+where you see it, comparative advantage is what you do with it. Fractions sits underneath both,
+because all of it ends in a ratio.
 
 ## 5. Open decisions
 
