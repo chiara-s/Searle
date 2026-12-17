@@ -1,0 +1,721 @@
+{
+  "slug": "percentages",
+  "title": "Percentages",
+  "subtitle": "Fast in your head, and right about the difference a percentage point makes.",
+  "minutes": 14,
+  "courses": [
+    "ECON 201",
+    "ECON 202"
+  ],
+  "commonWords": [
+    "percentage",
+    "percentages",
+    "cent",
+    "point",
+    "points",
+    "rate",
+    "rise",
+    "risen",
+    "rose",
+    "fell",
+    "fall",
+    "change",
+    "changes",
+    "original",
+    "increase",
+    "decrease",
+    "relative",
+    "price",
+    "rises",
+    "rise",
+    "rising",
+    "falls",
+    "falling",
+    "year",
+    "annual",
+    "pays",
+    "paid"
+  ],
+  "parts": [
+    {
+      "id": "in-your-head",
+      "title": "Doing them in your head",
+      "vocab": [
+        {
+          "term": "per cent",
+          "def": "Per hundred. A percentage is a fraction with the denominator fixed at 100."
+        },
+        {
+          "term": "halving chain",
+          "def": "10%, then half for 5%, half again for 2.5%. Most awkward percentages are built from it."
+        }
+      ]
+    },
+    {
+      "id": "percentage-changes",
+      "title": "Percentage changes",
+      "vocab": [
+        {
+          "term": "percentage change",
+          "def": "The change divided by the ORIGINAL value, times 100. The original is what makes it a change rather than a ratio."
+        },
+        {
+          "term": "original",
+          "def": "Where you started: the base of the comparison. Dividing by the new value instead answers a different question."
+        },
+        {
+          "term": "reverse percentage",
+          "def": "Recovering the original from a changed figure. Divide by the factor — never add the percentage back."
+        }
+      ]
+    },
+    {
+      "id": "points-versus-per-cent",
+      "title": "Per cent versus percentage points",
+      "vocab": [
+        {
+          "term": "percentage point",
+          "def": "The plain difference between two percentages. 5% to 6% is one point."
+        },
+        {
+          "term": "relative change",
+          "def": "The change as a proportion of where you started. 5% to 6% is a 20% relative rise."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "pc-e1",
+      "level": "easy",
+      "part": "in-your-head",
+      "inGuide": true,
+      "skill": "Building a percentage from 10% and 5%",
+      "prompt": "A meal costs £72. You want to leave a 15% tip.\n\nHow much is the tip?",
+      "answerType": "number",
+      "accept": [
+        "10.8",
+        "10.80"
+      ],
+      "misconceptions": [
+        {
+          "id": "ten-only",
+          "label": "Stopped at 10%",
+          "research": "procedural-slip",
+          "match": [
+            "7.2",
+            "7.20"
+          ],
+          "feedback": "That is 10%. You need another 5% on top, and 5% is half of 10%."
+        },
+        {
+          "id": "decimal",
+          "label": "Lost the decimal point",
+          "research": "procedural-slip",
+          "match": [
+            "108",
+            "1.08"
+          ],
+          "feedback": "Check the size of the answer. A tip of about a seventh of the bill should be around £10, not £108 or £1."
+        },
+        {
+          "id": "fifteen",
+          "label": "Used the number 15 rather than 15%",
+          "research": "procedural-slip",
+          "match": [
+            "15"
+          ],
+          "feedback": "15% of 72 is not 15. Find 10% first, then add half of it."
+        }
+      ],
+      "hints": [
+        "Start with 10%, which is just moving the decimal point one place.",
+        "10% of 72 is 7.2. Now what is 5%?",
+        "5% is half of 10%, so 3.6. Add them."
+      ],
+      "solution": "Build it from the two blocks.\n\n**Step 1:** 10% of 72 is **7.2** — move the decimal point one place left.\n\n**Step 2:** 5% is half of that: **3.6**.\n\n**Step 3:** $7.2 + 3.6 = 10.8$.\n\n**Answer: £10.80.**\n\nWorth noticing what else is now free. 20% is $7.2 + 7.2 = 14.4$. 25% is $14.4 + 3.6 = 18$. Once\nyou have 10% in your head the rest costs nothing.",
+      "variant": {
+        "prompt": "Same meal, £72. What would a 20% tip be?",
+        "accept": [
+          "14.4",
+          "14.40"
+        ],
+        "solution": "Two lots of 10%: $7.2 + 7.2 = 14.4$. **Answer: £14.40.**"
+      }
+    },
+    {
+      "id": "pc-e2",
+      "level": "easy",
+      "part": "in-your-head",
+      "inGuide": true,
+      "skill": "Using 1% as a building block",
+      "prompt": "A council budget of £450 million is cut by 3%.\n\nHow much is cut, in millions?",
+      "answerType": "number",
+      "accept": [
+        "13.5"
+      ],
+      "misconceptions": [
+        {
+          "id": "ten-percent",
+          "label": "Used 10% instead of 1%",
+          "research": "procedural-slip",
+          "match": [
+            "135",
+            "45"
+          ],
+          "feedback": "Careful with the decimal places. 10% of 450 is 45; 1% is 4.5. You need three lots of 1%."
+        },
+        {
+          "id": "three",
+          "label": "Used the number 3",
+          "research": "procedural-slip",
+          "match": [
+            "3"
+          ],
+          "feedback": "3% of 450 is not 3. Find 1% first, then take three of them."
+        }
+      ],
+      "hints": [
+        "For small percentages, 1% is the useful block. Move the decimal point two places.",
+        "1% of 450 is 4.5.",
+        "You need three of those."
+      ],
+      "solution": "For small percentages, work from 1%.\n\n**Step 1:** 1% of 450 is **4.5** — move the decimal point two places left.\n\n**Step 2:** Three of those: $3 \\times 4.5 = 13.5$.\n\n**Answer: £13.5 million.**\n\nA sanity check worth making automatic: 3% is a small slice, so the answer should be a small\nfraction of 450. 13.5 looks right; 135 would have been 30%.",
+      "variant": {
+        "prompt": "Same budget of £450 million. What would a 7% cut be, in millions?",
+        "accept": [
+          "31.5"
+        ],
+        "solution": "1% is 4.5, so 7% is $7 \\times 4.5 = 31.5$. **Answer: £31.5 million.**"
+      }
+    },
+    {
+      "id": "pc-m1",
+      "level": "medium",
+      "part": "in-your-head",
+      "inGuide": true,
+      "skill": "Halving chains for awkward percentages",
+      "prompt": "What is 12.5% of £360?",
+      "answerType": "number",
+      "accept": [
+        "45"
+      ],
+      "misconceptions": [
+        {
+          "id": "rounded",
+          "label": "Rounded the percentage",
+          "research": "procedural-slip",
+          "match": [
+            "36",
+            "43.2",
+            "50.4"
+          ],
+          "feedback": "Do not round 12.5% to 10% or 15%. Build it exactly: 10% plus 2.5%, where 2.5% is half of 5%, which is half of 10%."
+        },
+        {
+          "id": "eighth-wrong",
+          "label": "Used the wrong fraction",
+          "research": "procedural-slip",
+          "match": [
+            "40",
+            "30",
+            "72"
+          ],
+          "feedback": "12.5% is one eighth. $360 \\div 8 = 45$ — or build it from the halving chain, which gets you to the same place."
+        }
+      ],
+      "hints": [
+        "12.5% is 10% plus 2.5%. Start with 10%.",
+        "10% of 360 is 36. Halve it for 5%, halve again for 2.5%.",
+        "5% is 18, so 2.5% is 9. Add that to 36."
+      ],
+      "solution": "The halving chain handles this without any thinking.\n\n**Step 1:** 10% of 360 is **36**.\n\n**Step 2:** 5% is half: **18**. And 2.5% is half again: **9**.\n\n**Step 3:** $36 + 9 = 45$.\n\n**Answer: £45.**\n\nThere is a shortcut worth knowing too: 12.5% is exactly one eighth, so $360 \\div 8 = 45$. Several\nawkward percentages are tidy fractions in disguise — 25% is a quarter, 20% a fifth, 12.5% an\neighth, 33⅓% a third. Spotting one turns a calculation into a division.",
+      "variant": {
+        "prompt": "What is 7.5% of £360?",
+        "accept": [
+          "27"
+        ],
+        "solution": "10% is 36, 5% is 18, 2.5% is 9. So 7.5% is $18 + 9 = 27$. **Answer: £27.**"
+      }
+    },
+    {
+      "id": "pc-e3",
+      "level": "easy",
+      "part": "percentage-changes",
+      "inGuide": true,
+      "skill": "Percentage change from the original",
+      "prompt": "A bookshop's monthly sales rise from 240 books to 300 books.\n\nWhat is the percentage increase?",
+      "answerType": "number",
+      "accept": [
+        "25"
+      ],
+      "misconceptions": [
+        {
+          "id": "wrong-base",
+          "label": "Divided by the new figure",
+          "research": "wrong-base",
+          "match": [
+            "20"
+          ],
+          "feedback": "You divided the change by 300 rather than by 240. A percentage change is always relative to where you *started* — ask \"compared with what?\" before dividing."
+        },
+        {
+          "id": "raw",
+          "label": "Gave the change, not the percentage",
+          "research": "procedural-slip",
+          "match": [
+            "60"
+          ],
+          "feedback": "60 is the rise in books. The question wants that as a percentage of the original 240."
+        },
+        {
+          "id": "ratio",
+          "label": "Gave the new value as a percentage of the old",
+          "research": "procedural-slip",
+          "match": [
+            "125"
+          ],
+          "feedback": "125% is what sales are now, *as a share of* what they were. The increase is the part above 100%."
+        }
+      ],
+      "hints": [
+        "First the change: how many more books?",
+        "The rise is $300 - 240 = 60$ books.",
+        "Now divide that by the original 240, not by 300."
+      ],
+      "solution": "**Step 1:** The change is $300 - 240 = 60$ books.\n\n**Step 2:** Divide by the **original**:\n\n$$\\frac{60}{240} = \\frac{1}{4}$$\n\n**Step 3:** $\\frac{1}{4} = 25\\%$.\n\n**Answer: a 25% increase.**\n\nDividing by 300 instead gives 20%, which is a perfectly reasonable-looking number and answers a\ndifferent question. The base is where you started, every time.",
+      "variant": {
+        "prompt": "The following month sales fall from 300 back to 240. What is the percentage decrease?",
+        "accept": [
+          "20"
+        ],
+        "solution": "The change is 60, and the original is now 300. $\\frac{60}{300} = 20\\%$. **Answer: 20%.** Notice it is not 25% — the same 60 books measured against a bigger base. Up 25% and down 20% land in the same place."
+      }
+    },
+    {
+      "id": "pc-m2",
+      "level": "medium",
+      "part": "percentage-changes",
+      "inGuide": false,
+      "skill": "Recovering an original value",
+      "prompt": "A bicycle is in a sale at 35% off. The sale price is £195.\n\nWhat was the original price?",
+      "answerType": "number",
+      "accept": [
+        "300"
+      ],
+      "misconceptions": [
+        {
+          "id": "add-back",
+          "label": "Added the percentage back on",
+          "research": "reverse-percentage",
+          "match": [
+            "263.25",
+            "263",
+            "262.5"
+          ],
+          "feedback": "You added 35% of the *sale* price. But the 35% was taken off the original, which was bigger, so adding it back to the smaller number falls short. The sale price is 65% of the original — divide by 0.65."
+        },
+        {
+          "id": "factor",
+          "label": "Used the wrong factor",
+          "research": "reverse-percentage",
+          "match": [
+            "557",
+            "557.14",
+            "130",
+            "68.25"
+          ],
+          "feedback": "35% came off, so what is left is 65% of the original. Write it as $0.65 \\times \\text{original} = 195$ and divide."
+        }
+      ],
+      "hints": [
+        "The £195 is not the original minus 35% of £195. What fraction of the original is it?",
+        "35% came off, so £195 is 65% of the original price.",
+        "So $0.65 \\times \\text{original} = 195$. Divide 195 by 0.65."
+      ],
+      "solution": "The sale price is a *fraction of* the original, not the original minus something.\n\n**Step 1:** 35% came off, so £195 is 65% of the original:\n\n$$0.65 \\times \\text{original} = 195$$\n\n**Step 2:** Divide:\n\n$$\\text{original} = \\frac{195}{0.65} = 300$$\n\n**Step 3:** **£300.** Check it: 35% of 300 is 105, and $300 - 105 = 195$. ✓\n\nThe tempting route is to add 35% of £195, which gives £263.25. That is wrong because the 35% was\na percentage *of the original*, and the original is bigger than the sale price. A percentage is\nalways of something, and here it was of the larger number.",
+      "variant": {
+        "prompt": "A different bicycle is 20% off and the sale price is £144. What was the original price?",
+        "accept": [
+          "180"
+        ],
+        "solution": "£144 is 80% of the original, so $\\frac{144}{0.8} = 180$. **Answer: £180.** Check: 20% of 180 is 36, and $180 - 36 = 144$."
+      }
+    },
+    {
+      "id": "pc-h1",
+      "level": "hard",
+      "part": "percentage-changes",
+      "inGuide": false,
+      "skill": "Successive changes compound",
+      "prompt": "A train fare rises by 30% in January, then falls by 30% in July.\n\nCompared with the start of the year, the fare is now:",
+      "answerType": "choice",
+      "options": [
+        "9% lower",
+        "back where it started",
+        "9% higher",
+        "60% higher"
+      ],
+      "accept": [
+        "9% lower"
+      ],
+      "misconceptions": [
+        {
+          "id": "cancel",
+          "label": "Added the percentages and got zero",
+          "research": "percentages-added-not-compounded",
+          "match": [
+            "back where it started"
+          ],
+          "feedback": "The two 30%s are not of the same amount. The rise is 30% of the original; the fall is 30% of the *raised* fare, which is bigger — so more comes off than went on. Multiply the factors: $1.3 \\times 0.7 = 0.91$."
+        },
+        {
+          "id": "wrong-direction",
+          "label": "Got the direction wrong",
+          "research": "percentages-added-not-compounded",
+          "match": [
+            "9% higher"
+          ],
+          "feedback": "Right size, wrong way. The fall is taken from a bigger number than the rise was added to, so the fare ends up *below* where it began. $1.3 \\times 0.7 = 0.91$, which is 9% less."
+        },
+        {
+          "id": "added",
+          "label": "Added the percentages",
+          "research": "percentages-added-not-compounded",
+          "match": [
+            "60% higher"
+          ],
+          "feedback": "Percentages in sequence multiply, they never add. Work with the factors 1.3 and 0.7."
+        }
+      ],
+      "hints": [
+        "Try it with a number. Start at £100 and follow the two changes.",
+        "£100 rises 30% to £130. Now take 30% off £130 — not off £100.",
+        "30% of 130 is 39, so the fare ends at £91."
+      ],
+      "solution": "Follow it with a number, which settles this faster than any rule.\n\n**Step 1:** Start at £100. A 30% rise takes it to **£130**.\n\n**Step 2:** Now 30% comes off £130 — not off £100. That is £39, leaving **£91**.\n\n**Step 3:** £91 against £100 is **9% lower**.\n\n**Answer: 9% lower.**\n\nAs factors: $1.3 \\times 0.7 = 0.91$. Successive percentages multiply; they never add.\n\nThe reason it does not cancel is worth holding onto. The rise was 30% of the original, and the\nfall was 30% of the *raised* fare, which is a bigger number — so more came off than went on.\nReverse the order and you get the same £91, which is a nice check: multiplication does not care\nwhich way round.",
+      "variant": {
+        "prompt": "A fare rises 10% and then rises another 10%. By what percentage has it risen overall? Give a number.",
+        "accept": [
+          "21"
+        ],
+        "solution": "$1.1 \\times 1.1 = 1.21$, so **21%** — not 20%. The second rise applies to the already-raised fare."
+      }
+    },
+    {
+      "id": "pc-h2",
+      "level": "hard",
+      "part": "percentage-changes",
+      "inGuide": false,
+      "skill": "Chaining changes over time",
+      "prompt": "A salary of £30,000 rises by 5%, and the following year by a further 4%.\n\nWhat is the salary after both rises?",
+      "answerType": "number",
+      "accept": [
+        "32760"
+      ],
+      "misconceptions": [
+        {
+          "id": "added",
+          "label": "Added the percentages",
+          "research": "percentages-added-not-compounded",
+          "match": [
+            "32700"
+          ],
+          "feedback": "Adding 5% and 4% to get 9% gives £32,700, which is close and wrong. The second rise applies to the already-raised salary, so the factors multiply: $1.05 \\times 1.04 = 1.092$."
+        },
+        {
+          "id": "first-only",
+          "label": "Applied only the first rise",
+          "research": "procedural-slip",
+          "match": [
+            "31500"
+          ],
+          "feedback": "That is the salary after the first year. Now apply the 4% to *that* figure."
+        },
+        {
+          "id": "both-on-original",
+          "label": "Took both percentages of the original",
+          "research": "percentages-added-not-compounded",
+          "match": [
+            "32650",
+            "1500",
+            "1200"
+          ],
+          "feedback": "The second rise is 4% of the new salary, not of the original £30,000. Apply the rises one after the other."
+        }
+      ],
+      "hints": [
+        "Apply the rises one at a time, not both to the original.",
+        "After the first year: $30{,}000 \\times 1.05 = 31{,}500$.",
+        "Now apply 4% to £31,500, not to £30,000."
+      ],
+      "solution": "Apply the rises in sequence.\n\n**Step 1:** After the first year:\n\n$$30{,}000 \\times 1.05 = 31{,}500$$\n\n**Step 2:** The second rise is 4% of **that** figure:\n\n$$31{,}500 \\times 1.04 = 32{,}760$$\n\n**Answer: £32,760.**\n\nAdding the percentages gives 9% and £32,700 — only £60 out here, which is exactly what makes the\nhabit dangerous. Over more years, or with bigger percentages, the gap grows quickly.\n\nAs a single factor: $1.05 \\times 1.04 = 1.092$, so the total rise is **9.2%**, not 9%. The extra\n0.2 is the second rise applied to the first one.",
+      "variant": {
+        "prompt": "A salary of £40,000 rises 10% and then falls 10%. What is it now?",
+        "accept": [
+          "39600"
+        ],
+        "solution": "$40{,}000 \\times 1.1 = 44{,}000$, then $44{,}000 \\times 0.9 = 39{,}600$. **Answer: £39,600** — £400 below where it started, not back to it."
+      }
+    },
+    {
+      "id": "pc-e4",
+      "level": "easy",
+      "part": "points-versus-per-cent",
+      "inGuide": true,
+      "skill": "Counting percentage points",
+      "prompt": "A country's unemployment rate goes from 4% to 7%.\n\nBy how many **percentage points** has it risen?",
+      "answerType": "number",
+      "accept": [
+        "3"
+      ],
+      "misconceptions": [
+        {
+          "id": "relative",
+          "label": "Gave the relative change",
+          "research": "points-versus-per-cent",
+          "match": [
+            "75"
+          ],
+          "feedback": "75% is the *relative* rise — 3 is three quarters of 4. The question asked for percentage points, which is just the difference: $7 - 4$."
+        },
+        {
+          "id": "ratio",
+          "label": "Gave the ratio",
+          "research": "points-versus-per-cent",
+          "match": [
+            "175",
+            "1.75"
+          ],
+          "feedback": "That is the new rate as a share of the old one. Percentage points are the plain difference between the two percentages."
+        }
+      ],
+      "hints": [
+        "Percentage points are the gap between two percentages. No division involved.",
+        "Just subtract one from the other.",
+        "$7 - 4 = 3$."
+      ],
+      "solution": "Percentage points are the plain difference between two percentages.\n\n$$7 - 4 = 3$$\n\n**Answer: 3 percentage points.**\n\nThe other true statement about the same event is that unemployment rose by **75%** relative to\nwhere it was, since 3 is three quarters of 4. Both are correct and they describe the same rise —\nwhich is exactly why you have to say which one you mean.",
+      "variant": {
+        "prompt": "Same country. By what **per cent** has unemployment risen?",
+        "accept": [
+          "75"
+        ],
+        "solution": "The change is 3, and the original is 4. $\\frac{3}{4} = 75\\%$. **Answer: 75%.** Same event, different measure."
+      }
+    },
+    {
+      "id": "pc-m3",
+      "level": "medium",
+      "part": "points-versus-per-cent",
+      "inGuide": true,
+      "skill": "Converting between the two measures",
+      "prompt": "A bank's savings rate goes from 2% to 2.5%.\n\nBy what **per cent** has the rate risen?",
+      "answerType": "number",
+      "accept": [
+        "25"
+      ],
+      "misconceptions": [
+        {
+          "id": "points",
+          "label": "Gave the points difference",
+          "research": "points-versus-per-cent",
+          "match": [
+            "0.5",
+            "0.50"
+          ],
+          "feedback": "0.5 is the rise in percentage *points*. The question asked for the relative change: 0.5 as a percentage of the 2 you started from."
+        },
+        {
+          "id": "half",
+          "label": "Read the percentage as the answer",
+          "research": "points-versus-per-cent",
+          "match": [
+            "2.5",
+            "50"
+          ],
+          "feedback": "Divide the change by the original rate. The change is 0.5 and the original is 2."
+        }
+      ],
+      "hints": [
+        "The quantity here is itself a percentage, so both measures exist. This question wants the relative one.",
+        "The change is $2.5 - 2 = 0.5$ percentage points.",
+        "Now express 0.5 as a percentage of the original 2."
+      ],
+      "solution": "**Step 1:** The change is $2.5 - 2 = 0.5$ percentage points.\n\n**Step 2:** Relative to the original rate of 2:\n\n$$\\frac{0.5}{2} = \\frac{1}{4} = 25\\%$$\n\n**Answer: the rate rose by 25%.**\n\nHalf a percentage point sounds negligible and a 25% rise sounds substantial, and they are the\nsame event. Which one is the honest description depends on what you are asking: for the interest\nactually paid, 25% is the number that matters, because the interest is a quarter higher than it\nwas.",
+      "variant": {
+        "prompt": "Same bank. By how many percentage points did the rate rise?",
+        "accept": [
+          "0.5",
+          "0.50"
+        ],
+        "solution": "$2.5 - 2 = 0.5$. **Answer: 0.5 percentage points.** The same change, described the other way."
+      }
+    },
+    {
+      "id": "pc-h3",
+      "level": "hard",
+      "part": "points-versus-per-cent",
+      "inGuide": false,
+      "skill": "Working out what the change actually costs",
+      "prompt": "A household owes £150,000 on a mortgage. The rate rises from 3% to 4%.\n\nBy how much does the annual interest bill rise, in pounds?",
+      "answerType": "number",
+      "accept": [
+        "1500"
+      ],
+      "misconceptions": [
+        {
+          "id": "one-percent",
+          "label": "Lost track of the decimal places",
+          "research": "points-versus-per-cent",
+          "match": [
+            "1500000",
+            "15000",
+            "150"
+          ],
+          "feedback": "Check the size of the answer. 1% of £150,000 is £1,500, so a one-point rise in the rate changes the bill by about that much — not by £15,000 or £1.5 million."
+        },
+        {
+          "id": "relative",
+          "label": "Applied the relative change to the debt",
+          "research": "points-versus-per-cent",
+          "match": [
+            "50000",
+            "4500",
+            "33"
+          ],
+          "feedback": "The rate rose by a third in relative terms, but the extra interest is a third of the *interest*, not a third of the debt. Work out the bill at each rate and subtract."
+        },
+        {
+          "id": "gross",
+          "label": "Gave the new bill, not the rise",
+          "research": "procedural-slip",
+          "match": [
+            "6000"
+          ],
+          "feedback": "£6,000 is the new annual bill. The question asked how much it *rose*, so subtract the old one."
+        }
+      ],
+      "hints": [
+        "Work out the interest at each rate, then compare. Do not try to shortcut it.",
+        "At 3%: $0.03 \\times 150{,}000 = 4{,}500$.",
+        "At 4%: $0.04 \\times 150{,}000 = 6{,}000$. Now subtract."
+      ],
+      "solution": "Work out the bill at each rate rather than reasoning about the rate change directly.\n\n**Step 1:** At 3%: $0.03 \\times 150{,}000 = £4{,}500$ a year.\n\n**Step 2:** At 4%: $0.04 \\times 150{,}000 = £6{,}000$ a year.\n\n**Step 3:** $6{,}000 - 4{,}500 = £1{,}500$.\n\n**Answer: £1,500 a year more.**\n\nNow look at how that rise can be described. The rate went up **one percentage point** — which\nsounds like very little. It also went up by **a third** in relative terms, and so did the bill:\n£4,500 to £6,000 is a 33% increase.\n\nWhich description you hear depends entirely on who is doing the describing, and this is the\npractical reason part 3 exists. \"Rates went up one per cent\" is both the most common phrasing and\nthe most misleading one for the household writing the cheque.",
+      "variant": {
+        "prompt": "Same household. If the rate instead rose from 3% to 3.5%, how much more interest would they pay in a year?",
+        "accept": [
+          "750"
+        ],
+        "solution": "At 3.5%: $0.035 \\times 150{,}000 = 5{,}250$, against £4,500. **Answer: £750 more.** Half the points, half the extra bill."
+      }
+    },
+    {
+      "id": "pc-h4",
+      "level": "hard",
+      "part": "points-versus-per-cent",
+      "inGuide": false,
+      "skill": "Reading a claim critically",
+      "prompt": "A minister says: *“The share of households in fuel poverty rose by only 2% last year.”* It had been 8%, and is now 10%.\n\nWhat is misleading about the statement?",
+      "answerType": "choice",
+      "options": [
+        "It rose by 2 percentage points, which is a 25% relative increase",
+        "Nothing — 2% is the correct figure",
+        "It rose by 2 percentage points, which is a 20% relative increase"
+      ],
+      "accept": [
+        "it rose by 2 percentage points, which is a 25% relative increase"
+      ],
+      "misconceptions": [
+        {
+          "id": "accept",
+          "label": "Accepted the phrasing",
+          "research": "points-versus-per-cent",
+          "match": [
+            "nothing — 2% is the correct figure",
+            "nothing"
+          ],
+          "feedback": "\"Rose by 2%\" reads as a relative change, and the relative change was 25%, not 2%. The figure of 2 is the rise in percentage *points* — a different measure wearing the same word."
+        },
+        {
+          "id": "wrong-base",
+          "label": "Right idea, wrong base",
+          "research": "wrong-base",
+          "match": [
+            "it rose by 2 percentage points, which is a 20% relative increase",
+            "20% relative"
+          ],
+          "feedback": "The points are right. But the relative change is measured against the original 8, not the new 10: $\\frac{2}{8} = 25\\%$."
+        }
+      ],
+      "hints": [
+        "Work out both measures: the points difference, and the relative change.",
+        "Points: $10 - 8 = 2$. Now the relative change, measured against the original.",
+        "$\\frac{2}{8} = \\frac{1}{4}$, which is 25%."
+      ],
+      "solution": "Both measures, then compare them with what was said.\n\n**Step 1:** Points: $10 - 8 = 2$ percentage points.\n\n**Step 2:** Relative: $\\frac{2}{8} = \\frac{1}{4} = 25\\%$.\n\n**Answer: it rose by 2 percentage points, which is a 25% relative increase.**\n\nThe word \"only\" is doing a great deal of work. \"Rose by 2%\" reads naturally as a relative change,\nand the relative change was 25% — a quarter more households than the year before. The number 2 is\ntrue, but it is the points figure wearing the language of the other measure.\n\nThis is why the distinction is worth more than its arithmetic. It is not that one measure is\nright and the other wrong; it is that the two can be swapped silently, and the swap almost always\nruns in the direction that makes a change sound smaller. When you see a percentage described as\nhaving changed, your first question should be *points or per cent?*",
+      "variant": {
+        "prompt": "If the share had instead gone from 2% to 4%, what would the relative increase be? Give a number.",
+        "accept": [
+          "100"
+        ],
+        "solution": "$\\frac{2}{2} = 100\\%$ — it doubled, from the same 2-point rise. **Answer: 100%.** The smaller the starting percentage, the wider the gap between the two measures."
+      }
+    },
+    {
+      "id": "pc-m4",
+      "level": "medium",
+      "part": "in-your-head",
+      "inGuide": false,
+      "skill": "Building a larger percentage",
+      "prompt": "A shop takes £2,840 in a day. 35% of that is paid by card.\n\nHow much is paid by card?",
+      "answerType": "number",
+      "accept": [
+        "994"
+      ],
+      "misconceptions": [
+        {
+          "id": "thirty",
+          "label": "Stopped at 30%",
+          "research": "procedural-slip",
+          "match": [
+            "852"
+          ],
+          "feedback": "That is 30%. You still need another 5%, which is half of 10%."
+        },
+        {
+          "id": "decimal",
+          "label": "Lost a decimal place",
+          "research": "procedural-slip",
+          "match": [
+            "99.4",
+            "9940"
+          ],
+          "feedback": "Check the size: 35% is about a third, so the answer should be around £950, not £99 or £9,940."
+        },
+        {
+          "id": "ten-only",
+          "label": "Gave 10%",
+          "research": "procedural-slip",
+          "match": [
+            "284"
+          ],
+          "feedback": "That is 10%. 35% is three of those plus a half of one."
+        }
+      ],
+      "hints": [
+        "Start with 10%, then build 35% out of it.",
+        "10% of 2,840 is 284. Three of those gives you 30%.",
+        "5% is half of 10%, so 142. Add it to the 852."
+      ],
+      "solution": "Build it from 10% and 5%.\n\n**Step 1:** 10% of 2,840 is **284**.\n\n**Step 2:** 30% is three of those: $3 \\times 284 = 852$.\n\n**Step 3:** 5% is half of 10%: **142**. Add it:\n\n$$852 + 142 = 994$$\n\n**Answer: £994.**\n\nA sanity check before you commit: 35% is just over a third, and a third of 2,840 is about 947. So\n994 is the right sort of size. Getting into the habit of estimating first catches almost every\ndecimal-point slip before it becomes an answer.",
+      "variant": {
+        "prompt": "Same shop, same £2,840. How much is the remaining 65%, paid in cash?",
+        "accept": [
+          "1846"
+        ],
+        "solution": "Either build it — $6 \\times 284 = 1{,}704$ plus $142$ — or subtract: $2{,}840 - 994 = 1{,}846$. **Answer: £1,846.** The subtraction is quicker and checks the first answer at the same time."
+      }
+    }
+  ]
+}

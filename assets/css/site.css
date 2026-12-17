@@ -5,6 +5,7 @@
   --purple:        #4E2A84;
   --purple-bright: #6B3FB0;
   --purple-light:  #9B86C4;
+  --purple-deep:   #32175C;
   --purple-wash:   #F3F0F9;
   --purple-edge:   #E4DCF2;
 
@@ -37,7 +38,7 @@
 
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --purple: #bda4e8; --purple-bright: #cdb7f0; --purple-light: #8c75b8;
+    --purple: #bda4e8; --purple-bright: #cdb7f0; --purple-light: #8c75b8; --purple-deep: #7a5fa8;
     --purple-wash: #241c33; --purple-edge: #352a49;
     --ink: #efedf3; --ink-soft: #bdb8c8; --ink-faint: #8b8599;
     --rule: #332d3d; --bg: #121016; --bg-soft: #191620; --bg-sunk: #1f1b28;
@@ -49,7 +50,7 @@
 }
 
 :root[data-theme="dark"] {
-    --purple: #bda4e8; --purple-bright: #cdb7f0; --purple-light: #8c75b8;
+    --purple: #bda4e8; --purple-bright: #cdb7f0; --purple-light: #8c75b8; --purple-deep: #7a5fa8;
     --purple-wash: #241c33; --purple-edge: #352a49;
     --ink: #efedf3; --ink-soft: #bdb8c8; --ink-faint: #8b8599;
     --rule: #332d3d; --bg: #121016; --bg-soft: #191620; --bg-sunk: #1f1b28;
@@ -535,6 +536,8 @@ button.brickwork:focus-visible { outline: 2.5px solid var(--purple-bright); outl
 .brick .stud { fill: var(--purple); opacity: .75; }
 .brick.tone-1 .body, .brick.tone-1 .stud { fill: var(--purple-bright); }
 .brick.tone-2 .body, .brick.tone-2 .stud { fill: var(--purple-light); }
+.brick.tone-3 .body, .brick.tone-3 .stud { fill: var(--purple-deep); }
+.brick.k-slope-l .body, .brick.k-slope-r .body { opacity: .95; }
 
 .hero-brick .caption {
   font: 400 .92rem/1.55 var(--sans); color: var(--ink-faint);

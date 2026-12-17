@@ -106,7 +106,7 @@ not deleted.
 | 1 | Fractions | Simplify before calculating; cancel factors; reciprocals; avoid unnecessary decimals | Draft complete |
 | 2 | Trade-offs and opportunity cost | What is actually given up; which costs count; the ratio; the whole frontier | Draft complete |
 | 3 | Comparative advantage | Computing opportunity costs; absolute vs comparative; gains from trade | Draft complete |
-| 4 | Percentages | Quick calculation; percentage change; percentage points | Proposed |
+| 4 | Percentages | Quick calculation; percentage change; percentage points | Draft complete |
 | 5 | Graphs and slopes | Interpreting relationships, not memorising diagrams | Proposed |
 
 PPFs were originally a separate resource and are now part 4 of the trade-offs nugget: the skill
