@@ -5,12 +5,12 @@
   <script>(function(){try{var t=localStorage.getItem("tk-theme");if(t)document.documentElement.setAttribute("data-theme",t);}catch(e){}})();</script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="stylesheet" href="assets/lib/katex/katex.min.css">
-  <link rel="stylesheet" href="assets/css/site.css?v=20261217c">
+  <link rel="stylesheet" href="assets/css/site.css?v=20261217d">
   <script defer src="assets/lib/marked.umd.js"></script>
   <script defer src="assets/lib/katex/katex.min.js"></script>
   <script defer src="assets/lib/katex/auto-render.min.js"></script>
-  <script defer src="assets/js/common.js?v=20261217c"></script>
-  <script defer src="assets/js/hero.js?v=20261217c"></script>
+  <script defer src="assets/js/common.js?v=20261217d"></script>
+  <script defer src="assets/js/hero.js?v=20261217d"></script>
   <title>The Economist's Toolkit</title>
   <meta name="description" content="Short, skill-based nuggets for students in introductory economics at Northwestern.">
 </head>
@@ -31,8 +31,8 @@
 
     <div class="hero-brick">
       <div id="brick-hero"></div>
-      <p class="caption"><b>Give the bridge a nudge.</b> It comes apart into bricks, and not one
-      of the bricks is hard.</p>
+      <p class="caption"><b>Give the bridge a nudge.</b> It comes apart into pieces, and not one
+      of the pieces is hard.</p>
     </div>
   </section>
 
@@ -59,7 +59,7 @@
     arriving at once with no indication of where to start. These are the small things &mdash; we
     call them <strong>nuggets</strong>, because they are small and you can have one without
     committing to a whole meal. The one difference is that there is no picture on the box. These
-    are the bricks; what you build with them is yours.</p>
+    are the pieces; what you build with them is yours.</p>
 
     <p>Ten minutes each, almost no prerequisites, and each one is about a <strong>skill rather
     than a topic</strong> &mdash; so you can come back to the same nugget from whichever course
@@ -122,8 +122,13 @@
         { id: 'putting-a-number-on-it', title: 'Putting a number on it' },
         { id: 'the-whole-frontier', title: 'The whole frontier' }
       ] },
-    { slug: 'comparative-advantage', title: 'Comparative advantage', ready: false,
-      blurb: 'Opportunity costs again: absolute versus comparative, and where the gains from trade come from.' },
+    { slug: 'comparative-advantage', title: 'Comparative advantage', ready: true,
+      blurb: 'Who should make what — and why it is not whoever is best at it.',
+      parts: [
+        { id: 'better-is-not-the-point', title: 'Being better is not the point' },
+        { id: 'who-should-make-what', title: 'Who should make what' },
+        { id: 'gains-from-trade', title: 'When trade makes both better off' }
+      ] },
     { slug: 'percentages', title: 'Percentages', ready: false,
       blurb: 'Quick calculation, percentage changes, and the difference a percentage point makes.' },
     { slug: 'graphs-and-slopes', title: 'Graphs and slopes', ready: false,

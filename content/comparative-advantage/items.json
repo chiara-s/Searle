@@ -1,0 +1,753 @@
+{
+  "slug": "comparative-advantage",
+  "title": "Comparative advantage",
+  "subtitle": "Who should make what, and why it is not whoever is best at it.",
+  "minutes": 15,
+  "courses": [
+    "ECON 201",
+    "ECON 202"
+  ],
+  "commonWords": [
+    "advantage",
+    "comparative",
+    "absolute",
+    "trade",
+    "opportunity",
+    "cost",
+    "costs",
+    "good",
+    "goods",
+    "worker",
+    "workers",
+    "hours",
+    "make",
+    "makes",
+    "making",
+    "should",
+    "country",
+    "countries",
+    "both",
+    "gain",
+    "gains",
+    "rate",
+    "tonne",
+    "tonnes",
+    "produce",
+    "producing",
+    "output"
+  ],
+  "parts": [
+    {
+      "id": "better-is-not-the-point",
+      "title": "Being better is not the point",
+      "vocab": [
+        {
+          "term": "absolute advantage",
+          "def": "Producing more of something with the same resources. A fact about speed, and not the thing that decides who should do what."
+        },
+        {
+          "term": "comparative advantage",
+          "def": "Giving up less to produce something. This is the one that decides who should specialise in what."
+        },
+        {
+          "term": "specialise",
+          "def": "To concentrate on the good you give up least for, and trade for the rest."
+        }
+      ]
+    },
+    {
+      "id": "who-should-make-what",
+      "title": "Who should make what",
+      "vocab": [
+        {
+          "term": "output table",
+          "def": "How much each side can produce. Divide the OTHER good by this one to get an opportunity cost."
+        },
+        {
+          "term": "input table",
+          "def": "How long each unit takes. Divide THIS good's hours by the other good's — the opposite way up from an output table."
+        }
+      ]
+    },
+    {
+      "id": "gains-from-trade",
+      "title": "When trade makes both better off",
+      "vocab": [
+        {
+          "term": "terms of trade",
+          "def": "The rate at which one good swaps for the other. Must sit between the two opportunity costs or one side walks away."
+        },
+        {
+          "term": "gains from trade",
+          "def": "The extra output that exists because each side specialised. Created, not taken from anybody."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "ca-e1",
+      "level": "easy",
+      "part": "better-is-not-the-point",
+      "inGuide": true,
+      "skill": "Telling absolute from comparative advantage",
+      "prompt": "Rafi bakes more loaves per hour than Nora, and he also mends more bicycles per hour than she does.\n\nDoes that mean Rafi should do both jobs?",
+      "answerType": "choice",
+      "options": [
+        "No — being better at both says nothing about who should do what",
+        "Yes — he produces more of both, so he is the efficient choice",
+        "Only if he is much better at both rather than slightly better"
+      ],
+      "accept": [
+        "no — being better at both says nothing about who should do what"
+      ],
+      "misconceptions": [
+        {
+          "id": "absolute",
+          "label": "Used absolute advantage",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "yes — he produces more of both, so he is the efficient choice",
+            "yes"
+          ],
+          "feedback": "Producing more of both is *absolute* advantage. The question of who should do a job is about what it costs them — what each has to stop doing. Rafi only has one pair of hands, so every hour he spends mending is an hour not baking."
+        },
+        {
+          "id": "magnitude",
+          "label": "Made it a matter of degree",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "only if he is much better at both rather than slightly better",
+            "only if"
+          ],
+          "feedback": "The size of the gap does not change the logic. Even someone enormously better at both should still hand over the job that is relatively cheaper for the other person."
+        }
+      ],
+      "hints": [
+        "Rafi can only do one thing at a time. What does an hour of mending cost him?",
+        "Ask the same of Nora: what does an hour of mending cost her?",
+        "Whoever gives up less should do the job — and that is not the same as whoever is better at it."
+      ],
+      "solution": "**Answer: no — being better at both says nothing about who should do what.**\n\nRafi has an **absolute advantage** in both jobs: more loaves per hour, more bicycles per hour.\nThat is a fact about his speed, and it is not the question.\n\nThe question is what each job *costs*. Rafi has one pair of hands, so every hour he spends\nmending bicycles is an hour he is not baking. If his baking is far more valuable than Nora's\nalternative use of her time, then mending is expensive for him and cheap for her — and she\nshould mend, even though he would do it faster.\n\nThis is the whole idea in one move. Being good at something and being the cheap person to do it\nare different claims.",
+      "variant": {
+        "prompt": "If Rafi were worse than Nora at both jobs, could he still usefully specialise in one of them? Answer yes or no.",
+        "accept": [
+          "yes"
+        ],
+        "solution": "**Yes.** Being worse at everything does not put you out of the game — it just means your prices are set by your own alternatives, which were never very good either. There is still one good you give up less for."
+      }
+    },
+    {
+      "id": "ca-m1",
+      "level": "medium",
+      "part": "better-is-not-the-point",
+      "inGuide": true,
+      "skill": "Finding comparative advantage despite absolute advantage",
+      "prompt": "In a day, Tamsin can make 18 scarves **or** 9 hats. Olu can make 8 scarves **or** 6 hats.\n\nTamsin is faster at both. Which good does **Olu** have a comparative advantage in?",
+      "answerType": "choice",
+      "options": [
+        "Hats",
+        "Scarves",
+        "Neither — Tamsin is faster at both"
+      ],
+      "accept": [
+        "hats"
+      ],
+      "misconceptions": [
+        {
+          "id": "neither",
+          "label": "Concluded that absolute advantage settles it",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "neither — tamsin is faster at both",
+            "neither"
+          ],
+          "feedback": "Tamsin being faster at both is absolute advantage, and it does not decide this. Work out what a hat costs each of them and compare — somebody always gives up less."
+        },
+        {
+          "id": "wrong-good",
+          "label": "Picked the wrong good",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "scarves"
+          ],
+          "feedback": "Check the arithmetic in both directions. A scarf costs Tamsin half a hat and costs Olu three-quarters of a hat, so scarves are cheaper for Tamsin — which leaves hats for Olu."
+        }
+      ],
+      "hints": [
+        "Ignore who is faster. Work out what one hat costs each of them, in scarves.",
+        "A hat costs Tamsin $\\frac{18}{9} = 2$ scarves. Now do the same for Olu.",
+        "A hat costs Olu $\\frac{8}{6} = \\frac{4}{3}$ scarves. Which of them gives up less?"
+      ],
+      "solution": "Start with hats, since that is what is being asked.\n\n**Step 1:** A hat costs Tamsin $\\frac{18}{9} = 2$ scarves.\n\n**Step 2:** A hat costs Olu $\\frac{8}{6} = \\frac{4}{3}$ scarves — about 1.33.\n\n**Step 3:** $\\frac{4}{3} < 2$, so Olu gives up less. **Olu has the comparative advantage in hats.**\n\n**Answer: hats.**\n\nCheck the other good and it must come out the other way: a scarf costs Tamsin\n$\\frac{9}{18} = \\frac{1}{2}$ a hat and costs Olu $\\frac{6}{8} = \\frac{3}{4}$, so scarves are\ncheaper for Tamsin. One good each, as the reciprocals guarantee.\n\nTamsin is faster at hats in absolute terms and should still not make them. Her speed at scarves\nis what makes hats expensive for her.",
+      "variant": {
+        "prompt": "Same two. Which good should Tamsin specialise in?",
+        "accept": [
+          "scarves"
+        ],
+        "solution": "**Scarves.** A scarf costs her $\\frac{1}{2}$ a hat against Olu's $\\frac{3}{4}$, so she gives up less. Each gets exactly one good."
+      }
+    },
+    {
+      "id": "ca-h1",
+      "level": "hard",
+      "part": "better-is-not-the-point",
+      "inGuide": false,
+      "skill": "Knowing when an answer must be wrong",
+      "prompt": "A student works through a question and concludes that one country has a comparative advantage in **both** goods.\n\nWhat should they do?",
+      "answerType": "choice",
+      "options": [
+        "Recheck the arithmetic — except in a knife-edge tie, this cannot happen",
+        "Accept it — a country that is far better at everything can have both",
+        "Conclude that the two countries should not trade"
+      ],
+      "accept": [
+        "recheck the arithmetic — except in a knife-edge tie, this cannot happen"
+      ],
+      "misconceptions": [
+        {
+          "id": "accept",
+          "label": "Accepted an impossible result",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "accept it — a country that is far better at everything can have both",
+            "accept it"
+          ],
+          "feedback": "Being far better at everything is absolute advantage, and it has no bearing here. The two opportunity costs are reciprocals of each other, so if one country is lower in one good it is necessarily higher in the other. The result is arithmetically impossible, not merely unusual."
+        },
+        {
+          "id": "no-trade",
+          "label": "Concluded there are no gains",
+          "research": "trade-as-zero-sum",
+          "match": [
+            "conclude that the two countries should not trade",
+            "conclude"
+          ],
+          "feedback": "That would follow if the result were true, which is exactly why it is worth noticing that it cannot be. Comparative advantage in both is a signal about the working, not about the world."
+        }
+      ],
+      "hints": [
+        "Think about what the two opportunity costs are, as fractions, for the same pair of goods.",
+        "The cost of X in terms of Y and the cost of Y in terms of X are reciprocals of each other.",
+        "So if one country is lower on one good, where must it be on the other?"
+      ],
+      "solution": "**Answer: recheck the arithmetic — except in a knife-edge tie, this cannot happen.**\n\nFor any two goods, each side's two opportunity costs are **reciprocals**. If a pot costs Country\nA half a vase, then a vase costs A two pots. So the moment A is lower than B on pots, A is\nnecessarily higher than B on vases.\n\nComparative advantage in both is therefore not a surprising result; it is an impossible one. The\nonly exception is a tie, where both ratios are identical — and then there is nothing to gain\nfrom trade either way.\n\nThis is worth more than it looks. It is a free check on every question of this type: work out all\nfour numbers, and if the answer does not come out one good each, you have made a slip somewhere\nand you know it before anyone marks it.",
+      "variant": {
+        "prompt": "In which case is it genuinely true that neither side has a comparative advantage? Answer in a few words.",
+        "accept": [
+          "when the opportunity costs are equal",
+          "when they are the same",
+          "a tie",
+          "when the ratios are identical",
+          "when the opportunity costs are the same"
+        ],
+        "solution": "**When the two opportunity costs are identical.** The ratios match, neither side is cheaper, and there is nothing to gain from specialising. It is the one case where trade does nothing."
+      }
+    },
+    {
+      "id": "ca-e2",
+      "level": "easy",
+      "part": "who-should-make-what",
+      "inGuide": true,
+      "skill": "Reading an output table",
+      "prompt": "In a week, a workshop can make 15 lamps **or** 25 clocks.\n\nWhat is the opportunity cost of one lamp?",
+      "answerType": "fraction",
+      "accept": [
+        "5/3"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "1.67",
+            "1.667"
+          ],
+          "note": "Right value. Keep it as $\\frac{5}{3}$ though — it says three lamps cost five clocks, which is a sentence you can use."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "3/5",
+            "0.6"
+          ],
+          "feedback": "That is the cost of one *clock*, in lamps. The question asked about a lamp, so you want clocks given up per lamp — flip it."
+        },
+        {
+          "id": "unsimplified",
+          "label": "Right ratio, not simplified",
+          "research": "incomplete-simplification",
+          "match": [
+            "25/15",
+            "10/6"
+          ],
+          "feedback": "Right ratio. Now simplify — both numbers share a factor of 5."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted instead of dividing",
+          "research": "additive-not-multiplicative",
+          "match": [
+            "10"
+          ],
+          "feedback": "An opportunity cost is a ratio, not a difference. How many clocks are given up to get *one* lamp?"
+        }
+      ],
+      "hints": [
+        "This is an output table: 15 lamps or 25 clocks with the same week's work.",
+        "All 15 lamps cost all 25 clocks, so one lamp costs $\\frac{25}{15}$ clocks.",
+        "Simplify: both divide by 5."
+      ],
+      "solution": "This is an **output** table, so divide the other good by this one.\n\nAll 15 lamps cost all 25 clocks, so\n\n$$\\text{one lamp} = \\frac{25}{15} = \\frac{5}{3} \\text{ clocks.}$$\n\n**Answer: $\\frac{5}{3}$ clocks**, a bit under two.\n\nSay it out loud as a check: *three lamps cost five clocks.* That sentence is what tells you the\nfraction is the right way up — and the reverse comes free, since one clock costs $\\frac{3}{5}$\nof a lamp.",
+      "variant": {
+        "prompt": "Same workshop. What is the opportunity cost of one clock?",
+        "accept": [
+          "3/5"
+        ],
+        "solution": "The reciprocal: $\\frac{3}{5}$ of a lamp. **Answer: $\\frac{3}{5}$.** No second calculation needed."
+      }
+    },
+    {
+      "id": "ca-e3",
+      "level": "easy",
+      "part": "who-should-make-what",
+      "inGuide": true,
+      "skill": "Reading an hours table",
+      "prompt": "Priya needs 3 hours to weave a rug and 5 hours to weave a blanket.\n\nWhat is the opportunity cost of one rug?",
+      "answerType": "fraction",
+      "accept": [
+        "3/5"
+      ],
+      "misconceptions": [
+        {
+          "id": "flipped",
+          "label": "Used the output formula on an hours table",
+          "research": "input-output-table-flip",
+          "match": [
+            "5/3",
+            "1.67",
+            "1.667"
+          ],
+          "feedback": "These are hours, not outputs, so the fraction goes the other way up. Check it with a number: in 15 hours Priya could weave 5 rugs or 3 blankets, so one rug costs $\\frac{3}{5}$ of a blanket."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted the hours",
+          "research": "additive-not-multiplicative",
+          "match": [
+            "2"
+          ],
+          "feedback": "Two hours is the difference in how long they take, which is not an opportunity cost. Ask what weaving one rug makes her give up."
+        }
+      ],
+      "hints": [
+        "Careful — these are hours per item, not items produced. The fraction runs the other way.",
+        "In the 3 hours a rug takes, how much of a blanket could she have woven instead?",
+        "A blanket takes 5 hours, so 3 hours is $\\frac{3}{5}$ of one."
+      ],
+      "solution": "Careful: this is an **hours** table, not an output table, so the formula flips. Divide *this*\ngood's hours by the *other* good's hours.\n\n$$\\text{one rug} = \\frac{3}{5} \\text{ of a blanket.}$$\n\n**Answer: $\\frac{3}{5}$.**\n\nSanity-check it with a number, which is the habit worth building. In 15 hours Priya could weave\n5 rugs or 3 blankets. So 5 rugs cost 3 blankets, and one rug costs $\\frac{3}{5}$ — the formula\nagrees, so it was the right way up.\n\nGetting this backwards gives $\\frac{5}{3}$, which looks perfectly reasonable and is wrong. That\nis what makes the hours table worth slowing down for.",
+      "variant": {
+        "prompt": "Same Priya. What is the opportunity cost of one blanket?",
+        "accept": [
+          "5/3"
+        ],
+        "solution": "The reciprocal: $\\frac{5}{3}$ rugs. **Answer: $\\frac{5}{3}$.** A blanket takes longer, so of course it costs more than one rug."
+      }
+    },
+    {
+      "id": "ca-m2",
+      "level": "medium",
+      "part": "who-should-make-what",
+      "inGuide": true,
+      "skill": "Not inverting an hours table",
+      "prompt": "Dara needs 6 hours to fill a barrel and 4 hours to build a crate.\n\nWhat is the opportunity cost of one barrel?",
+      "answerType": "fraction",
+      "accept": [
+        "3/2"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "1.5"
+          ],
+          "note": "Correct. $\\frac{3}{2}$ is the better form to carry forward — two barrels cost three crates."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "flipped",
+          "label": "Used the output formula on an hours table",
+          "research": "input-output-table-flip",
+          "match": [
+            "2/3",
+            "0.67",
+            "0.667"
+          ],
+          "feedback": "These are hours, so the fraction goes the other way up from an output table. A barrel takes *longer* than a crate, so it must cost more than one crate — any answer below 1 is the wrong way round."
+        },
+        {
+          "id": "unsimplified",
+          "label": "Right ratio, not simplified",
+          "research": "incomplete-simplification",
+          "match": [
+            "6/4"
+          ],
+          "feedback": "Right ratio. Both numbers share a factor of 2."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted the hours",
+          "research": "additive-not-multiplicative",
+          "match": [
+            "2"
+          ],
+          "feedback": "The difference in hours is not an opportunity cost. Ask what the 6 hours could have produced instead."
+        }
+      ],
+      "hints": [
+        "Hours table, so divide this good's hours by the other good's hours.",
+        "A barrel takes 6 hours; a crate takes 4. So one barrel costs $\\frac{6}{4}$ crates.",
+        "Simplify: both divide by 2."
+      ],
+      "solution": "An **hours** table, so divide this good's hours by the other good's.\n\n$$\\text{one barrel} = \\frac{6}{4} = \\frac{3}{2} \\text{ crates.}$$\n\n**Answer: $\\frac{3}{2}$ crates**, or one and a half.\n\nThere is a quick plausibility check here that is worth making automatic. A barrel takes longer\nthan a crate, so it must cost *more than one* crate. Any answer below 1 is the wrong way up, and\nyou know that before checking anything else.\n\nIn 12 hours Dara could fill 2 barrels or build 3 crates, which says the same thing: two barrels\ncost three crates.",
+      "variant": {
+        "prompt": "Dara now takes 10 hours per barrel and 4 per crate. What is the opportunity cost of one barrel?",
+        "accept": [
+          "5/2",
+          "2.5"
+        ],
+        "solution": "$\\frac{10}{4} = \\frac{5}{2}$ crates. **Answer: $\\frac{5}{2}$.** Barrels got slower, so they cost more crates — the direction of the change is another free check."
+      }
+    },
+    {
+      "id": "ca-h2",
+      "level": "hard",
+      "part": "who-should-make-what",
+      "inGuide": false,
+      "skill": "Reading a full hours table",
+      "prompt": "Mira takes 7 hours to build a drum and 4 hours to build a flute. Tobias takes 10 hours for a drum and 5 hours for a flute.\n\nMira is quicker at both. Who should build the **flutes**?",
+      "answerType": "choice",
+      "options": [
+        "Tobias",
+        "Mira",
+        "Either — Mira is quicker at both, so it makes no difference"
+      ],
+      "accept": [
+        "tobias"
+      ],
+      "misconceptions": [
+        {
+          "id": "absolute",
+          "label": "Gave it to whoever is faster",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "mira"
+          ],
+          "feedback": "Mira is quicker at flutes, and that is absolute advantage. Work out what a flute costs each of them in drums, and compare those instead."
+        },
+        {
+          "id": "indifferent",
+          "label": "Concluded it does not matter",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "either — mira is quicker at both, so it makes no difference",
+            "either"
+          ],
+          "feedback": "It matters a great deal. Being quicker at both means Mira has no spare time, so what she spends it on is exactly the question."
+        }
+      ],
+      "hints": [
+        "Hours table, so divide this good's hours by the other good's hours.",
+        "A flute costs Mira $\\frac{4}{7}$ of a drum. Now do the same for Tobias.",
+        "A flute costs Tobias $\\frac{5}{10} = \\frac{1}{2}$ a drum. Which is smaller?"
+      ],
+      "solution": "Hours table, so divide this good's hours by the other good's.\n\n**Step 1:** A flute costs Mira $\\frac{4}{7} \\approx 0.57$ drums.\n\n**Step 2:** A flute costs Tobias $\\frac{5}{10} = \\frac{1}{2} = 0.5$ drums.\n\n**Step 3:** Tobias gives up less. **Tobias should build the flutes.**\n\n**Answer: Tobias.**\n\nCheck the other good: a drum costs Mira $\\frac{7}{4} = 1.75$ flutes and costs Tobias\n$\\frac{10}{5} = 2$. Drums are cheaper for Mira, so she takes those. One good each, exactly as the\nreciprocals require.\n\nMira is quicker at flutes and should still not build them. Her speed at drums is precisely what\nmakes flutes expensive for her.",
+      "variant": {
+        "prompt": "Same pair. Who should build the drums?",
+        "accept": [
+          "mira"
+        ],
+        "solution": "**Mira.** A drum costs her $\\frac{7}{4} = 1.75$ flutes against Tobias's 2, so she gives up less."
+      }
+    },
+    {
+      "id": "ca-e4",
+      "level": "easy",
+      "part": "gains-from-trade",
+      "inGuide": true,
+      "skill": "Checking a proposed exchange rate",
+      "prompt": "A crate costs Country M $\\frac{1}{3}$ of a barrel to make, and costs Country N $\\frac{3}{5}$ of a barrel.\n\nThey propose trading at $\\frac{1}{2}$ a barrel per crate. Would both gain?",
+      "answerType": "choice",
+      "options": [
+        "Yes — the rate sits between the two opportunity costs",
+        "No — one of them would do better making its own",
+        "Only Country M gains; N is indifferent"
+      ],
+      "accept": [
+        "yes — the rate sits between the two opportunity costs"
+      ],
+      "misconceptions": [
+        {
+          "id": "outside",
+          "label": "Thought the rate was outside the range",
+          "research": "terms-of-trade-range",
+          "match": [
+            "no — one of them would do better making its own",
+            "no"
+          ],
+          "feedback": "Check both ends. $\\frac{1}{3} \\approx 0.33$ and $\\frac{3}{5} = 0.6$, and the proposed $\\frac{1}{2} = 0.5$ sits between them. M sells crates for more than they cost it; N buys them for less than they would cost it."
+        },
+        {
+          "id": "one-sided",
+          "label": "Thought only one side can gain",
+          "research": "trade-as-zero-sum",
+          "match": [
+            "only country m gains; n is indifferent",
+            "only country m gains"
+          ],
+          "feedback": "Both gain whenever the rate is strictly between the two costs. N pays $\\frac{1}{2}$ for something that would have cost it $\\frac{3}{5}$ to make, which is a real saving, not indifference."
+        }
+      ],
+      "hints": [
+        "Put all three numbers in the same form so you can compare them.",
+        "$\\frac{1}{3} \\approx 0.33$, the rate is $0.5$, and $\\frac{3}{5} = 0.6$.",
+        "Does 0.5 fall between 0.33 and 0.6?"
+      ],
+      "solution": "Put the three numbers side by side:\n\n$$\\frac{1}{3} \\approx 0.33 \\qquad \\text{rate} = \\frac{1}{2} = 0.5 \\qquad \\frac{3}{5} = 0.6$$\n\nThe rate sits **strictly between** the two opportunity costs, so both gain.\n\n**Answer: yes.**\n\nFrom each side: M makes a crate for $\\frac{1}{3}$ of a barrel and sells it for $\\frac{1}{2}$,\nso it comes out ahead on every crate. N buys a crate for $\\frac{1}{2}$ when making one would\nhave cost $\\frac{3}{5}$, so it comes out ahead too.\n\nBoth at once, which is the thing that feels impossible until you have seen the arithmetic. The\ngain is not taken from anyone; it comes from each side spending its time on what is cheap for it.",
+      "variant": {
+        "prompt": "Same two countries. Would a rate of $\\frac{2}{3}$ of a barrel per crate work for both? Answer yes or no.",
+        "accept": [
+          "no"
+        ],
+        "solution": "**No.** $\\frac{2}{3} \\approx 0.67$, which is above N's own cost of $\\frac{3}{5} = 0.6$ — N would do better making its own crates and would refuse."
+      }
+    },
+    {
+      "id": "ca-m3",
+      "level": "medium",
+      "part": "gains-from-trade",
+      "inGuide": false,
+      "skill": "Finding the range of workable prices",
+      "prompt": "A tonne of resin costs Country P $\\frac{2}{5}$ of a tonne of fibre to produce, and costs Country Q $\\frac{3}{4}$ of a tonne of fibre.\n\nWhich exchange rates, in fibre per tonne of resin, would leave both better off?",
+      "answerType": "choice",
+      "options": [
+        "Anything strictly between 2/5 and 3/4",
+        "Anything above 3/4",
+        "Anything below 2/5",
+        "Any rate at all — both have a comparative advantage"
+      ],
+      "accept": [
+        "anything strictly between 2/5 and 3/4"
+      ],
+      "misconceptions": [
+        {
+          "id": "any",
+          "label": "Assumed any rate works",
+          "research": "terms-of-trade-range",
+          "match": [
+            "any rate at all — both have a comparative advantage",
+            "any rate at all"
+          ],
+          "feedback": "Having a comparative advantage says trade *could* help. Whether it does depends on the price. Outside the two opportunity costs, one side does better refusing."
+        },
+        {
+          "id": "above",
+          "label": "Took the higher cost as a floor",
+          "research": "terms-of-trade-range",
+          "match": [
+            "anything above 3/4"
+          ],
+          "feedback": "Above $\\frac{3}{4}$, Q is paying more for resin than it would cost to make — so Q walks away. The rate has to be *below* the buyer's own cost."
+        },
+        {
+          "id": "below",
+          "label": "Took the lower cost as a ceiling",
+          "research": "terms-of-trade-range",
+          "match": [
+            "anything below 2/5"
+          ],
+          "feedback": "Below $\\frac{2}{5}$, P is selling resin for less than it costs to produce — so P walks away. The rate has to be *above* the seller's own cost."
+        }
+      ],
+      "hints": [
+        "P will be the one selling resin, since it is cheaper for P to make. What is the least P would accept?",
+        "P will not sell for less than $\\frac{2}{5}$, because below that it would rather keep making fibre.",
+        "And Q will not pay more than $\\frac{3}{4}$, because above that it would rather make its own."
+      ],
+      "solution": "P makes resin more cheaply, so P sells and Q buys.\n\n**Step 1:** P will not accept less than $\\frac{2}{5}$. Below that, it does better making fibre\nfor itself.\n\n**Step 2:** Q will not pay more than $\\frac{3}{4}$. Above that, it does better making its own\nresin.\n\n**Step 3:** So the workable rates are\n\n$$\\frac{2}{5} < \\text{fibre per tonne of resin} < \\frac{3}{4}$$\n\n**Answer: anything strictly between $\\frac{2}{5}$ and $\\frac{3}{4}$.**\n\nAt exactly either end, one side is indifferent and gains nothing. Outside, one side is worse off\nthan not trading at all.\n\nWhat is interesting is that there is no single right price — there is a *band*, and where inside\nit the price settles is a matter of bargaining power rather than of economics. The theory tells\nyou a deal exists; it does not tell you how the gain gets split.",
+      "variant": {
+        "prompt": "At a rate of exactly $\\frac{2}{5}$, which country gains? Answer with a country or \"neither\".",
+        "accept": [
+          "neither",
+          "none"
+        ],
+        "solution": "**Neither gains.** At exactly P's own cost, P is indifferent between selling and making fibre itself, so it captures none of the gain — and Q captures all of it. That is why the range is written with strict inequalities."
+      }
+    },
+    {
+      "id": "ca-m4",
+      "level": "medium",
+      "part": "gains-from-trade",
+      "inGuide": false,
+      "skill": "Measuring the gain",
+      "prompt": "A tonne of cocoa costs Country R $\\frac{3}{8}$ of a tonne of sugar to produce. R trades 48 tonnes of cocoa at a rate of $\\frac{5}{8}$ of a tonne of sugar each.\n\nHow much sugar does R gain compared with producing that sugar itself?",
+      "answerType": "number",
+      "accept": [
+        "12"
+      ],
+      "misconceptions": [
+        {
+          "id": "gross",
+          "label": "Gave the fibre received, not the gain",
+          "research": "procedural-slip",
+          "match": [
+            "30"
+          ],
+          "feedback": "30 tonnes is what R receives. The gain is how much better that is than making the sugar itself, so you need what those 48 tonnes of cocoa would have been worth to R at home."
+        },
+        {
+          "id": "own-cost",
+          "label": "Used the home cost alone",
+          "research": "procedural-slip",
+          "match": [
+            "18"
+          ],
+          "feedback": "18 tonnes is what 48 tonnes of cocoa would convert into at R's own rate. Compare that with what trading actually brought in."
+        },
+        {
+          "id": "rate-confusion",
+          "label": "Mixed up the two rates",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "48",
+            "6",
+            "3/8"
+          ],
+          "feedback": "Two rates are in play: R's own cost of $\\frac{3}{8}$, and the trade rate of $\\frac{5}{8}$. Apply each to the same 48 tonnes of cocoa and compare the results."
+        }
+      ],
+      "hints": [
+        "Work out what R gets from trading 48 tonnes of cocoa.",
+        "At $\\frac{5}{8}$ each, 48 tonnes brings in $48 \\times \\frac{5}{8} = 30$ tonnes of sugar.",
+        "Now: at home, what would those same 48 tonnes of cocoa have been worth in sugar? Use R's own cost of $\\frac{3}{8}$."
+      ],
+      "solution": "Compare what trading brings in with what the same cocoa would have produced at home.\n\n**Step 1:** Trading 48 tonnes of cocoa at $\\frac{5}{8}$ each:\n\n$$48 \\times \\frac{5}{8} = 30 \\text{ tonnes of sugar}$$\n\n**Step 2:** At home, cocoa costs R $\\frac{3}{8}$ of a tonne of sugar each — so those 48 tonnes of\ncocoa represent sugar R chose not to make:\n\n$$48 \\times \\frac{3}{8} = 18 \\text{ tonnes of sugar}$$\n\n**Step 3:** The gain:\n\n$$30 - 18 = 12 \\text{ tonnes of sugar.}$$\n\n**Answer: 12 tonnes.**\n\nR gave up 18 tonnes' worth of sugar production and received 30. The gap is the gain from trade,\nand it exists only because the trade rate $\\frac{5}{8}$ is above R's own cost of $\\frac{3}{8}$.\nPush the rate down to $\\frac{3}{8}$ and the gain disappears entirely.",
+      "variant": {
+        "prompt": "Same R, same 48 tonnes, but the agreed rate is $\\frac{1}{2}$ a tonne of sugar per tonne of cocoa. What is the gain?",
+        "accept": [
+          "6"
+        ],
+        "solution": "$48 \\times \\frac{1}{2} = 24$ tonnes received, against 18 at home. **Gain: 6 tonnes.** A worse rate for R, but still above its own cost, so still worth doing."
+      }
+    },
+    {
+      "id": "ca-h3",
+      "level": "hard",
+      "part": "gains-from-trade",
+      "inGuide": false,
+      "skill": "Checking a rate against both sides",
+      "prompt": "In a day, one Solvan worker makes 24 tiles **or** 6 pipes. One Verdan worker makes 10 tiles **or** 5 pipes.\n\nWould a rate of 3 tiles per pipe leave both better off?",
+      "answerType": "choice",
+      "options": [
+        "Yes — it sits between the two opportunity costs",
+        "No — Verda would be selling pipes below its own cost",
+        "No — Solva would be paying more than its own cost"
+      ],
+      "accept": [
+        "yes — it sits between the two opportunity costs"
+      ],
+      "misconceptions": [
+        {
+          "id": "seller-side",
+          "label": "Mixed up which side is selling",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "no — verda would be selling pipes below its own cost",
+            "no — verda"
+          ],
+          "feedback": "A pipe costs Verda only 2 tiles to make, so selling at 3 is *above* its own cost — Verda is happy. Work out both costs and name the seller before testing the price; \"above cost\" and \"below cost\" mean opposite things to a buyer and a seller."
+        },
+        {
+          "id": "buyer-side",
+          "label": "Mixed up which side is buying",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "no — solva would be paying more than its own cost",
+            "no — solva"
+          ],
+          "feedback": "A pipe costs Solva 4 tiles to make, so paying 3 is *cheaper* than making its own. Solva gains. Check each side against its own opportunity cost, not against the other's."
+        }
+      ],
+      "hints": [
+        "Work out what a pipe costs each country, in tiles.",
+        "A pipe costs Solva $\\frac{24}{6} = 4$ tiles, and costs Verda $\\frac{10}{5} = 2$ tiles.",
+        "Pipes are cheaper for Verda, so Verda is the seller. Is 3 above Verda's cost and below Solva's?"
+      ],
+      "solution": "Work out both costs before judging the rate.\n\n**Step 1:** A pipe costs Solva $\\frac{24}{6} = 4$ tiles.\n\n**Step 2:** A pipe costs Verda $\\frac{10}{5} = 2$ tiles.\n\n**Step 3:** Pipes are cheaper for Verda, so **Verda sells pipes** and Solva buys. The workable\nband is $2 < \\text{price} < 4$, and 3 tiles sits inside it.\n\n**Answer: yes.** Verda receives 3 tiles for something that costs it 2, and Solva pays 3 for\nsomething that would have cost it 4. Both come out ahead.\n\nThe lesson here is the order of operations rather than the number. Decide **which side sells**\nbefore testing the price, because \"above cost\" and \"below cost\" mean opposite things to a buyer\nand a seller. Work out all the costs, name the seller, then check the rate against both.",
+      "variant": {
+        "prompt": "Same two countries. Would a rate of 5 tiles per pipe work for both? Answer yes or no.",
+        "accept": [
+          "no"
+        ],
+        "solution": "**No.** 5 is above Solva's own cost of 4 tiles per pipe, so Solva would rather make its own pipes and would refuse to buy. The band is $2 < \\text{price} < 4$."
+      }
+    },
+    {
+      "id": "ca-h4",
+      "level": "hard",
+      "part": "gains-from-trade",
+      "inGuide": false,
+      "skill": "Seeing where the gain comes from",
+      "prompt": "A commentator says: *“If one country gains from trade, the other must be losing. The gain has to come from somewhere.”*\n\nWhat is wrong with this?",
+      "answerType": "choice",
+      "options": [
+        "Specialising raises total output, so there is more to share than before",
+        "Nothing — it is correct, which is why trade deals are negotiated so hard",
+        "It is wrong only when the two countries are equally productive"
+      ],
+      "accept": [
+        "specialising raises total output, so there is more to share than before"
+      ],
+      "misconceptions": [
+        {
+          "id": "zero-sum",
+          "label": "Accepted the zero-sum claim",
+          "research": "trade-as-zero-sum",
+          "match": [
+            "nothing — it is correct, which is why trade deals are negotiated so hard",
+            "nothing"
+          ],
+          "feedback": "Trade deals are negotiated hard over how the gain is *split*, which is a real fight. But the gain itself is created, not transferred: when each side spends its time on what is cheap for it, more gets produced in total than either could manage alone."
+        },
+        {
+          "id": "conditional",
+          "label": "Made it depend on productivity",
+          "research": "absolute-vs-comparative",
+          "match": [
+            "it is wrong only when the two countries are equally productive",
+            "it is wrong only when"
+          ],
+          "feedback": "Equal productivity is exactly the case where there is nothing to gain. Gains appear when opportunity costs *differ*, whether or not one side is more productive across the board."
+        }
+      ],
+      "hints": [
+        "Ask what happens to the total amount produced when both sides specialise.",
+        "If each spends its time on the good it gives up least for, does total output rise or stay fixed?",
+        "It rises. So the gain does not have to be taken from anybody."
+      ],
+      "solution": "**Answer: specialising raises total output, so there is more to share than before.**\n\nThe commentator is assuming a fixed pile being divided up. It is not fixed. When each side moves\nits resources into the good it gives up least for, the two of them together produce **more than\nbefore** — the same workers, the same hours, more output. That extra is the gain from trade, and\nit did not exist until they specialised.\n\nThis is worth separating carefully from a real argument. *How the gain is divided* is genuinely\ncontested: where the price settles inside the band decides who captures most of it, and that is\nwhat trade negotiations are actually about. Within a country, some industries and workers lose\neven when the country as a whole gains, and that is a serious problem deserving a serious\nanswer.\n\nBut none of that makes trade zero-sum. \"Who gets the gain\" and \"is there a gain\" are different\nquestions, and collapsing them is the single most common error in public argument about this\ntopic.",
+      "variant": {
+        "prompt": "When is there genuinely nothing to gain from trade between two countries? Answer in a few words.",
+        "accept": [
+          "when their opportunity costs are the same",
+          "when the opportunity costs are equal",
+          "when they are identical",
+          "when the ratios are the same"
+        ],
+        "solution": "**When their opportunity costs are identical.** Neither is the cheaper producer of anything, so specialising moves nothing and total output does not rise."
+      }
+    }
+  ]
+}
