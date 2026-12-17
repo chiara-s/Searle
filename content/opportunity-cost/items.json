@@ -1,0 +1,767 @@
+{
+  "slug": "opportunity-cost",
+  "title": "Opportunity cost",
+  "subtitle": "What you actually gave up, which is rarely what you paid.",
+  "minutes": 14,
+  "courses": [
+    "ECON 201",
+    "ECON 202"
+  ],
+  "parts": [
+    {
+      "id": "the-next-best-alternative",
+      "title": "The next-best alternative",
+      "vocab": [
+        {
+          "term": "opportunity cost",
+          "def": "The value of the best thing you gave up to do what you did. Not the sum of everything you gave up."
+        },
+        {
+          "term": "next-best alternative",
+          "def": "The single option you would have taken instead. The only one that counts."
+        },
+        {
+          "term": "trade-off",
+          "def": "Having to give up some of one thing to get more of another. The reason opportunity cost exists at all."
+        },
+        {
+          "term": "net benefit",
+          "def": "What an option is worth to you, after subtracting what it would cost you to take it."
+        }
+      ]
+    },
+    {
+      "id": "what-counts",
+      "title": "Which costs count",
+      "vocab": [
+        {
+          "term": "explicit cost",
+          "def": "Money that actually leaves your hands — a fee, a wage, a bill."
+        },
+        {
+          "term": "implicit cost",
+          "def": "Value you give up without paying anyone: forgone wages, your own time, a building you already own."
+        },
+        {
+          "term": "sunk cost",
+          "def": "Money already spent and not recoverable. It is identical under every option, so it should never affect a decision."
+        },
+        {
+          "term": "accounting profit",
+          "def": "Revenue minus explicit costs. What the accounts show."
+        },
+        {
+          "term": "economic profit",
+          "def": "Revenue minus explicit AND implicit costs. Negative economic profit means your next-best alternative pays better."
+        }
+      ]
+    },
+    {
+      "id": "putting-a-number-on-it",
+      "title": "Putting a number on it",
+      "vocab": [
+        {
+          "term": "reciprocal",
+          "def": "A fraction turned upside down. Opportunity costs in opposite directions are always reciprocals of each other."
+        },
+        {
+          "term": "production possibility frontier",
+          "def": "Every combination of two goods you could produce using all your resources. Its slope is an opportunity cost."
+        },
+        {
+          "term": "increasing opportunity cost",
+          "def": "Each extra unit costing more of the other good than the last. It is why frontiers are drawn bowed outwards."
+        }
+      ]
+    }
+  ],
+  "items": [
+    {
+      "id": "oc-e1",
+      "level": "easy",
+      "part": "the-next-best-alternative",
+      "inGuide": true,
+      "skill": "Picking the single best alternative",
+      "prompt": "You have one free afternoon. You could take an extra shift for £60, go to a revision session you would value at £45, or go hiking, which you would value at £30.\n\nYou take the shift. What is the opportunity cost?",
+      "answerType": "number",
+      "accept": [
+        "45"
+      ],
+      "misconceptions": [
+        {
+          "id": "summed",
+          "label": "Added up every alternative",
+          "research": "sum-of-alternatives",
+          "match": [
+            "75",
+            "135"
+          ],
+          "feedback": "You have added the alternatives together. But you only had one afternoon, so you could only ever have done one of them — you gave up the best one, not all of them."
+        },
+        {
+          "id": "chosen",
+          "label": "Gave the value of what you chose",
+          "research": "procedural-slip",
+          "match": [
+            "60",
+            "15"
+          ],
+          "feedback": "£60 is what you got, not what you gave up. The opportunity cost is about the road not taken."
+        },
+        {
+          "id": "worst",
+          "label": "Took the wrong alternative",
+          "research": "procedural-slip",
+          "match": [
+            "30"
+          ],
+          "feedback": "That is the *least* valuable option you passed up. You would not have chosen hiking over the revision session, so hiking is not what you really gave up."
+        }
+      ],
+      "hints": [
+        "Opportunity cost is about what you did not do. Which options did you give up?",
+        "You gave up the revision session (£45) and the hiking (£30). You could only have done one of them.",
+        "So the opportunity cost is the better of the two you gave up."
+      ],
+      "solution": "The opportunity cost is the **single best** thing you gave up.\n\n**Step 1:** The options not taken are the revision session (£45) and the hiking (£30).\n\n**Step 2:** The better of those is the revision session.\n\n**Step 3:** So the opportunity cost of the shift is **£45**.\n\nIt is not £75. You had one afternoon, so you were never going to do both — adding them\ncounts an afternoon you never had. And it is not £60 either: that is what the choice *gained*\nyou, which is a different question (a useful one, but different).",
+      "variant": {
+        "prompt": "Same afternoon, but now the hiking is worth £50 to you rather than £30. What is the opportunity cost of taking the shift?",
+        "accept": [
+          "50"
+        ],
+        "solution": "The best forgone option is now the hiking at £50, so the opportunity cost is **£50**. Notice the answer changed without the choice changing — opportunity cost depends on what *else* was available."
+      }
+    },
+    {
+      "id": "oc-m1",
+      "level": "medium",
+      "part": "the-next-best-alternative",
+      "inGuide": true,
+      "skill": "Including what you do not earn",
+      "prompt": "A one-year master's costs £12,000 in tuition. To take it you would give up a job paying £28,000 for the year. You would pay £9,000 in rent either way.\n\nWhat is the opportunity cost of the year?",
+      "answerType": "number",
+      "accept": [
+        "40000"
+      ],
+      "misconceptions": [
+        {
+          "id": "explicit-only",
+          "label": "Counted only the money paid out",
+          "research": "implicit-cost-omitted",
+          "match": [
+            "12000"
+          ],
+          "feedback": "Tuition is a real cost, but it is not the only one. Taking the year also means not earning — and a wage you do not receive is just as gone as a fee you do pay."
+        },
+        {
+          "id": "forgone-only",
+          "label": "Counted only what you did not earn",
+          "research": "procedural-slip",
+          "match": [
+            "28000"
+          ],
+          "feedback": "The forgone earnings are right, but you also hand over tuition. Both go into the cost of the year."
+        },
+        {
+          "id": "rent",
+          "label": "Counted a cost that is the same either way",
+          "research": "common-to-both-counted",
+          "match": [
+            "49000",
+            "21000",
+            "37000"
+          ],
+          "feedback": "The rent is £9,000 whichever you choose, so it cannot be part of the comparison. Ask what would be *different* if you took the job instead."
+        }
+      ],
+      "hints": [
+        "There are two costs here, and one number that is not a cost at all.",
+        "You pay £12,000 in tuition, and you do not receive £28,000 in wages. Both count.",
+        "The rent is the same under both options, so it drops out. Add the other two."
+      ],
+      "solution": "Two costs count, and one number is a decoy.\n\n**Step 1:** Explicit cost — tuition you actually hand over: **£12,000**.\n\n**Step 2:** Implicit cost — wages you do not receive: **£28,000**. Money you never get is as\ngone as money you pay.\n\n**Step 3:** The rent is £9,000 under *both* options, so it is identical either way and cannot\naffect the comparison. Leave it out.\n\n$$12{,}000 + 28{,}000 = 40{,}000$$\n\n**Answer: £40,000.**\n\nThe test that sorts this every time: *would it be different if I chose the other thing?* Tuition,\nyes. Wages, yes. Rent, no.",
+      "variant": {
+        "prompt": "Same master's, but the job you would give up pays £35,000 and tuition rises to £14,000. What is the opportunity cost now?",
+        "accept": [
+          "49000"
+        ],
+        "solution": "$14{,}000 + 35{,}000 = 49{,}000$. **Answer: £49,000.** The rent still drops out."
+      }
+    },
+    {
+      "id": "oc-h1",
+      "level": "hard",
+      "part": "the-next-best-alternative",
+      "inGuide": false,
+      "skill": "Net benefit forgone",
+      "prompt": "A friend gives you a free ticket to a comedy night, which you would have been willing to pay £65 to attend.\n\nThe same evening, a play is on. A ticket costs £24, and you would value the evening at £58.\n\nYou use the free ticket. What is the opportunity cost?",
+      "answerType": "number",
+      "accept": [
+        "34"
+      ],
+      "misconceptions": [
+        {
+          "id": "gross",
+          "label": "Counted the whole value of the alternative",
+          "research": "opportunity-cost-net",
+          "match": [
+            "58"
+          ],
+          "feedback": "You gave up the play's £58 of value — but you also did not pay its £24 ticket. You kept that money, so subtract it. This is exactly the question that scattered a room full of PhD economists."
+        },
+        {
+          "id": "price",
+          "label": "Gave the price of the alternative",
+          "research": "procedural-slip",
+          "match": [
+            "24"
+          ],
+          "feedback": "£24 is what the play would have cost you, not what giving it up costs you. You need the value you lose, net of the money you keep."
+        },
+        {
+          "id": "chosen",
+          "label": "Used the value of what you chose",
+          "research": "procedural-slip",
+          "match": [
+            "65",
+            "41",
+            "89"
+          ],
+          "feedback": "The £65 is what the comedy night is worth to *you* — that is the benefit of your choice, not its cost. The cost lives entirely on the other side."
+        }
+      ],
+      "hints": [
+        "Your next-best alternative is the play. Start there and ignore the comedy night for a moment.",
+        "Going to the play would have given you £58 of value, but it would have cost you £24.",
+        "So the net benefit you gave up is £58 minus £24."
+      ],
+      "solution": "The alternative is the play, so work out what going to it would actually have been worth\nto you — after paying for it.\n\n**Step 1:** Value of the play: **£58**.\n\n**Step 2:** Cost avoided by not going: **£24**. You still have that money.\n\n**Step 3:** Net benefit forgone:\n\n$$58 - 24 = 34$$\n\n**Answer: £34.**\n\nThe £65 never enters. That is what you *gained*, and it belongs to the question \"was this a\ngood choice?\", not to \"what did it cost?\". (For the record it was: you gained £65 and gave up\n£34.)\n\nThis is the Ferraro and Taylor question, and most of their economists missed it. Worth knowing\nthat a minority argue the right answer is the gross £58 rather than the net £34. The net\nconvention is the one in most textbooks and the one to use here — but if your course says\notherwise, follow your course. The disagreement is real, and it is not your arithmetic.",
+      "variant": {
+        "prompt": "Same evening. The play ticket is £18 instead, and you would value the play at £47. What is the opportunity cost of using the free comedy ticket?",
+        "accept": [
+          "29"
+        ],
+        "solution": "$47 - 18 = 29$. **Answer: £29.** Same structure: value forgone, minus the price you did not pay."
+      }
+    },
+    {
+      "id": "oc-h3",
+      "level": "hard",
+      "part": "the-next-best-alternative",
+      "inGuide": false,
+      "skill": "Telling a cost from an opportunity cost",
+      "prompt": "A student says: *“The opportunity cost of doing my degree is the £9,250 tuition I pay each year.”*\n\nWhich is the best response?",
+      "answerType": "choice",
+      "options": [
+        "Correct — tuition is what the degree costs",
+        "Incomplete — the largest cost is usually the earnings given up while studying",
+        "Wrong — tuition is sunk, so it is not a cost at all"
+      ],
+      "accept": [
+        "incomplete — the largest cost is usually the earnings given up while studying"
+      ],
+      "misconceptions": [
+        {
+          "id": "explicit-only",
+          "label": "Treated the fee as the whole cost",
+          "research": "implicit-cost-omitted",
+          "match": [
+            "correct — tuition is what the degree costs",
+            "correct"
+          ],
+          "feedback": "Tuition is a genuine explicit cost, but it is rarely the biggest one. Three or four years of not earning usually dwarfs it, and it never appears on an invoice — which is exactly why it gets missed."
+        },
+        {
+          "id": "sunk-confusion",
+          "label": "Called it sunk when it is not",
+          "research": "sunk-cost",
+          "match": [
+            "wrong — tuition is sunk, so it is not a cost at all",
+            "wrong"
+          ],
+          "feedback": "A cost is only sunk once it is spent and unrecoverable. Future tuition is still avoidable — you could leave — so it very much counts. Last year's tuition would be sunk."
+        }
+      ],
+      "hints": [
+        "Tuition is real money, so the student is not simply wrong. Ask what *else* the years cost.",
+        "While studying, you are mostly not working. What happens to the wages you would have earned?",
+        "Those forgone earnings are an implicit cost, and for a three-year degree they usually exceed the fees."
+      ],
+      "solution": "**Answer: incomplete — the largest cost is usually the earnings given up while studying.**\n\nThe student has the explicit cost right. What is missing is the implicit one: for most of a\ndegree you are not earning, and the wages you do not receive are a cost in exactly the same way\nas the fees you do pay. Over three years they typically exceed the tuition by some margin.\n\nTwo refinements worth having. If you would have had living costs either way, they are the same\nunder both options and drop out. And the comparison is against your *next-best* alternative —\nif that alternative is another degree with similar fees, only the difference in fees belongs in\nthe comparison at all.\n\nOn the third option: future tuition is not sunk, because you could still choose not to pay it by\nleaving. Tuition you paid last year is sunk, and that genuinely should not influence whether you\ncontinue.",
+      "variant": {
+        "prompt": "Same student, now part-way through. Which of last year's tuition should affect the decision about whether to continue?",
+        "accept": [
+          "none of it",
+          "none",
+          "nothing"
+        ],
+        "solution": "**None of it.** It is spent and unrecoverable whichever way the decision goes, so it is sunk. The only question is whether the remaining years are worth their remaining cost."
+      }
+    },
+    {
+      "id": "oc-e2",
+      "level": "easy",
+      "part": "what-counts",
+      "inGuide": true,
+      "skill": "Spotting a sunk cost",
+      "prompt": "You paid £40 for a cookery class. The booking is non-refundable. On the day you would genuinely rather stay at home.\n\nIs the £40 a reason to go?",
+      "answerType": "choice",
+      "options": [
+        "Yes — otherwise the £40 is wasted",
+        "No — the £40 is gone whichever you choose",
+        "Only if the class is worth at least £40 to you"
+      ],
+      "accept": [
+        "no — the £40 is gone whichever you choose"
+      ],
+      "misconceptions": [
+        {
+          "id": "sunk",
+          "label": "Let the spent money decide",
+          "research": "sunk-cost",
+          "match": [
+            "yes — otherwise the £40 is wasted",
+            "yes"
+          ],
+          "feedback": "The £40 has already left your account and is not coming back whether you go or stay. Going does not recover it — it just adds an afternoon you did not want to the money you have already lost."
+        },
+        {
+          "id": "threshold",
+          "label": "Made the sunk cost a threshold",
+          "research": "sunk-cost",
+          "match": [
+            "only if the class is worth at least £40 to you",
+            "only if"
+          ],
+          "feedback": "Close, and a very reasonable-sounding rule — but the £40 is not the bar. The real question is whether the class beats staying home *now*, with the money already gone either way."
+        }
+      ],
+      "hints": [
+        "Ask the question that sorts every one of these: what would be different if I chose the other thing?",
+        "If you stay home, do you get the £40 back? If you go, does it cost you anything extra?",
+        "The £40 is identical under both options, so it cannot tell you anything about which to pick."
+      ],
+      "solution": "**Answer: no — the £40 is gone whichever you choose.**\n\nIt is a **sunk cost**: already spent, not recoverable, and identical under both options. A cost\nthat does not change with your choice cannot help you make it.\n\nWhat *should* decide it is the comparison from here: an afternoon at the class versus an\nafternoon at home. If you would rather be at home, stay at home.\n\nThe pull of the other answer is strong and well documented — the feeling that not going\n\"wastes\" the money. But the money was spent the moment the booking went through. Going does not\nunspend it; it just spends an afternoon as well.",
+      "variant": {
+        "prompt": "Same class, but the booking is fully refundable up to the morning of the class. Does the £40 matter now?",
+        "accept": [
+          "yes",
+          "yes it matters",
+          "it matters"
+        ],
+        "solution": "**Yes.** A refundable £40 is not sunk — staying home gets it back, going does not. The cost now differs between the options, so it belongs in the decision."
+      }
+    },
+    {
+      "id": "oc-e3",
+      "level": "easy",
+      "part": "what-counts",
+      "inGuide": true,
+      "skill": "Costing something you already own",
+      "prompt": "You own a van outright and use it for your own deliveries, so you pay nobody to use it. A local firm would rent it from you for £200 a week.\n\nWhat is the opportunity cost of using the van yourself for a week?",
+      "answerType": "number",
+      "accept": [
+        "200"
+      ],
+      "misconceptions": [
+        {
+          "id": "free",
+          "label": "Treated an owned resource as free",
+          "research": "implicit-cost-omitted",
+          "match": [
+            "0",
+            "nothing",
+            "zero"
+          ],
+          "feedback": "Paying nothing is not the same as costing nothing. Every week you use the van yourself is a week you do not collect £200 from someone else — that forgone rent is the cost, and it is real even though no money changes hands."
+        }
+      ],
+      "hints": [
+        "No money leaves your account, so it feels free. But ask what the van could be doing instead.",
+        "The best alternative use of the van is renting it out.",
+        "So the cost of using it yourself is the rent you do not collect."
+      ],
+      "solution": "**Answer: £200 a week.**\n\nThis is an **implicit cost**. Nothing leaves your bank account, which is precisely why it gets\nmissed — but using the van yourself means not renting it out, and £200 a week is what that\nchoice costs you.\n\nThe practical consequence: your deliveries need to be worth more than £200 a week to you,\notherwise you would do better renting the van out and buying the deliveries from someone else.\nA business that counts only money paid out can look healthy while steadily doing worse than its\nowner could do by other means.",
+      "variant": {
+        "prompt": "Two firms now want the van: one offers £200 a week, another £260. What is the opportunity cost of using it yourself?",
+        "accept": [
+          "260"
+        ],
+        "solution": "The opportunity cost is the **best** forgone use, so £260 a week. **Answer: £260.** Not £460 — you only have one van."
+      }
+    },
+    {
+      "id": "oc-m2",
+      "level": "medium",
+      "part": "what-counts",
+      "inGuide": false,
+      "skill": "Economic profit versus accounting profit",
+      "prompt": "A freelance translator bills £50,000 in a year and pays £14,000 in explicit costs. To go freelance she gave up a salaried post on £40,000.\n\nWhat is her economic profit for the year?",
+      "answerType": "number",
+      "accept": [
+        "-4000"
+      ],
+      "misconceptions": [
+        {
+          "id": "accounting",
+          "label": "Gave accounting profit",
+          "research": "implicit-cost-omitted",
+          "match": [
+            "36000"
+          ],
+          "feedback": "That is her accounting profit — revenue minus explicit costs. Economic profit also subtracts implicit costs, and the salary she gave up is the big one here."
+        },
+        {
+          "id": "sign",
+          "label": "Right size, wrong sign",
+          "research": "sign-loss",
+          "match": [
+            "4000"
+          ],
+          "feedback": "The magnitude is right. Check the direction: her costs come to £54,000 against £50,000 of revenue, so the figure is negative."
+        },
+        {
+          "id": "salary-only",
+          "label": "Subtracted only the salary",
+          "research": "procedural-slip",
+          "match": [
+            "10000"
+          ],
+          "feedback": "You have taken off the forgone salary but not the explicit costs. Economic profit subtracts both."
+        }
+      ],
+      "hints": [
+        "Start with accounting profit: revenue minus the costs she actually pays.",
+        "That is $50{,}000 - 14{,}000 = 36{,}000$. Now subtract the implicit cost.",
+        "The implicit cost is the £40,000 salary she gave up to do this."
+      ],
+      "solution": "**Step 1:** Accounting profit — revenue minus explicit costs:\n\n$$50{,}000 - 14{,}000 = 36{,}000$$\n\n**Step 2:** The implicit cost is the salary given up: **£40,000**.\n\n**Step 3:** Economic profit subtracts both kinds of cost:\n\n$$50{,}000 - 14{,}000 - 40{,}000 = -4{,}000$$\n\n**Answer: −£4,000.**\n\nHer accounts say she made £36,000 and they are not lying. But she is £4,000 a year worse off\nthan if she had stayed salaried, and that is the number that tells her whether freelancing was\nworth it.\n\nNegative economic profit does not mean the business is failing. It means the next-best\nalternative pays better — which may still be a price worth paying for work you prefer. The\nfigure tells you what the preference costs.",
+      "variant": {
+        "prompt": "Same translator, but the salaried post she gave up paid £30,000. What is her economic profit now?",
+        "accept": [
+          "6000"
+        ],
+        "solution": "$50{,}000 - 14{,}000 - 30{,}000 = 6{,}000$. **Answer: £6,000.** Positive now: she is doing better than her best alternative."
+      }
+    },
+    {
+      "id": "oc-m3",
+      "level": "medium",
+      "part": "what-counts",
+      "inGuide": false,
+      "skill": "Deciding from here, not from the start",
+      "prompt": "A half-built extension has cost £18,000 so far. Finishing it will cost a further £9,000 and would add £24,000 to the value of the house. Selling the house now, unfinished, adds £6,000.\n\nHow much better off are the owners finishing than stopping?",
+      "answerType": "number",
+      "accept": [
+        "9000"
+      ],
+      "misconceptions": [
+        {
+          "id": "sunk",
+          "label": "Brought the spent money back in",
+          "research": "sunk-cost",
+          "match": [
+            "-3000",
+            "3000",
+            "-12000"
+          ],
+          "feedback": "The £18,000 is gone whether they finish or stop, so it cannot change which is better. Compare only what differs from here: £9,000 out and £24,000 in, against £6,000 and nothing out."
+        },
+        {
+          "id": "gross",
+          "label": "Forgot the cost of finishing",
+          "research": "procedural-slip",
+          "match": [
+            "24000",
+            "18000"
+          ],
+          "feedback": "£24,000 is what finishing brings in, but it also costs £9,000 to get there. And stopping is not worth nothing — it is worth £6,000."
+        },
+        {
+          "id": "ignored-stop",
+          "label": "Ignored the value of stopping",
+          "research": "procedural-slip",
+          "match": [
+            "15000"
+          ],
+          "feedback": "£15,000 is the net gain from finishing. But stopping is not zero — it brings £6,000 — so the question is how much *better* finishing is than that."
+        }
+      ],
+      "hints": [
+        "Ignore the £18,000 entirely. It is the same under both options.",
+        "Finishing: pay £9,000, gain £24,000. What is that worth, net?",
+        "Stopping is worth £6,000. Compare the two."
+      ],
+      "solution": "The £18,000 already spent is **sunk**. It is identical whether they finish or stop, so it\ncannot affect which is better. Set it aside completely.\n\n**Step 1:** Finish — spend £9,000, gain £24,000:\n\n$$24{,}000 - 9{,}000 = 15{,}000$$\n\n**Step 2:** Stop — spend nothing, gain £6,000: **£6,000**.\n\n**Step 3:** The difference:\n\n$$15{,}000 - 6{,}000 = 9{,}000$$\n\n**Answer: £9,000 better off finishing.**\n\nThe project will still have lost money overall — £18,000 and £9,000 spent for £24,000 of\nvalue. That is a genuinely bad outcome, and it is news about a decision already taken. The only\nlive question is what to do now, and finishing wins by £9,000.\n\nThe rule cuts both ways, which is what makes it trustworthy. If finishing cost £20,000 instead\nof £9,000, they should stop — however much is already sunk, and however much stopping feels\nlike waste.",
+      "variant": {
+        "prompt": "Same extension, but finishing now costs £20,000 rather than £9,000. Should they finish? Answer “finish” or “stop”.",
+        "accept": [
+          "stop"
+        ],
+        "solution": "Finishing gives $24{,}000 - 20{,}000 = 4{,}000$, and stopping gives £6,000. **Stop** — better by £2,000. The £18,000 is still irrelevant."
+      }
+    },
+    {
+      "id": "oc-h2",
+      "level": "hard",
+      "part": "what-counts",
+      "inGuide": false,
+      "skill": "Marginal decisions when the big costs are fixed",
+      "prompt": "A theatre has already spent £4,000 staging a play, across six performances. Adding a seventh performance would cost £600 and bring in £900.\n\nHow much does the seventh performance add to the theatre's position?",
+      "answerType": "number",
+      "accept": [
+        "300"
+      ],
+      "misconceptions": [
+        {
+          "id": "allocated",
+          "label": "Spread the fixed cost over the performances",
+          "research": "sunk-cost",
+          "match": [
+            "-271",
+            "-271.43",
+            "-200",
+            "-367",
+            "300-667"
+          ],
+          "feedback": "Dividing the £4,000 across performances is natural and wrong here. That money is spent whether or not the seventh happens, so none of it belongs in this decision."
+        },
+        {
+          "id": "sunk",
+          "label": "Brought the staging cost in whole",
+          "research": "sunk-cost",
+          "match": [
+            "-3700",
+            "-4300",
+            "-3400"
+          ],
+          "feedback": "The £4,000 is gone either way. Compare only what changes if the seventh performance goes ahead: £600 out, £900 in."
+        },
+        {
+          "id": "gross",
+          "label": "Used revenue, not the difference",
+          "research": "procedural-slip",
+          "match": [
+            "900"
+          ],
+          "feedback": "£900 comes in, but £600 goes out to get it. The performance adds the difference."
+        }
+      ],
+      "hints": [
+        "Ask what changes if the seventh performance happens, and only that.",
+        "The £4,000 is spent whether or not it goes ahead, so it is not part of this decision.",
+        "What changes is £600 of extra cost and £900 of extra revenue."
+      ],
+      "solution": "**Step 1:** Identify what is sunk. The £4,000 has been spent and does not come back,\nwhether or not there is a seventh performance. It is out.\n\n**Step 2:** Identify what changes. Going ahead costs £600 and brings £900.\n\n**Step 3:**\n\n$$900 - 600 = 300$$\n\n**Answer: the seventh performance adds £300.** It should go ahead.\n\nThe tempting alternative is to allocate the £4,000 across performances — about £667 each —\nand conclude the seventh loses money. That calculation answers a different question: whether the\nproduction as a whole was worth staging. It was not, as it happens. But that decision was made\nweeks ago, and refusing a £300 gain now does not improve it.\n\nThis is why half-empty late-night trains and discounted last-minute seats exist. Once the\nexpensive part is sunk, anything covering its own extra cost is worth doing.",
+      "variant": {
+        "prompt": "Same theatre. An eighth performance would cost £600 and bring in £480. How much does it add?",
+        "accept": [
+          "-120"
+        ],
+        "solution": "$480 - 600 = -120$. **It subtracts £120**, so do not stage it. The test is always whether the extra revenue covers the *extra* cost — here it does not."
+      }
+    },
+    {
+      "id": "oc-e4",
+      "level": "easy",
+      "part": "putting-a-number-on-it",
+      "inGuide": true,
+      "skill": "Opportunity cost as a ratio",
+      "prompt": "In a day, a print shop can produce 84 posters or 28 banners.\n\nWhat is the opportunity cost of one banner, in posters?",
+      "answerType": "fraction",
+      "accept": [
+        "3"
+      ],
+      "misconceptions": [
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "1/3",
+            "0.33",
+            "0.333"
+          ],
+          "feedback": "That is the cost of one *poster*, in banners. The question asked for the cost of a banner, so you want posters given up per banner — flip it over."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted instead of dividing",
+          "research": "additive-not-multiplicative",
+          "match": [
+            "56"
+          ],
+          "feedback": "Opportunity cost is a ratio, not a difference. Ask how many posters you give up to get *one* banner."
+        },
+        {
+          "id": "unsimplified",
+          "label": "Right ratio, not simplified",
+          "research": "incomplete-simplification",
+          "match": [
+            "84/28",
+            "21/7"
+          ],
+          "feedback": "That is the right ratio — now simplify it. Both numbers share a factor."
+        }
+      ],
+      "hints": [
+        "All 28 banners cost all 84 posters. Start there.",
+        "So one banner costs $\\frac{84}{28}$ posters.",
+        "Simplify: both divide by 28."
+      ],
+      "solution": "Producing all 28 banners means giving up all 84 posters, so one banner costs\n\n$$\\frac{84}{28} = 3 \\text{ posters.}$$\n\n**Answer: 3 posters.**\n\nSay the whole sentence: *one banner costs three posters*. Attaching the number to its units is\nwhat stops you answering the wrong direction, which is the commonest error here by a distance.\n\nAnd the reverse comes free: one poster costs $\\frac{1}{3}$ of a banner.",
+      "variant": {
+        "prompt": "Same print shop. What is the opportunity cost of one poster, in banners?",
+        "accept": [
+          "1/3"
+        ],
+        "solution": "The reciprocal of 3, so $\\frac{1}{3}$ of a banner. **Answer: $\\frac{1}{3}$.** No recalculation needed."
+      }
+    },
+    {
+      "id": "oc-m4",
+      "level": "medium",
+      "part": "putting-a-number-on-it",
+      "inGuide": true,
+      "skill": "Keeping the ratio as a fraction",
+      "prompt": "In a month, a tailor can make 12 coats or 20 dresses.\n\nWhat is the opportunity cost of one coat, in dresses?",
+      "answerType": "fraction",
+      "accept": [
+        "5/3"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "1.67",
+            "1.667",
+            "1.6667"
+          ],
+          "note": "Right value, but leave it as $\\frac{5}{3}$ — that says three coats cost five dresses, which is a far more useful sentence than a decimal that never ends."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "3/5",
+            "0.6"
+          ],
+          "feedback": "That is the cost of one *dress*, in coats. The question asked about a coat, so you want dresses given up per coat — the two are reciprocals, so flip it."
+        },
+        {
+          "id": "difference",
+          "label": "Subtracted instead of dividing",
+          "research": "additive-not-multiplicative",
+          "match": [
+            "8"
+          ],
+          "feedback": "A difference is not an opportunity cost. How many dresses does the tailor give up to make *one* more coat?"
+        },
+        {
+          "id": "unsimplified",
+          "label": "Right ratio, not simplified",
+          "research": "incomplete-simplification",
+          "match": [
+            "20/12",
+            "10/6"
+          ],
+          "feedback": "Right ratio. Now simplify — both numbers share a factor of 4."
+        }
+      ],
+      "hints": [
+        "All 12 coats cost all 20 dresses.",
+        "So one coat costs $\\frac{20}{12}$ dresses.",
+        "Simplify: both divide by 4."
+      ],
+      "solution": "All 12 coats cost all 20 dresses, so one coat costs\n\n$$\\frac{20}{12} = \\frac{5}{3} \\text{ dresses.}$$\n\n**Answer: $\\frac{5}{3}$ dresses**, a bit under two.\n\nKeeping it as $\\frac{5}{3}$ earns its keep: it says three coats cost five dresses, which you can\nread straight off without multiplying anything. The decimal $1.6\\overline{6}$ says the same\nthing less usefully and does not terminate.\n\nThe other direction, free: one dress costs $\\frac{3}{5}$ of a coat.",
+      "variant": {
+        "prompt": "Same tailor, now able to make 18 coats or 24 dresses in a month. What is the opportunity cost of one coat?",
+        "accept": [
+          "4/3"
+        ],
+        "solution": "$\\frac{24}{18} = \\frac{4}{3}$ dresses. **Answer: $\\frac{4}{3}$.** Cheaper in dress terms than before, because coats got easier to make."
+      }
+    },
+    {
+      "id": "oc-h4",
+      "level": "hard",
+      "part": "putting-a-number-on-it",
+      "inGuide": false,
+      "skill": "Opportunity cost from a movement",
+      "prompt": "A workshop moves along its production possibility frontier from producing (120 mugs, 30 bowls) to producing (66 mugs, 54 bowls).\n\nWhat is the opportunity cost of one bowl, in mugs?",
+      "answerType": "fraction",
+      "accept": [
+        "9/4"
+      ],
+      "acceptWithNote": [
+        {
+          "match": [
+            "2.25"
+          ],
+          "note": "Correct. $\\frac{9}{4}$ is the better form to carry forward though — it says four bowls cost nine mugs, which is usually what the next part of a question wants."
+        }
+      ],
+      "misconceptions": [
+        {
+          "id": "levels",
+          "label": "Used the endpoints, not the movement",
+          "research": "slope-height-confusion",
+          "match": [
+            "4",
+            "120/30",
+            "66/54",
+            "11/9"
+          ],
+          "feedback": "Opportunity cost along a frontier comes from the *movement* between the two points, not from either point on its own. Work out how many mugs were given up and how many bowls were gained."
+        },
+        {
+          "id": "reciprocal",
+          "label": "Answered the other direction",
+          "research": "opportunity-cost-direction",
+          "match": [
+            "4/9",
+            "0.44",
+            "0.444"
+          ],
+          "feedback": "That is the cost of one *mug*, in bowls. You want mugs given up per bowl gained — flip it."
+        },
+        {
+          "id": "unsimplified",
+          "label": "Right ratio, not simplified",
+          "research": "incomplete-simplification",
+          "match": [
+            "54/24",
+            "27/12"
+          ],
+          "feedback": "The two changes are right — 54 mugs given up, 24 bowls gained. Now simplify: both divide by 6."
+        }
+      ],
+      "hints": [
+        "Start with the two changes, not the two points.",
+        "Mugs fall by $120 - 66 = 54$. Bowls rise by $54 - 30 = 24$.",
+        "So 24 bowls cost 54 mugs, making one bowl $\\frac{54}{24}$ — now simplify."
+      ],
+      "solution": "Work with the **changes**, not the levels.\n\n**Step 1:** Mugs given up: $120 - 66 = 54$.\n\n**Step 2:** Bowls gained: $54 - 30 = 24$.\n\n**Step 3:** So 24 bowls cost 54 mugs, and one bowl costs\n\n$$\\frac{54}{24} = \\frac{9}{4} \\text{ mugs.}$$\n\n**Answer: $\\frac{9}{4}$ mugs**, or two and a quarter.\n\nTwo checks worth doing. The magnitude of the frontier's slope over this stretch is also\n$\\frac{9}{4}$ — opportunity cost and slope are the same quantity, seen from different\ndirections. And the reverse is the reciprocal: one mug costs $\\frac{4}{9}$ of a bowl.\n\nNote that the *next* stretch of a bowed-out frontier would give a bigger ratio. That is\nincreasing opportunity cost, and it is why frontiers are usually drawn curved rather than\nstraight.",
+      "variant": {
+        "prompt": "The same workshop then moves from (66 mugs, 54 bowls) to (30 mugs, 66 bowls). What is the opportunity cost of one bowl over that stretch?",
+        "accept": [
+          "3"
+        ],
+        "solution": "Mugs fall by 36, bowls rise by 12. $\\frac{36}{12} = 3$ mugs. **Answer: 3.** It has risen from $\\frac{9}{4}$ to 3 — the frontier bowing outwards, which is increasing opportunity cost."
+      }
+    }
+  ],
+  "commonWords": [
+    "opportunity",
+    "cost",
+    "costs",
+    "alternative",
+    "forgone",
+    "give",
+    "given",
+    "gave",
+    "up"
+  ]
+}

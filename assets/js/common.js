@@ -219,7 +219,8 @@
   function norm(s) {
     return String(s === undefined || s === null ? '' : s)
       .toLowerCase()
-      .replace(/\$/g, '')
+      .replace(/[\u00a3\u20ac\u00a5$]/g, '')          // currency symbols
+      .replace(/(\d),(?=\d{3}\b)/g, '$1')            // thousands separators
       .replace(/[−–—]/g, '-')
       .replace(/\s*\/\s*/g, '/')
       .replace(/\b(units?|of)\b/g, ' ')

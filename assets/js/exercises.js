@@ -15,7 +15,14 @@
     { id: 'hard', title: 'Hard', blurb: 'Decide which method to use, work it through, and interpret the result.' }
   ];
 
-  T.loadJSON('content/' + slug + '/items.json').then(function (bank) {
+  /* The misconception catalogue is shared across nuggets: the same errors recur, and a
+     per-nugget copy would drift. A nugget may still add or override entries locally. */
+  Promise.all([
+    T.loadJSON('content/' + slug + '/items.json'),
+    T.loadJSON('content/research.json').catch(function () { return { research: {} }; })
+  ]).then(function (both) {
+    var bank = both[0];
+    bank.research = Object.assign({}, both[1].research || {}, bank.research || {});
     var what = withSolutions ? 'Worked solutions' : 'Practice exercises';
     var meta = wantPart ? (bank.parts || []).filter(function (x) { return x.id === wantPart; })[0] : null;
     if (wantPart && !meta) wantPart = null;

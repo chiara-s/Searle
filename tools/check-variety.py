@@ -24,7 +24,8 @@ here there when where how why work works working out make makes made produce pro
 produced question questions answer answers simplify far will go try units unit value values
 number numbers write written given gives give per over under up down costs cost say says said
 student right wrong slope axis axes drawn either together come comes along moving moves move
-also what worth find solve written form into between about""".split())
+also what worth find solve written form into between about year month week day
+value values worth paying paid pays spend spent cost costs""".split())
 
 DISTINCTIVE = 10          # numbers below this are too common to mean anything
 
@@ -36,7 +37,8 @@ def words(text):
 def scenario_numbers(text):
     """Numbers big enough to identify a scenario."""
     text = re.sub(r'\\d?frac\{(\d+)\}\{(\d+)\}', r' \1 \2 ', text)
-    return {int(n) for n in re.findall(r'(?<![\w.])(\d{1,4})(?![\w.])', text)
+    text = re.sub(r'(\d),(?=\d{3}\b)', r'\1', text)      # 3,200 is one number, not two
+    return {int(n) for n in re.findall(r'(?<![\w.])(\d{1,6})(?![\w.])', text)
             if int(n) >= DISTINCTIVE}
 
 def guide_examples(guide):
@@ -54,18 +56,27 @@ def guide_examples(guide):
         out.append((title, scenario_numbers(statement), words(statement)))
     return out
 
+def topic_words(bank):
+    """Words every item shares because they name the nugget itself."""
+    out = set()
+    for t in [bank.get('title', '')] + [p.get('title', '') for p in bank.get('parts', [])]:
+        out |= words(t)
+    out |= words(' '.join(bank.get('commonWords', [])))
+    return out
+
 def main(folder):
     folder = pathlib.Path(folder)
     bank = json.loads((folder / 'items.json').read_text(encoding='utf-8'))
     guide = (folder / 'guide.md').read_text(encoding='utf-8')
     examples = guide_examples(guide)
+    topic = topic_words(bank)
 
     rank = {'easy': 0, 'medium': 1, 'hard': 2}
     items = sorted(bank['items'], key=lambda i: rank[i['level']])
     problems = []
 
     for it in items:
-        nums, ctx = scenario_numbers(it['prompt']), words(it['prompt'])
+        nums, ctx = scenario_numbers(it['prompt']), words(it['prompt']) - topic
         for title, enums, ectx in examples:
             if len(nums & enums) >= 2:
                 problems.append("%s reuses the numbers %s from the guide's '%s'"
@@ -77,7 +88,7 @@ def main(folder):
                                 % (it['id'], sorted(ctx & ectx), title))
 
     for a, b in zip(items, items[1:]):
-        shared = words(a['prompt']) & words(b['prompt'])
+        shared = (words(a['prompt']) & words(b['prompt'])) - topic
         if shared:
             problems.append("%s and %s run consecutively and share context %s"
                             % (a['id'], b['id'], sorted(shared)))

@@ -70,7 +70,10 @@ in pieces small enough to use alone.
   HTML file. Otherwise returning browsers serve the old copy, and the fix looks like it failed.
 - **Register a new resource** in the `RESOURCES` array at the bottom of `index.html`.
 - **Run the variety check** before committing a resource:
-  `python3 tools/check-variety.py content/<slug>`
+  `python3 tools/check-variety.py content/<slug>`. Declare `commonWords` in the bank for words
+  the whole nugget shares (e.g. "opportunity", "frontier"), or they read as repetition.
+- **Write item banks as a Python script, carefully.** `\u00a3` inside a Python *raw* string stays
+  literal and lands in the JSON as text. Check for stray `\u` sequences after generating.
 - **Serve over http to test** — `python3 -m http.server 8777`. Opening the files from disk
   breaks the `fetch` calls that load content.
 - **Vocabulary (ADR-008).** Students see **nuggets**; the documents say **skills**. The site,
@@ -102,16 +105,21 @@ arrange; the repository is public and the teaching statement is published as wri
 
 ## Where the work stands
 
-**Done.** Site and repository. Fractions complete: guide with six worked examples across three
-parts, 12 questions at three levels, full worked solutions, a working Socratic quiz over 31
-named misconceptions, a PPF diagram, key-term definitions and vocabulary boxes. Literature
-grounding with seven citations surfaced on the solutions page. ePortfolio structured around the
-four required components.
+**Done.** Site and repository. **Two nuggets complete**: fractions and opportunity cost. Each
+has a guide with six worked examples across three parts, 12 questions at three levels, full
+worked solutions, a Socratic quiz, key-term definitions and vocabulary boxes. The ePortfolio is
+structured around its four required components.
+
+The misconception catalogue is **shared**, at `content/research.json` — 16 entries, loaded by
+every nugget and merged with any local additions. Opportunity cost reuses six entries that
+fractions introduced, which is the catalogue doing the job the curation notes claim for it.
+Add new entries there, not in a nugget's own file.
 
 **Next, roughly in order.**
 
-1. **Opportunity cost**, then **PPFs**, then **comparative advantage** — designed as a connected
-   sequence. Fractions sits underneath all three.
+1. **PPFs**, then **comparative advantage** — the rest of the connected sequence. Comparative
+   advantage is just two opportunity costs compared, so part 3 of the opportunity cost nugget
+   already does most of the work.
 2. **SocraticTest** is being set up in January at the earliest. Then write the export from
    `items.json` into its import format.
 3. **Percentages** and **graphs and slopes** complete phase 1.
